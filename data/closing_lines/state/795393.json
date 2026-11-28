@@ -1,0 +1,69 @@
+{
+  "match_id": 795393,
+  "match_url": "/795393/mandatory-vs-la-masia-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-1-2",
+  "date_display": "Sat, November 28, 2026",
+  "time_display": "8:30 PM",
+  "team1": "Mandatory",
+  "team2": "La Masia",
+  "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
+  "series": "Swiss Stage\u2013Round 4 (1-2)",
+  "captured_at": "2026-11-28T11:37:28.509861+00:00",
+  "lines": [
+    {
+      "match_id": 795393,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53193",
+      "stage": "pre-match",
+      "team": "Mandatory",
+      "team_tag": "MDR",
+      "decimal_odds": 1.33,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7518796992481203,
+      "implied_prob_fair": 0.687793427230047,
+      "source": "match:795393"
+    },
+    {
+      "match_id": 795393,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53193",
+      "stage": "pre-match",
+      "team": "La Masia",
+      "team_tag": "MSA",
+      "decimal_odds": 2.93,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.341296928327645,
+      "implied_prob_fair": 0.31220657276995306,
+      "source": "match:795393"
+    },
+    {
+      "match_id": 795393,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53213",
+      "stage": "pre-match",
+      "team": "Mandatory",
+      "team_tag": "MDR",
+      "decimal_odds": 1.34,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7462686567164178,
+      "implied_prob_fair": 0.6981981981981982,
+      "source": "match:795393"
+    },
+    {
+      "match_id": 795393,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53213",
+      "stage": "pre-match",
+      "team": "La Masia",
+      "team_tag": "MSA",
+      "decimal_odds": 3.1,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3225806451612903,
+      "implied_prob_fair": 0.30180180180180183,
+      "source": "match:795393"
+    }
+  ]
+}

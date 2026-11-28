@@ -1,0 +1,69 @@
+{
+  "match_id": 795391,
+  "match_url": "/795391/mir-vs-pixel-lumina-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-1-2",
+  "date_display": "Sat, November 28, 2026",
+  "time_display": "8:30 PM",
+  "team1": "MIR",
+  "team2": "Pixel Lumina",
+  "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
+  "series": "Swiss Stage\u2013Round 4 (1-2)",
+  "captured_at": "2026-11-28T11:37:25.361655+00:00",
+  "lines": [
+    {
+      "match_id": 795391,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53191",
+      "stage": "pre-match",
+      "team": "MIR",
+      "team_tag": "MIR",
+      "decimal_odds": 2.12,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4716981132075471,
+      "implied_prob_fair": 0.43163538873994634,
+      "source": "match:795391"
+    },
+    {
+      "match_id": 795391,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53191",
+      "stage": "pre-match",
+      "team": "Pixel Lumina",
+      "team_tag": "PXL",
+      "decimal_odds": 1.61,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6211180124223602,
+      "implied_prob_fair": 0.5683646112600536,
+      "source": "match:795391"
+    },
+    {
+      "match_id": 795391,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53200",
+      "stage": "pre-match",
+      "team": "MIR",
+      "team_tag": "MIR",
+      "decimal_odds": 2.13,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4694835680751174,
+      "implied_prob_fair": 0.432,
+      "source": "match:795391"
+    },
+    {
+      "match_id": 795391,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53200",
+      "stage": "pre-match",
+      "team": "Pixel Lumina",
+      "team_tag": "PXL",
+      "decimal_odds": 1.62,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6172839506172839,
+      "implied_prob_fair": 0.568,
+      "source": "match:795391"
+    }
+  ]
+}

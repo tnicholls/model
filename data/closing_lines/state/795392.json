@@ -1,0 +1,69 @@
+{
+  "match_id": 795392,
+  "match_url": "/795392/enterprise-esports-vs-giantx-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-1-2",
+  "date_display": "Sat, November 28, 2026",
+  "time_display": "8:30 PM",
+  "team1": "Enterprise Esports",
+  "team2": "GIANTX",
+  "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
+  "series": "Swiss Stage\u2013Round 4 (1-2)",
+  "captured_at": "2026-11-28T11:37:26.862615+00:00",
+  "lines": [
+    {
+      "match_id": 795392,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53192",
+      "stage": "pre-match",
+      "team": "Enterprise Esports",
+      "team_tag": "EP",
+      "decimal_odds": 1.79,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5586592178770949,
+      "implied_prob_fair": 0.5109289617486339,
+      "source": "match:795392"
+    },
+    {
+      "match_id": 795392,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53192",
+      "stage": "pre-match",
+      "team": "GIANTX",
+      "team_tag": "GX",
+      "decimal_odds": 1.87,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.53475935828877,
+      "implied_prob_fair": 0.48907103825136605,
+      "source": "match:795392"
+    },
+    {
+      "match_id": 795392,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53212",
+      "stage": "pre-match",
+      "team": "Enterprise Esports",
+      "team_tag": "EP",
+      "decimal_odds": 1.72,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5813953488372093,
+      "implied_prob_fair": 0.5425531914893618,
+      "source": "match:795392"
+    },
+    {
+      "match_id": 795392,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53212",
+      "stage": "pre-match",
+      "team": "GIANTX",
+      "team_tag": "GX",
+      "decimal_odds": 2.04,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.49019607843137253,
+      "implied_prob_fair": 0.4574468085106383,
+      "source": "match:795392"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "match_id": 790435,
+  "match_url": "/790435/bonkers-vs-meatzn-vct-2027-pacific-kickoff-oceania-qualifier-gf",
+  "date_display": "Sun, November 29, 2026",
+  "time_display": "8:00 AM",
+  "team1": "Bonkers",
+  "team2": "MeatZn",
+  "event_name": "VCT 2027: Pacific Kickoff - Oceania Qualifier",
+  "series": "Playoffs\u2013Grand Final",
+  "captured_at": "2026-11-28T11:52:57.762784+00:00",
+  "lines": [
+    {
+      "match_id": 790435,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53214",
+      "stage": "pre-match",
+      "team": "Bonkers",
+      "team_tag": "BONK",
+      "decimal_odds": 1.46,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.684931506849315,
+      "implied_prob_fair": 0.6294416243654822,
+      "source": "match:790435"
+    },
+    {
+      "match_id": 790435,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53214",
+      "stage": "pre-match",
+      "team": "MeatZn",
+      "team_tag": "MZN",
+      "decimal_odds": 2.48,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.40322580645161293,
+      "implied_prob_fair": 0.3705583756345178,
+      "source": "match:790435"
+    },
+    {
+      "match_id": 790435,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53215",
+      "stage": "pre-match",
+      "team": "Bonkers",
+      "team_tag": "BONK",
+      "decimal_odds": 1.45,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6896551724137931,
+      "implied_prob_fair": 0.6282051282051282,
+      "source": "match:790435"
+    },
+    {
+      "match_id": 790435,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53215",
+      "stage": "pre-match",
+      "team": "MeatZn",
+      "team_tag": "MZN",
+      "decimal_odds": 2.45,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4081632653061224,
+      "implied_prob_fair": 0.37179487179487175,
+      "source": "match:790435"
+    }
+  ]
+}

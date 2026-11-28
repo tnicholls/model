@@ -7,7 +7,7 @@
   "team2": "Mafiosos",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-11-28T07:31:11.359728+00:00",
+  "captured_at": "2026-11-28T11:37:33.401503+00:00",
   "lines": [
     {
       "match_id": 792047,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "BRASIL2002",
       "team_tag": "BRA2",
-      "decimal_odds": 1.09,
+      "decimal_odds": 1.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9174311926605504,
-      "implied_prob_fair": 0.8394698085419735,
+      "implied_prob_raw": 0.9090909090909091,
+      "implied_prob_fair": 0.8307692307692307,
       "source": "match:792047"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 5.7,
+      "decimal_odds": 5.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.17543859649122806,
-      "implied_prob_fair": 0.16053019145802652,
+      "implied_prob_raw": 0.18518518518518517,
+      "implied_prob_fair": 0.1692307692307692,
       "source": "match:792047"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "BRASIL2002",
       "team_tag": "BRA2",
-      "decimal_odds": 1.1,
+      "decimal_odds": 1.13,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9090909090909091,
-      "implied_prob_fair": 0.8333333333333334,
+      "implied_prob_raw": 0.8849557522123894,
+      "implied_prob_fair": 0.8186195826645265,
       "source": "match:792047"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 5.5,
+      "decimal_odds": 5.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.18181818181818182,
-      "implied_prob_fair": 0.16666666666666669,
+      "implied_prob_raw": 0.19607843137254904,
+      "implied_prob_fair": 0.18138041733547353,
       "source": "match:792047"
     }
   ]
