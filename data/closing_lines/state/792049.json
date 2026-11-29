@@ -7,7 +7,7 @@
   "team2": "2Game Esports",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Upper Semifinals",
-  "captured_at": "2026-11-28T11:53:17.838201+00:00",
+  "captured_at": "2026-11-29T01:40:40.552224+00:00",
   "lines": [
     {
       "match_id": 792049,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Team Solid",
       "team_tag": "TSS",
-      "decimal_odds": 1.78,
+      "decimal_odds": 1.76,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5617977528089888,
-      "implied_prob_fair": 0.516304347826087,
+      "implied_prob_raw": 0.5681818181818182,
+      "implied_prob_fair": 0.5204359673024523,
       "source": "match:792049"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "2Game Esports",
       "team_tag": "2G",
-      "decimal_odds": 1.9,
+      "decimal_odds": 1.91,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5263157894736842,
-      "implied_prob_fair": 0.4836956521739131,
+      "implied_prob_raw": 0.5235602094240838,
+      "implied_prob_fair": 0.47956403269754766,
       "source": "match:792049"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Team Solid",
       "team_tag": "TSS",
-      "decimal_odds": 1.76,
+      "decimal_odds": 1.74,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5681818181818182,
-      "implied_prob_fair": 0.5164835164835164,
+      "implied_prob_raw": 0.5747126436781609,
+      "implied_prob_fair": 0.5245901639344261,
       "source": "match:792049"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "2Game Esports",
       "team_tag": "2G",
-      "decimal_odds": 1.88,
+      "decimal_odds": 1.92,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5319148936170213,
-      "implied_prob_fair": 0.48351648351648346,
+      "implied_prob_raw": 0.5208333333333334,
+      "implied_prob_fair": 0.47540983606557374,
       "source": "match:792049"
     }
   ]

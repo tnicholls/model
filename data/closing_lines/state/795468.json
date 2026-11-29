@@ -1,0 +1,41 @@
+{
+  "match_id": 795468,
+  "match_url": "/795468/godx-vs-xipto-esports-vct-2027-pacific-kickoff-thailand-qualifier-1-ubf",
+  "date_display": "Sun, November 29, 2026",
+  "time_display": "10:00 AM",
+  "team1": "GODX",
+  "team2": "Xipto Esports",
+  "event_name": "VCT 2027: Pacific Kickoff - Thailand Qualifier 1",
+  "series": "Playoffs\u2013Upper Final",
+  "captured_at": "2026-11-29T01:40:17.504846+00:00",
+  "lines": [
+    {
+      "match_id": 795468,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53228",
+      "stage": "pre-match",
+      "team": "GODX",
+      "team_tag": "GODX",
+      "decimal_odds": 2.41,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.41493775933609955,
+      "implied_prob_fair": 0.3804627249357326,
+      "source": "match:795468"
+    },
+    {
+      "match_id": 795468,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53228",
+      "stage": "pre-match",
+      "team": "Xipto Esports",
+      "team_tag": "XIP",
+      "decimal_odds": 1.48,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6756756756756757,
+      "implied_prob_fair": 0.6195372750642673,
+      "source": "match:795468"
+    }
+  ]
+}

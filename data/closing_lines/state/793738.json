@@ -7,7 +7,7 @@
   "team2": "counterfeit",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-11-28T12:10:47.825784+00:00",
+  "captured_at": "2026-11-29T02:03:50.940192+00:00",
   "lines": [
     {
       "match_id": 793738,
@@ -39,16 +39,44 @@
     },
     {
       "match_id": 793738,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/52939",
+      "stage": "pre-match",
+      "team": "Shopify Rebellion Black",
+      "team_tag": "SRB",
+      "decimal_odds": 1.24,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8064516129032259,
+      "implied_prob_fair": 0.7494949494949495,
+      "source": "match:793738"
+    },
+    {
+      "match_id": 793738,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/52939",
+      "stage": "pre-match",
+      "team": "counterfeit",
+      "team_tag": "FAKE",
+      "decimal_odds": 3.71,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2695417789757412,
+      "implied_prob_fair": 0.2505050505050505,
+      "source": "match:793738"
+    },
+    {
+      "match_id": 793738,
       "bookmaker": "rainbet",
       "bet_url": "/rr/bet/52968",
       "stage": "pre-match",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 1.35,
+      "decimal_odds": 1.32,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7407407407407407,
-      "implied_prob_fair": 0.6931818181818181,
+      "implied_prob_raw": 0.7575757575757576,
+      "implied_prob_fair": 0.7079646017699115,
       "source": "match:793738"
     },
     {
@@ -58,11 +86,11 @@
       "stage": "pre-match",
       "team": "counterfeit",
       "team_tag": "FAKE",
-      "decimal_odds": 3.05,
+      "decimal_odds": 3.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3278688524590164,
-      "implied_prob_fair": 0.3068181818181818,
+      "implied_prob_raw": 0.3125,
+      "implied_prob_fair": 0.2920353982300885,
       "source": "match:793738"
     }
   ]

@@ -7,7 +7,7 @@
   "team2": "MeatZn",
   "event_name": "VCT 2027: Pacific Kickoff - Oceania Qualifier",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-11-28T11:52:57.762784+00:00",
+  "captured_at": "2026-11-29T01:40:14.233692+00:00",
   "lines": [
     {
       "match_id": 790435,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Bonkers",
       "team_tag": "BONK",
-      "decimal_odds": 1.46,
+      "decimal_odds": 1.34,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.684931506849315,
-      "implied_prob_fair": 0.6294416243654822,
+      "implied_prob_raw": 0.7462686567164178,
+      "implied_prob_fair": 0.680952380952381,
       "source": "match:790435"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "MeatZn",
       "team_tag": "MZN",
-      "decimal_odds": 2.48,
+      "decimal_odds": 2.86,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.40322580645161293,
-      "implied_prob_fair": 0.3705583756345178,
+      "implied_prob_raw": 0.3496503496503497,
+      "implied_prob_fair": 0.31904761904761914,
       "source": "match:790435"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Bonkers",
       "team_tag": "BONK",
-      "decimal_odds": 1.45,
+      "decimal_odds": 1.35,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6896551724137931,
-      "implied_prob_fair": 0.6282051282051282,
+      "implied_prob_raw": 0.7407407407407407,
+      "implied_prob_fair": 0.6770334928229664,
       "source": "match:790435"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "MeatZn",
       "team_tag": "MZN",
-      "decimal_odds": 2.45,
+      "decimal_odds": 2.83,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4081632653061224,
-      "implied_prob_fair": 0.37179487179487175,
+      "implied_prob_raw": 0.35335689045936397,
+      "implied_prob_fair": 0.3229665071770335,
       "source": "match:790435"
     }
   ]

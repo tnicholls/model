@@ -7,7 +7,7 @@
   "team2": "QoR",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-11-28T11:53:39.143121+00:00",
+  "captured_at": "2026-11-29T02:03:27.841813+00:00",
   "lines": [
     {
       "match_id": 793735,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Cloud9",
       "team_tag": "C9",
-      "decimal_odds": 1.12,
+      "decimal_odds": 1.16,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8928571428571428,
-      "implied_prob_fair": 0.8255451713395638,
+      "implied_prob_raw": 0.8620689655172414,
+      "implied_prob_fair": 0.8027210884353742,
       "source": "match:793735"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "QoR",
       "team_tag": "QOR",
-      "decimal_odds": 5.3,
+      "decimal_odds": 4.72,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.18867924528301888,
-      "implied_prob_fair": 0.17445482866043616,
+      "implied_prob_raw": 0.21186440677966104,
+      "implied_prob_fair": 0.19727891156462585,
       "source": "match:793735"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Cloud9",
       "team_tag": "C9",
-      "decimal_odds": 1.13,
+      "decimal_odds": 1.16,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8849557522123894,
-      "implied_prob_fair": 0.8242612752721618,
+      "implied_prob_raw": 0.8620689655172414,
+      "implied_prob_fair": 0.8013698630136986,
       "source": "match:793735"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "QoR",
       "team_tag": "QOR",
-      "decimal_odds": 5.3,
+      "decimal_odds": 4.68,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.18867924528301888,
-      "implied_prob_fair": 0.17573872472783827,
+      "implied_prob_raw": 0.2136752136752137,
+      "implied_prob_fair": 0.19863013698630136,
       "source": "match:793735"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "Cloud9",
       "team_tag": "C9",
-      "decimal_odds": 1.17,
+      "decimal_odds": 1.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8547008547008548,
-      "implied_prob_fair": 0.8006814310051107,
+      "implied_prob_raw": 0.8333333333333334,
+      "implied_prob_fair": 0.7777777777777778,
       "source": "match:793735"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "QoR",
       "team_tag": "QOR",
-      "decimal_odds": 4.7,
+      "decimal_odds": 4.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2127659574468085,
-      "implied_prob_fair": 0.19931856899488923,
+      "implied_prob_raw": 0.23809523809523808,
+      "implied_prob_fair": 0.2222222222222222,
       "source": "match:793735"
     }
   ]

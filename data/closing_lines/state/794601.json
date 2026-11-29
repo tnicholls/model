@@ -1,0 +1,41 @@
+{
+  "match_id": 794601,
+  "match_url": "/794601/jade-lions-vs-mc3d-esports-vct-2027-pacific-kickoff-southeast-asia-qualifier-1-ubf",
+  "date_display": "Sun, November 29, 2026",
+  "time_display": "9:00 AM",
+  "team1": "Jade Lions",
+  "team2": "MC3D Esports",
+  "event_name": "VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 1",
+  "series": "Playoffs\u2013Upper Final",
+  "captured_at": "2026-11-29T01:40:15.836732+00:00",
+  "lines": [
+    {
+      "match_id": 794601,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53225",
+      "stage": "pre-match",
+      "team": "Jade Lions",
+      "team_tag": "JADE",
+      "decimal_odds": 1.26,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7936507936507936,
+      "implied_prob_fair": 0.7266811279826465,
+      "source": "match:794601"
+    },
+    {
+      "match_id": 794601,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53225",
+      "stage": "pre-match",
+      "team": "MC3D Esports",
+      "team_tag": "MC3D",
+      "decimal_odds": 3.35,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.29850746268656714,
+      "implied_prob_fair": 0.2733188720173536,
+      "source": "match:794601"
+    }
+  ]
+}

@@ -7,7 +7,7 @@
   "team2": "Fire Flux Esports",
   "event_name": "VCT 2027: EMEA Kickoff - T\u00fcrkiye Qualifier",
   "series": "Playoffs\u2013Elimination (A)",
-  "captured_at": "2026-11-28T11:53:09.690679+00:00",
+  "captured_at": "2026-11-29T01:40:27.382826+00:00",
   "lines": [
     {
       "match_id": 793636,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Misa Esports",
       "team_tag": "MISA",
-      "decimal_odds": 3.91,
+      "decimal_odds": 3.62,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2557544757033248,
-      "implied_prob_fair": 0.236328125,
+      "implied_prob_raw": 0.27624309392265195,
+      "implied_prob_fair": 0.2551440329218107,
       "source": "match:793636"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Fire Flux Esports",
       "team_tag": "FF",
-      "decimal_odds": 1.21,
+      "decimal_odds": 1.24,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.763671875,
+      "implied_prob_raw": 0.8064516129032259,
+      "implied_prob_fair": 0.7448559670781892,
       "source": "match:793636"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Misa Esports",
       "team_tag": "MISA",
-      "decimal_odds": 3.95,
+      "decimal_odds": 3.66,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2531645569620253,
-      "implied_prob_fair": 0.23449612403100772,
+      "implied_prob_raw": 0.27322404371584696,
+      "implied_prob_fair": 0.2530612244897959,
       "source": "match:793636"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Fire Flux Esports",
       "team_tag": "FF",
-      "decimal_odds": 1.21,
+      "decimal_odds": 1.24,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7655038759689923,
+      "implied_prob_raw": 0.8064516129032259,
+      "implied_prob_fair": 0.7469387755102042,
       "source": "match:793636"
     },
     {

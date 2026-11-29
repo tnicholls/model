@@ -7,7 +7,7 @@
   "team2": "9z Globant",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Upper Semifinals",
-  "captured_at": "2026-11-28T11:53:16.379565+00:00",
+  "captured_at": "2026-11-29T01:40:38.924323+00:00",
   "lines": [
     {
       "match_id": 794842,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.8333333333333334,
       "implied_prob_fair": 0.7687861271676302,
+      "source": "match:794842"
+    },
+    {
+      "match_id": 794842,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53122",
+      "stage": "live",
+      "team": "University War",
+      "team_tag": "UW",
+      "decimal_odds": 4.14,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.24154589371980678,
+      "implied_prob_fair": 0.22180451127819548,
+      "source": "match:794842"
+    },
+    {
+      "match_id": 794842,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53122",
+      "stage": "live",
+      "team": "9z Globant",
+      "team_tag": "9ZG",
+      "decimal_odds": 1.18,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8474576271186441,
+      "implied_prob_fair": 0.7781954887218044,
       "source": "match:794842"
     }
   ]
