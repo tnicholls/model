@@ -7,36 +7,8 @@
   "team2": "2Game Esports",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Upper Semifinals",
-  "captured_at": "2026-11-29T23:40:16.661156+00:00",
+  "captured_at": "2026-11-29T23:56:47.580376+00:00",
   "lines": [
-    {
-      "match_id": 792049,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53188",
-      "stage": "live",
-      "team": "Team Solid",
-      "team_tag": "TSS",
-      "decimal_odds": 2.76,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.3623188405797102,
-      "implied_prob_fair": 0.3365384615384616,
-      "source": "match:792049"
-    },
-    {
-      "match_id": 792049,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53188",
-      "stage": "live",
-      "team": "2Game Esports",
-      "team_tag": "2G",
-      "decimal_odds": 1.4,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6634615384615385,
-      "source": "match:792049"
-    },
     {
       "match_id": 792049,
       "bookmaker": "rainbet",

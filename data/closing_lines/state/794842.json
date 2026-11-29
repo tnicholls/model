@@ -7,7 +7,7 @@
   "team2": "ARG.MIX",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Upper Semifinals",
-  "captured_at": "2026-11-29T23:40:15.044416+00:00",
+  "captured_at": "2026-11-29T23:56:46.080809+00:00",
   "lines": [
     {
       "match_id": 794842,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "University War",
       "team_tag": "UW",
-      "decimal_odds": 1.21,
+      "decimal_odds": 4.22,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7627450980392158,
+      "implied_prob_raw": 0.23696682464454977,
+      "implied_prob_fair": 0.21996303142329018,
       "source": "match:794842"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "ARG.MIX",
       "team_tag": "ARG.",
-      "decimal_odds": 3.89,
+      "decimal_odds": 1.19,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2570694087403599,
-      "implied_prob_fair": 0.2372549019607843,
+      "implied_prob_raw": 0.8403361344537815,
+      "implied_prob_fair": 0.7800369685767097,
       "source": "match:794842"
     }
   ]
