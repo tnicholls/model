@@ -7,36 +7,8 @@
   "team2": "Dplus Esports",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Upper Quarterfinals",
-  "captured_at": "2026-11-29T23:24:07.767468+00:00",
+  "captured_at": "2026-11-29T23:40:39.479442+00:00",
   "lines": [
-    {
-      "match_id": 795637,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53253",
-      "stage": "pre-match",
-      "team": "VARREL",
-      "team_tag": "VL",
-      "decimal_odds": 1.53,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.6535947712418301,
-      "implied_prob_fair": 0.6046511627906976,
-      "source": "match:795637"
-    },
-    {
-      "match_id": 795637,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53253",
-      "stage": "pre-match",
-      "team": "Dplus Esports",
-      "team_tag": "DK",
-      "decimal_odds": 2.34,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.4273504273504274,
-      "implied_prob_fair": 0.3953488372093023,
-      "source": "match:795637"
-    },
     {
       "match_id": 795637,
       "bookmaker": "rainbet",
