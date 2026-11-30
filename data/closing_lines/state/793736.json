@@ -7,7 +7,7 @@
   "team2": "Oafs",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-11-30T05:16:06.896454+00:00",
+  "captured_at": "2026-11-30T11:00:36.738637+00:00",
   "lines": [
     {
       "match_id": 793736,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.42,
+      "decimal_odds": 1.44,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7042253521126761,
-      "implied_prob_fair": 0.6561743341404359,
+      "implied_prob_raw": 0.6944444444444444,
+      "implied_prob_fair": 0.6444444444444445,
       "source": "match:793736"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Oafs",
       "team_tag": "OAF",
-      "decimal_odds": 2.71,
+      "decimal_odds": 2.61,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.36900369003690037,
-      "implied_prob_fair": 0.34382566585956414,
+      "implied_prob_raw": 0.3831417624521073,
+      "implied_prob_fair": 0.3555555555555556,
       "source": "match:793736"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.4,
+      "decimal_odds": 1.44,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6634615384615385,
+      "implied_prob_raw": 0.6944444444444444,
+      "implied_prob_fair": 0.6444444444444445,
       "source": "match:793736"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Oafs",
       "team_tag": "OAF",
-      "decimal_odds": 2.76,
+      "decimal_odds": 2.61,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3623188405797102,
-      "implied_prob_fair": 0.3365384615384616,
+      "implied_prob_raw": 0.3831417624521073,
+      "implied_prob_fair": 0.3555555555555556,
       "source": "match:793736"
     },
     {

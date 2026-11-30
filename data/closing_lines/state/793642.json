@@ -7,7 +7,7 @@
   "team2": "Be\u015fikta\u015f Esports",
   "event_name": "VCT 2027: EMEA Kickoff - T\u00fcrkiye Qualifier",
   "series": "Playoffs\u2013Decider (B)",
-  "captured_at": "2026-11-30T05:15:31.189208+00:00",
+  "captured_at": "2026-11-30T11:00:21.912903+00:00",
   "lines": [
     {
       "match_id": 793642,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 3.05,
+      "decimal_odds": 3.04,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3278688524590164,
-      "implied_prob_fair": 0.30045871559633036,
+      "implied_prob_raw": 0.32894736842105265,
+      "implied_prob_fair": 0.30275229357798167,
       "source": "match:793642"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "pre-match",
       "team": "Be\u015fikta\u015f Esports",
       "team_tag": "BJK",
-      "decimal_odds": 1.31,
+      "decimal_odds": 1.32,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7633587786259541,
-      "implied_prob_fair": 0.6995412844036698,
+      "implied_prob_raw": 0.7575757575757576,
+      "implied_prob_fair": 0.6972477064220183,
+      "source": "match:793642"
+    },
+    {
+      "match_id": 793642,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53255",
+      "stage": "pre-match",
+      "team": "PCIFIC Esports",
+      "team_tag": "PCF",
+      "decimal_odds": 3.06,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.32679738562091504,
+      "implied_prob_fair": 0.3029612756264237,
+      "source": "match:793642"
+    },
+    {
+      "match_id": 793642,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53255",
+      "stage": "pre-match",
+      "team": "Be\u015fikta\u015f Esports",
+      "team_tag": "BJK",
+      "decimal_odds": 1.33,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7518796992481203,
+      "implied_prob_fair": 0.6970387243735763,
       "source": "match:793642"
     },
     {

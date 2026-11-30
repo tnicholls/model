@@ -7,7 +7,7 @@
   "team2": "MF TEAM",
   "event_name": "VCT 2027: Pacific Kickoff - Thailand Qualifier 1",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-11-30T05:15:23.931436+00:00",
+  "captured_at": "2026-11-30T10:44:57.839858+00:00",
   "lines": [
     {
       "match_id": 795472,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 1.24,
+      "decimal_odds": 1.27,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8064516129032259,
-      "implied_prob_fair": 0.7389473684210526,
+      "implied_prob_raw": 0.7874015748031495,
+      "implied_prob_fair": 0.7233115468409587,
       "source": "match:795472"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "MF TEAM",
       "team_tag": "MF",
-      "decimal_odds": 3.51,
+      "decimal_odds": 3.32,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2849002849002849,
-      "implied_prob_fair": 0.26105263157894737,
+      "implied_prob_raw": 0.30120481927710846,
+      "implied_prob_fair": 0.27668845315904145,
       "source": "match:795472"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 1.24,
+      "decimal_odds": 1.26,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8064516129032259,
-      "implied_prob_fair": 0.7389473684210526,
+      "implied_prob_raw": 0.7936507936507936,
+      "implied_prob_fair": 0.728448275862069,
       "source": "match:795472"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "MF TEAM",
       "team_tag": "MF",
-      "decimal_odds": 3.51,
+      "decimal_odds": 3.38,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2849002849002849,
-      "implied_prob_fair": 0.26105263157894737,
+      "implied_prob_raw": 0.2958579881656805,
+      "implied_prob_fair": 0.27155172413793105,
       "source": "match:795472"
     }
   ]

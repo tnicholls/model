@@ -7,7 +7,7 @@
   "team2": "Fire Flux Esports",
   "event_name": "VCT 2027: EMEA Kickoff - T\u00fcrkiye Qualifier",
   "series": "Playoffs\u2013Decider (A)",
-  "captured_at": "2026-11-30T05:15:29.543876+00:00",
+  "captured_at": "2026-11-30T11:00:20.258823+00:00",
   "lines": [
     {
       "match_id": 793637,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Trigon Titans",
       "team_tag": "TRT",
-      "decimal_odds": 2.51,
+      "decimal_odds": 2.52,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.39840637450199207,
-      "implied_prob_fair": 0.36616161616161613,
+      "implied_prob_raw": 0.3968253968253968,
+      "implied_prob_fair": 0.36523929471032746,
       "source": "match:793637"
     },
     {
@@ -34,7 +34,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.6896551724137931,
-      "implied_prob_fair": 0.6338383838383838,
+      "implied_prob_fair": 0.6347607052896727,
       "source": "match:793637"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Trigon Titans",
       "team_tag": "TRT",
-      "decimal_odds": 2.4,
+      "decimal_odds": 2.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4166666666666667,
-      "implied_prob_fair": 0.38618925831202044,
+      "implied_prob_raw": 0.4132231404958678,
+      "implied_prob_fair": 0.38578680203045684,
       "source": "match:793637"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Fire Flux Esports",
       "team_tag": "FF",
-      "decimal_odds": 1.51,
+      "decimal_odds": 1.52,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6622516556291391,
-      "implied_prob_fair": 0.6138107416879796,
+      "implied_prob_raw": 0.6578947368421053,
+      "implied_prob_fair": 0.6142131979695432,
       "source": "match:793637"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "Trigon Titans",
       "team_tag": "TRT",
-      "decimal_odds": 2.62,
+      "decimal_odds": 2.5,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.38167938931297707,
-      "implied_prob_fair": 0.3562653562653562,
+      "implied_prob_raw": 0.4,
+      "implied_prob_fair": 0.37343358395989973,
       "source": "match:793637"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "Fire Flux Esports",
       "team_tag": "FF",
-      "decimal_odds": 1.45,
+      "decimal_odds": 1.49,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6896551724137931,
-      "implied_prob_fair": 0.6437346437346437,
+      "implied_prob_raw": 0.6711409395973155,
+      "implied_prob_fair": 0.6265664160401002,
       "source": "match:793637"
     }
   ]
