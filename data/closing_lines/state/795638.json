@@ -7,7 +7,7 @@
   "team2": "30 Attack",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Upper Quarterfinals",
-  "captured_at": "2026-11-30T04:16:34.777769+00:00",
+  "captured_at": "2026-11-30T04:33:03.854744+00:00",
   "lines": [
     {
       "match_id": 795638,
@@ -39,8 +39,8 @@
     },
     {
       "match_id": 795638,
-      "bookmaker": "rainbet",
-      "bet_url": "/rr/bet/53273",
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53270",
       "stage": "pre-match",
       "team": "KIWOOM DRX",
       "team_tag": "KRX",
@@ -48,7 +48,35 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.8403361344537815,
-      "implied_prob_fair": 0.7871198568872988,
+      "implied_prob_fair": 0.7771535580524345,
+      "source": "match:795638"
+    },
+    {
+      "match_id": 795638,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53270",
+      "stage": "pre-match",
+      "team": "30 Attack",
+      "team_tag": "30AT",
+      "decimal_odds": 4.15,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.24096385542168672,
+      "implied_prob_fair": 0.2228464419475655,
+      "source": "match:795638"
+    },
+    {
+      "match_id": 795638,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53273",
+      "stage": "pre-match",
+      "team": "KIWOOM DRX",
+      "team_tag": "KRX",
+      "decimal_odds": 1.2,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8333333333333334,
+      "implied_prob_fair": 0.7818181818181817,
       "source": "match:795638"
     },
     {
@@ -58,11 +86,11 @@
       "stage": "pre-match",
       "team": "30 Attack",
       "team_tag": "30AT",
-      "decimal_odds": 4.4,
+      "decimal_odds": 4.3,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.22727272727272727,
-      "implied_prob_fair": 0.21288014311270126,
+      "implied_prob_raw": 0.23255813953488372,
+      "implied_prob_fair": 0.21818181818181814,
       "source": "match:795638"
     }
   ]
