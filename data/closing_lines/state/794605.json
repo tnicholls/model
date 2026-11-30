@@ -7,7 +7,7 @@
   "team2": "Oasis Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 1",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-11-29T22:47:37.920994+00:00",
+  "captured_at": "2026-11-30T00:46:21.249670+00:00",
   "lines": [
     {
       "match_id": 794605,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "MC3D Esports",
       "team_tag": "MC3D",
-      "decimal_odds": 2.27,
+      "decimal_odds": 2.25,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.44052863436123346,
-      "implied_prob_fair": 0.4041994750656168,
+      "implied_prob_raw": 0.4444444444444444,
+      "implied_prob_fair": 0.4078947368421052,
       "source": "match:794605"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Oasis Gaming",
       "team_tag": "OAS",
-      "decimal_odds": 1.54,
+      "decimal_odds": 1.55,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6493506493506493,
-      "implied_prob_fair": 0.5958005249343833,
+      "implied_prob_raw": 0.6451612903225806,
+      "implied_prob_fair": 0.5921052631578947,
       "source": "match:794605"
     }
   ]
