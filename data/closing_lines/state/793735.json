@@ -7,7 +7,7 @@
   "team2": "QoR",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-11-30T23:35:37.662747+00:00",
+  "captured_at": "2026-11-30T23:52:07.533854+00:00",
   "lines": [
     {
       "match_id": 793735,
@@ -27,6 +27,34 @@
       "match_id": 793735,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/52920",
+      "stage": "pre-match",
+      "team": "QoR",
+      "team_tag": "QOR",
+      "decimal_odds": 4.53,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.22075055187637968,
+      "implied_prob_fair": 0.20526315789473681,
+      "source": "match:793735"
+    },
+    {
+      "match_id": 793735,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/52937",
+      "stage": "pre-match",
+      "team": "Cloud9",
+      "team_tag": "C9",
+      "decimal_odds": 1.17,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8547008547008548,
+      "implied_prob_fair": 0.7947368421052632,
+      "source": "match:793735"
+    },
+    {
+      "match_id": 793735,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/52937",
       "stage": "pre-match",
       "team": "QoR",
       "team_tag": "QOR",
