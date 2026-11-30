@@ -7,7 +7,7 @@
   "team2": "Be\u015fikta\u015f Esports",
   "event_name": "VCT 2027: EMEA Kickoff - T\u00fcrkiye Qualifier",
   "series": "Playoffs\u2013Decider (B)",
-  "captured_at": "2026-11-30T03:10:23.473236+00:00",
+  "captured_at": "2026-11-30T03:26:55.323903+00:00",
   "lines": [
     {
       "match_id": 793642,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.7633587786259541,
       "implied_prob_fair": 0.6995412844036698,
+      "source": "match:793642"
+    },
+    {
+      "match_id": 793642,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53255",
+      "stage": "pre-match",
+      "team": "PCIFIC Esports",
+      "team_tag": "PCF",
+      "decimal_odds": 3.08,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3246753246753247,
+      "implied_prob_fair": 0.3,
+      "source": "match:793642"
+    },
+    {
+      "match_id": 793642,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53255",
+      "stage": "pre-match",
+      "team": "Be\u015fikta\u015f Esports",
+      "team_tag": "BJK",
+      "decimal_odds": 1.32,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7575757575757576,
+      "implied_prob_fair": 0.7,
       "source": "match:793642"
     },
     {
