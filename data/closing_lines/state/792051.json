@@ -7,7 +7,7 @@
   "team2": "Mafiosos",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Round 2",
-  "captured_at": "2026-11-30T17:11:38.415307+00:00",
+  "captured_at": "2026-11-30T17:28:08.515664+00:00",
   "lines": [
     {
       "match_id": 792051,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.4716981132075471,
       "implied_prob_fair": 0.4331550802139037,
+      "source": "match:792051"
+    },
+    {
+      "match_id": 792051,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53296",
+      "stage": "pre-match",
+      "team": "Next",
+      "team_tag": "NXT",
+      "decimal_odds": 1.6,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.625,
+      "implied_prob_fair": 0.5675675675675675,
+      "source": "match:792051"
+    },
+    {
+      "match_id": 792051,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53296",
+      "stage": "pre-match",
+      "team": "Mafiosos",
+      "team_tag": "MAFI",
+      "decimal_odds": 2.1,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.47619047619047616,
+      "implied_prob_fair": 0.4324324324324324,
       "source": "match:792051"
     },
     {
