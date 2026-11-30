@@ -7,7 +7,7 @@
   "team2": "30 Attack",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Upper Quarterfinals",
-  "captured_at": "2026-11-30T11:00:31.737599+00:00",
+  "captured_at": "2026-11-30T16:37:47.934522+00:00",
   "lines": [
     {
       "match_id": 795638,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "KIWOOM DRX",
       "team_tag": "KRX",
-      "decimal_odds": 1.2,
+      "decimal_odds": 1.26,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8333333333333334,
-      "implied_prob_fair": 0.7740112994350282,
+      "implied_prob_raw": 0.7936507936507936,
+      "implied_prob_fair": 0.7402061855670102,
       "source": "match:795638"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "pre-match",
       "team": "30 Attack",
       "team_tag": "30AT",
-      "decimal_odds": 4.11,
+      "decimal_odds": 3.59,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.24330900243309,
-      "implied_prob_fair": 0.22598870056497172,
+      "implied_prob_raw": 0.2785515320334262,
+      "implied_prob_fair": 0.25979381443298966,
+      "source": "match:795638"
+    },
+    {
+      "match_id": 795638,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53270",
+      "stage": "pre-match",
+      "team": "KIWOOM DRX",
+      "team_tag": "KRX",
+      "decimal_odds": 1.29,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7751937984496123,
+      "implied_prob_fair": 0.7278481012658228,
+      "source": "match:795638"
+    },
+    {
+      "match_id": 795638,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53270",
+      "stage": "pre-match",
+      "team": "30 Attack",
+      "team_tag": "30AT",
+      "decimal_odds": 3.45,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2898550724637681,
+      "implied_prob_fair": 0.2721518987341772,
       "source": "match:795638"
     },
     {
