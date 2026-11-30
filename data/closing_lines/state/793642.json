@@ -7,7 +7,7 @@
   "team2": "Be\u015fikta\u015f Esports",
   "event_name": "VCT 2027: EMEA Kickoff - T\u00fcrkiye Qualifier",
   "series": "Playoffs\u2013Decider (B)",
-  "captured_at": "2026-11-30T19:43:57.035844+00:00",
+  "captured_at": "2026-11-30T20:00:26.410603+00:00",
   "lines": [
     {
       "match_id": 793642,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 1.26,
+      "decimal_odds": 1.11,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7936507936507936,
-      "implied_prob_fair": 0.7352941176470589,
+      "implied_prob_raw": 0.9009009009009008,
+      "implied_prob_fair": 0.8370044052863437,
       "source": "match:793642"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Be\u015fikta\u015f Esports",
       "team_tag": "BJK",
-      "decimal_odds": 3.5,
+      "decimal_odds": 5.7,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2857142857142857,
-      "implied_prob_fair": 0.2647058823529412,
+      "implied_prob_raw": 0.17543859649122806,
+      "implied_prob_fair": 0.1629955947136564,
       "source": "match:793642"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 1.3,
+      "decimal_odds": 1.14,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7692307692307692,
-      "implied_prob_fair": 0.7192224622030238,
+      "implied_prob_raw": 0.8771929824561404,
+      "implied_prob_fair": 0.8283132530120482,
       "source": "match:793642"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Be\u015fikta\u015f Esports",
       "team_tag": "BJK",
-      "decimal_odds": 3.33,
+      "decimal_odds": 5.5,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3003003003003003,
-      "implied_prob_fair": 0.2807775377969763,
+      "implied_prob_raw": 0.18181818181818182,
+      "implied_prob_fair": 0.1716867469879518,
       "source": "match:793642"
     },
     {
