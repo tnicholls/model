@@ -1,0 +1,41 @@
+{
+  "match_id": 795959,
+  "match_url": "/795959/amenochihare-vs-reject-vct-2027-pacific-kickoff-japan-qualifier-ubqf",
+  "date_display": "Wed, December 2, 2026",
+  "time_display": "9:00 AM",
+  "team1": "amenochihare",
+  "team2": "REJECT",
+  "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+  "series": "Playoffs\u2013Upper Quarterfinals",
+  "captured_at": "2026-11-30T23:35:45.467523+00:00",
+  "lines": [
+    {
+      "match_id": 795959,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53333",
+      "stage": "pre-match",
+      "team": "amenochihare",
+      "team_tag": "AMHR",
+      "decimal_odds": 4.23,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.23640661938534277,
+      "implied_prob_fair": 0.2195571955719557,
+      "source": "match:795959"
+    },
+    {
+      "match_id": 795959,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53333",
+      "stage": "pre-match",
+      "team": "REJECT",
+      "team_tag": "RC",
+      "decimal_odds": 1.19,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8403361344537815,
+      "implied_prob_fair": 0.7804428044280443,
+      "source": "match:795959"
+    }
+  ]
+}
