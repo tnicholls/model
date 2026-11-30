@@ -7,7 +7,7 @@
   "team2": "For You",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Upper Quarterfinals",
-  "captured_at": "2026-11-30T03:59:41.184707+00:00",
+  "captured_at": "2026-11-30T04:16:11.550261+00:00",
   "lines": [
     {
       "match_id": 795635,
@@ -27,6 +27,34 @@
       "match_id": 795635,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53271",
+      "stage": "pre-match",
+      "team": "For You",
+      "team_tag": "FY",
+      "decimal_odds": 8.9,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.11235955056179775,
+      "implied_prob_fair": 0.10462776659959759,
+      "source": "match:795635"
+    },
+    {
+      "match_id": 795635,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53266",
+      "stage": "pre-match",
+      "team": "Nongshim RedForce",
+      "team_tag": "NS",
+      "decimal_odds": 1.04,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.9615384615384615,
+      "implied_prob_fair": 0.8953722334004024,
+      "source": "match:795635"
+    },
+    {
+      "match_id": 795635,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53266",
       "stage": "pre-match",
       "team": "For You",
       "team_tag": "FY",
