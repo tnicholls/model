@@ -7,7 +7,7 @@
   "team2": "Dplus Esports",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Upper Quarterfinals",
-  "captured_at": "2026-11-30T21:33:38.786313+00:00",
+  "captured_at": "2026-11-30T21:50:14.289669+00:00",
   "lines": [
     {
       "match_id": 795637,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "VARREL",
       "team_tag": "VL",
-      "decimal_odds": 1.49,
+      "decimal_odds": 1.43,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6711409395973155,
-      "implied_prob_fair": 0.6237373737373738,
+      "implied_prob_raw": 0.6993006993006994,
+      "implied_prob_fair": 0.6495098039215685,
       "source": "match:795637"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Dplus Esports",
       "team_tag": "DK",
-      "decimal_odds": 2.47,
+      "decimal_odds": 2.65,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4048582995951417,
-      "implied_prob_fair": 0.37626262626262624,
+      "implied_prob_raw": 0.37735849056603776,
+      "implied_prob_fair": 0.35049019607843135,
       "source": "match:795637"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "VARREL",
       "team_tag": "VL",
-      "decimal_odds": 1.49,
+      "decimal_odds": 1.39,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6711409395973155,
-      "implied_prob_fair": 0.6246851385390428,
+      "implied_prob_raw": 0.7194244604316548,
+      "implied_prob_fair": 0.6658653846153846,
       "source": "match:795637"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Dplus Esports",
       "team_tag": "DK",
-      "decimal_odds": 2.48,
+      "decimal_odds": 2.77,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.40322580645161293,
-      "implied_prob_fair": 0.3753148614609572,
+      "implied_prob_raw": 0.36101083032490977,
+      "implied_prob_fair": 0.33413461538461536,
       "source": "match:795637"
     },
     {
