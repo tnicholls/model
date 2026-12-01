@@ -7,7 +7,7 @@
   "team2": "Bar\u00e7a eSports",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Semifinals (B)",
-  "captured_at": "2026-12-01T06:27:11.190922+00:00",
+  "captured_at": "2026-12-01T12:08:31.078493+00:00",
   "lines": [
     {
       "match_id": 795822,
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "UCAM Esports Club",
       "team_tag": "UCAM",
-      "decimal_odds": 2.48,
+      "decimal_odds": 2.56,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.40322580645161293,
-      "implied_prob_fair": 0.37688442211055284,
+      "implied_prob_raw": 0.390625,
+      "implied_prob_fair": 0.3647642679900745,
       "source": "match:795822"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "Bar\u00e7a eSports",
       "team_tag": "BAR",
-      "decimal_odds": 1.5,
+      "decimal_odds": 1.47,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6666666666666666,
-      "implied_prob_fair": 0.6231155778894473,
+      "implied_prob_raw": 0.6802721088435374,
+      "implied_prob_fair": 0.6352357320099257,
       "source": "match:795822"
     }
   ]

@@ -7,7 +7,7 @@
   "team2": "Wildcard",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-12-01T06:26:43.440609+00:00",
+  "captured_at": "2026-12-01T11:33:37.516695+00:00",
   "lines": [
     {
       "match_id": 793737,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.39,
+      "decimal_odds": 1.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7194244604316548,
-      "implied_prob_fair": 0.6682577565632459,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6799065420560747,
       "source": "match:793737"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Wildcard",
       "team_tag": "WC",
-      "decimal_odds": 2.8,
+      "decimal_odds": 2.91,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.35714285714285715,
-      "implied_prob_fair": 0.3317422434367542,
+      "implied_prob_raw": 0.3436426116838488,
+      "implied_prob_fair": 0.3200934579439252,
       "source": "match:793737"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.44,
+      "decimal_odds": 1.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6944444444444444,
-      "implied_prob_fair": 0.6513317191283292,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6799065420560747,
       "source": "match:793737"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Wildcard",
       "team_tag": "WC",
-      "decimal_odds": 2.69,
+      "decimal_odds": 2.91,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3717472118959108,
-      "implied_prob_fair": 0.34866828087167073,
+      "implied_prob_raw": 0.3436426116838488,
+      "implied_prob_fair": 0.3200934579439252,
       "source": "match:793737"
     },
     {
