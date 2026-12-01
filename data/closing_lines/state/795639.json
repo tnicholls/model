@@ -7,7 +7,7 @@
   "team2": "Not Outdone Anywhere",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Upper Semifinals",
-  "captured_at": "2026-12-01T02:21:17.268964+00:00",
+  "captured_at": "2026-12-01T02:37:48.109110+00:00",
   "lines": [
     {
       "match_id": 795639,
@@ -39,8 +39,8 @@
     },
     {
       "match_id": 795639,
-      "bookmaker": "rainbet",
-      "bet_url": "/rr/bet/53334",
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53325",
       "stage": "pre-match",
       "team": "Nongshim RedForce",
       "team_tag": "NS",
@@ -48,7 +48,35 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.9345794392523364,
-      "implied_prob_fair": 0.8736717827626918,
+      "implied_prob_fair": 0.8706166868198306,
+      "source": "match:795639"
+    },
+    {
+      "match_id": 795639,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53325",
+      "stage": "pre-match",
+      "team": "Not Outdone Anywhere",
+      "team_tag": "NOA",
+      "decimal_odds": 7.2,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.1388888888888889,
+      "implied_prob_fair": 0.1293833131801693,
+      "source": "match:795639"
+    },
+    {
+      "match_id": 795639,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53334",
+      "stage": "pre-match",
+      "team": "Nongshim RedForce",
+      "team_tag": "NS",
+      "decimal_odds": 1.09,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.9174311926605504,
+      "implied_prob_fair": 0.861850443599493,
       "source": "match:795639"
     },
     {
@@ -58,11 +86,11 @@
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
-      "decimal_odds": 7.4,
+      "decimal_odds": 6.8,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.13513513513513511,
-      "implied_prob_fair": 0.1263282172373081,
+      "implied_prob_raw": 0.14705882352941177,
+      "implied_prob_fair": 0.13814955640050697,
       "source": "match:795639"
     }
   ]

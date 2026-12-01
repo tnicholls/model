@@ -7,7 +7,7 @@
   "team2": "REJECT",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-01T02:21:26.512009+00:00",
+  "captured_at": "2026-12-01T02:37:57.560555+00:00",
   "lines": [
     {
       "match_id": 795959,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "amenochihare",
       "team_tag": "AMHR",
-      "decimal_odds": 4.23,
+      "decimal_odds": 4.17,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.23640661938534277,
-      "implied_prob_fair": 0.2195571955719557,
+      "implied_prob_raw": 0.23980815347721823,
+      "implied_prob_fair": 0.223463687150838,
       "source": "match:795959"
     },
     {
@@ -30,39 +30,11 @@
       "stage": "pre-match",
       "team": "REJECT",
       "team_tag": "RC",
-      "decimal_odds": 1.19,
+      "decimal_odds": 1.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8403361344537815,
-      "implied_prob_fair": 0.7804428044280443,
-      "source": "match:795959"
-    },
-    {
-      "match_id": 795959,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53339",
-      "stage": "pre-match",
-      "team": "amenochihare",
-      "team_tag": "AMHR",
-      "decimal_odds": 4.15,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.24096385542168672,
-      "implied_prob_fair": 0.2228464419475655,
-      "source": "match:795959"
-    },
-    {
-      "match_id": 795959,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53339",
-      "stage": "pre-match",
-      "team": "REJECT",
-      "team_tag": "RC",
-      "decimal_odds": 1.19,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.8403361344537815,
-      "implied_prob_fair": 0.7771535580524345,
+      "implied_prob_raw": 0.8333333333333334,
+      "implied_prob_fair": 0.776536312849162,
       "source": "match:795959"
     }
   ]
