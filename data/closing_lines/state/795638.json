@@ -7,7 +7,7 @@
   "team2": "30 Attack",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-01T05:22:48.940830+00:00",
+  "captured_at": "2026-12-01T06:10:06.833653+00:00",
   "lines": [
     {
       "match_id": 795638,
@@ -39,44 +39,16 @@
     },
     {
       "match_id": 795638,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53270",
-      "stage": "pre-match",
-      "team": "KIWOOM DRX",
-      "team_tag": "KRX",
-      "decimal_odds": 1.28,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.78125,
-      "implied_prob_fair": 0.73109243697479,
-      "source": "match:795638"
-    },
-    {
-      "match_id": 795638,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53270",
-      "stage": "pre-match",
-      "team": "30 Attack",
-      "team_tag": "30AT",
-      "decimal_odds": 3.48,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.28735632183908044,
-      "implied_prob_fair": 0.2689075630252101,
-      "source": "match:795638"
-    },
-    {
-      "match_id": 795638,
       "bookmaker": "rainbet",
       "bet_url": "/rr/bet/53273",
       "stage": "pre-match",
       "team": "KIWOOM DRX",
       "team_tag": "KRX",
-      "decimal_odds": 1.21,
+      "decimal_odds": 1.23,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7763401109057302,
+      "implied_prob_raw": 0.8130081300813008,
+      "implied_prob_fair": 0.7578740157480315,
       "source": "match:795638"
     },
     {
@@ -86,11 +58,11 @@
       "stage": "pre-match",
       "team": "30 Attack",
       "team_tag": "30AT",
-      "decimal_odds": 4.2,
+      "decimal_odds": 3.85,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.23809523809523808,
-      "implied_prob_fair": 0.22365988909426987,
+      "implied_prob_raw": 0.2597402597402597,
+      "implied_prob_fair": 0.24212598425196846,
       "source": "match:795638"
     }
   ]
