@@ -7,7 +7,7 @@
   "team2": "QoR",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-12-01T21:45:43.969926+00:00",
+  "captured_at": "2026-12-01T22:02:14.376148+00:00",
   "lines": [
     {
       "match_id": 793735,
@@ -20,7 +20,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.8474576271186441,
-      "implied_prob_fair": 0.7877697841726619,
+      "implied_prob_fair": 0.7911504424778761,
       "source": "match:793735"
     },
     {
@@ -30,39 +30,39 @@
       "stage": "pre-match",
       "team": "QoR",
       "team_tag": "QOR",
-      "decimal_odds": 4.38,
+      "decimal_odds": 4.47,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.22831050228310504,
-      "implied_prob_fair": 0.21223021582733814,
+      "implied_prob_raw": 0.2237136465324385,
+      "implied_prob_fair": 0.20884955752212392,
       "source": "match:793735"
     },
     {
       "match_id": 793735,
       "bookmaker": "thunderpick",
       "bet_url": "/rr/bet/52937",
-      "stage": "pre-match",
+      "stage": "live",
       "team": "Cloud9",
       "team_tag": "C9",
-      "decimal_odds": 1.18,
+      "decimal_odds": 1.17,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8474576271186441,
-      "implied_prob_fair": 0.7881508078994613,
+      "implied_prob_raw": 0.8547008547008548,
+      "implied_prob_fair": 0.7950963222416814,
       "source": "match:793735"
     },
     {
       "match_id": 793735,
       "bookmaker": "thunderpick",
       "bet_url": "/rr/bet/52937",
-      "stage": "pre-match",
+      "stage": "live",
       "team": "QoR",
       "team_tag": "QOR",
-      "decimal_odds": 4.39,
+      "decimal_odds": 4.54,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.22779043280182235,
-      "implied_prob_fair": 0.2118491921005386,
+      "implied_prob_raw": 0.22026431718061673,
+      "implied_prob_fair": 0.20490367775831872,
       "source": "match:793735"
     },
     {

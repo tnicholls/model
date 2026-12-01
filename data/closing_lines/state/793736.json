@@ -7,7 +7,7 @@
   "team2": "Oafs",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-12-01T21:45:45.467149+00:00",
+  "captured_at": "2026-12-01T22:02:15.849966+00:00",
   "lines": [
     {
       "match_id": 793736,
@@ -41,7 +41,7 @@
       "match_id": 793736,
       "bookmaker": "thunderpick",
       "bet_url": "/rr/bet/52938",
-      "stage": "pre-match",
+      "stage": "live",
       "team": "YFP",
       "team_tag": "YFP",
       "decimal_odds": 1.86,
@@ -55,7 +55,7 @@
       "match_id": 793736,
       "bookmaker": "thunderpick",
       "bet_url": "/rr/bet/52938",
-      "stage": "pre-match",
+      "stage": "live",
       "team": "Oafs",
       "team_tag": "OAF",
       "decimal_odds": 1.86,
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.89,
+      "decimal_odds": 1.85,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5291005291005292,
-      "implied_prob_fair": 0.4946524064171124,
+      "implied_prob_raw": 0.5405405405405405,
+      "implied_prob_fair": 0.5053475935828876,
       "source": "match:793736"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "Oafs",
       "team_tag": "OAF",
-      "decimal_odds": 1.85,
+      "decimal_odds": 1.89,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5405405405405405,
-      "implied_prob_fair": 0.5053475935828876,
+      "implied_prob_raw": 0.5291005291005292,
+      "implied_prob_fair": 0.4946524064171124,
       "source": "match:793736"
     }
   ]
