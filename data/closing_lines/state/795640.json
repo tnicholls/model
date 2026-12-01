@@ -7,7 +7,7 @@
   "team2": "KIWOOM DRX",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Upper Semifinals",
-  "captured_at": "2026-12-01T17:59:23.387109+00:00",
+  "captured_at": "2026-12-01T18:17:38.700187+00:00",
   "lines": [
     {
       "match_id": 795640,
@@ -63,6 +63,34 @@
       "payout": null,
       "implied_prob_raw": 0.39840637450199207,
       "implied_prob_fair": 0.36934673366834175,
+      "source": "match:795640"
+    },
+    {
+      "match_id": 795640,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53365",
+      "stage": "pre-match",
+      "team": "VARREL",
+      "team_tag": "VL",
+      "decimal_odds": 1.51,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6622516556291391,
+      "implied_prob_fair": 0.6196473551637279,
+      "source": "match:795640"
+    },
+    {
+      "match_id": 795640,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53365",
+      "stage": "pre-match",
+      "team": "KIWOOM DRX",
+      "team_tag": "KRX",
+      "decimal_odds": 2.46,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4065040650406504,
+      "implied_prob_fair": 0.380352644836272,
       "source": "match:795640"
     }
   ]

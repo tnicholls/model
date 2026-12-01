@@ -7,7 +7,7 @@
   "team2": "30 Attack",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-01T17:59:28.115067+00:00",
+  "captured_at": "2026-12-01T18:17:43.515053+00:00",
   "lines": [
     {
       "match_id": 795644,
@@ -63,6 +63,34 @@
       "payout": null,
       "implied_prob_raw": 0.31746031746031744,
       "implied_prob_fair": 0.2984409799554566,
+      "source": "match:795644"
+    },
+    {
+      "match_id": 795644,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53366",
+      "stage": "pre-match",
+      "team": "Dplus Esports",
+      "team_tag": "DK",
+      "decimal_odds": 1.37,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6836027713625867,
+      "source": "match:795644"
+    },
+    {
+      "match_id": 795644,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53366",
+      "stage": "pre-match",
+      "team": "30 Attack",
+      "team_tag": "30AT",
+      "decimal_odds": 2.96,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.33783783783783783,
+      "implied_prob_fair": 0.31639722863741343,
       "source": "match:795644"
     }
   ]
