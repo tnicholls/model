@@ -7,7 +7,7 @@
   "team2": "Wildcard",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-12-01T02:04:47.936879+00:00",
+  "captured_at": "2026-12-01T02:21:22.006470+00:00",
   "lines": [
     {
       "match_id": 793737,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.35714285714285715,
       "implied_prob_fair": 0.3317422434367542,
+      "source": "match:793737"
+    },
+    {
+      "match_id": 793737,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/52940",
+      "stage": "pre-match",
+      "team": "ENVY",
+      "team_tag": "ENVY",
+      "decimal_odds": 1.44,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6944444444444444,
+      "implied_prob_fair": 0.6513317191283292,
+      "source": "match:793737"
+    },
+    {
+      "match_id": 793737,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/52940",
+      "stage": "pre-match",
+      "team": "Wildcard",
+      "team_tag": "WC",
+      "decimal_odds": 2.69,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3717472118959108,
+      "implied_prob_fair": 0.34866828087167073,
       "source": "match:793737"
     },
     {

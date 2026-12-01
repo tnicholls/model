@@ -7,7 +7,7 @@
   "team2": "Murash Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-01T02:04:57.799129+00:00",
+  "captured_at": "2026-12-01T02:21:31.213805+00:00",
   "lines": [
     {
       "match_id": 795960,
@@ -63,6 +63,34 @@
       "payout": null,
       "implied_prob_raw": 0.2506265664160401,
       "implied_prob_fair": 0.23121387283236994,
+      "source": "match:795960"
+    },
+    {
+      "match_id": 795960,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53345",
+      "stage": "pre-match",
+      "team": "DetonatioN FocusMe",
+      "team_tag": "DFM",
+      "decimal_odds": 1.22,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.819672131147541,
+      "implied_prob_fair": 0.7640232108317214,
+      "source": "match:795960"
+    },
+    {
+      "match_id": 795960,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53345",
+      "stage": "pre-match",
+      "team": "Murash Gaming",
+      "team_tag": "MRG",
+      "decimal_odds": 3.95,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2531645569620253,
+      "implied_prob_fair": 0.2359767891682785,
       "source": "match:795960"
     }
   ]

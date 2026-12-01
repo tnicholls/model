@@ -7,7 +7,7 @@
   "team2": "Not Outdone Anywhere",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Upper Semifinals",
-  "captured_at": "2026-12-01T02:04:42.984995+00:00",
+  "captured_at": "2026-12-01T02:21:17.268964+00:00",
   "lines": [
     {
       "match_id": 795639,
@@ -27,34 +27,6 @@
       "match_id": 795639,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53323",
-      "stage": "pre-match",
-      "team": "Not Outdone Anywhere",
-      "team_tag": "NOA",
-      "decimal_odds": 7.2,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.1388888888888889,
-      "implied_prob_fair": 0.1293833131801693,
-      "source": "match:795639"
-    },
-    {
-      "match_id": 795639,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53325",
-      "stage": "pre-match",
-      "team": "Nongshim RedForce",
-      "team_tag": "NS",
-      "decimal_odds": 1.07,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.9345794392523364,
-      "implied_prob_fair": 0.8706166868198306,
-      "source": "match:795639"
-    },
-    {
-      "match_id": 795639,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53325",
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
