@@ -7,7 +7,7 @@
   "team2": "Wildcard",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-12-01T23:41:40.249678+00:00",
+  "captured_at": "2026-12-01T23:58:09.315568+00:00",
   "lines": [
     {
       "match_id": 793737,
@@ -20,7 +20,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6642685851318946,
+      "implied_prob_fair": 0.6650717703349281,
       "source": "match:793737"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Wildcard",
       "team_tag": "WC",
-      "decimal_odds": 2.77,
+      "decimal_odds": 2.78,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.36101083032490977,
-      "implied_prob_fair": 0.33573141486810554,
+      "implied_prob_raw": 0.3597122302158274,
+      "implied_prob_fair": 0.3349282296650718,
       "source": "match:793737"
     },
     {
@@ -48,7 +48,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6634615384615385,
+      "implied_prob_fair": 0.6642685851318946,
       "source": "match:793737"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Wildcard",
       "team_tag": "WC",
-      "decimal_odds": 2.76,
+      "decimal_odds": 2.77,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3623188405797102,
-      "implied_prob_fair": 0.3365384615384616,
+      "implied_prob_raw": 0.36101083032490977,
+      "implied_prob_fair": 0.33573141486810554,
       "source": "match:793737"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.46,
+      "decimal_odds": 1.49,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.684931506849315,
-      "implied_prob_fair": 0.6403940886699507,
+      "implied_prob_raw": 0.6711409395973155,
+      "implied_prob_fair": 0.6284289276807979,
       "source": "match:793737"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "Wildcard",
       "team_tag": "WC",
-      "decimal_odds": 2.6,
+      "decimal_odds": 2.52,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3846153846153846,
-      "implied_prob_fair": 0.3596059113300492,
+      "implied_prob_raw": 0.3968253968253968,
+      "implied_prob_fair": 0.37157107231920194,
       "source": "match:793737"
     }
   ]
