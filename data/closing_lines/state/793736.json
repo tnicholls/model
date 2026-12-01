@@ -7,7 +7,7 @@
   "team2": "Oafs",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-12-01T21:12:44.346110+00:00",
+  "captured_at": "2026-12-01T21:29:13.831577+00:00",
   "lines": [
     {
       "match_id": 793736,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.68,
+      "decimal_odds": 1.78,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5952380952380952,
-      "implied_prob_fair": 0.5531914893617021,
+      "implied_prob_raw": 0.5617977528089888,
+      "implied_prob_fair": 0.5227882037533512,
       "source": "match:793736"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Oafs",
       "team_tag": "OAF",
-      "decimal_odds": 2.08,
+      "decimal_odds": 1.95,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4807692307692307,
-      "implied_prob_fair": 0.44680851063829785,
+      "implied_prob_raw": 0.5128205128205129,
+      "implied_prob_fair": 0.47721179624664883,
       "source": "match:793736"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.69,
+      "decimal_odds": 1.84,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.591715976331361,
-      "implied_prob_fair": 0.5493333333333332,
+      "implied_prob_raw": 0.5434782608695652,
+      "implied_prob_fair": 0.5053763440860215,
       "source": "match:793736"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Oafs",
       "team_tag": "OAF",
-      "decimal_odds": 2.06,
+      "decimal_odds": 1.88,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4854368932038835,
-      "implied_prob_fair": 0.4506666666666666,
+      "implied_prob_raw": 0.5319148936170213,
+      "implied_prob_fair": 0.4946236559139785,
       "source": "match:793736"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.81,
+      "decimal_odds": 1.84,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5524861878453039,
-      "implied_prob_fair": 0.5173333333333333,
+      "implied_prob_raw": 0.5434782608695652,
+      "implied_prob_fair": 0.5080213903743315,
       "source": "match:793736"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "Oafs",
       "team_tag": "OAF",
-      "decimal_odds": 1.94,
+      "decimal_odds": 1.9,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5154639175257733,
-      "implied_prob_fair": 0.4826666666666667,
+      "implied_prob_raw": 0.5263157894736842,
+      "implied_prob_fair": 0.4919786096256684,
       "source": "match:793736"
     }
   ]
