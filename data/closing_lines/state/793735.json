@@ -7,7 +7,7 @@
   "team2": "QoR",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-12-01T22:18:47.596677+00:00",
+  "captured_at": "2026-12-01T22:35:21.319152+00:00",
   "lines": [
     {
       "match_id": 793735,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Cloud9",
       "team_tag": "C9",
-      "decimal_odds": 1.32,
+      "decimal_odds": 1.18,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7575757575757576,
-      "implied_prob_fair": 0.7046979865771812,
+      "implied_prob_raw": 0.8474576271186441,
+      "implied_prob_fair": 0.7889087656529516,
       "source": "match:793735"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "QoR",
       "team_tag": "QOR",
-      "decimal_odds": 3.15,
+      "decimal_odds": 4.41,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.31746031746031744,
-      "implied_prob_fair": 0.2953020134228188,
+      "implied_prob_raw": 0.22675736961451246,
+      "implied_prob_fair": 0.21109123434704827,
       "source": "match:793735"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Cloud9",
       "team_tag": "C9",
-      "decimal_odds": 1.32,
+      "decimal_odds": 1.18,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7575757575757576,
-      "implied_prob_fair": 0.7040358744394619,
+      "implied_prob_raw": 0.8474576271186441,
+      "implied_prob_fair": 0.7907801418439716,
       "source": "match:793735"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "QoR",
       "team_tag": "QOR",
-      "decimal_odds": 3.14,
+      "decimal_odds": 4.46,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3184713375796178,
-      "implied_prob_fair": 0.29596412556053814,
+      "implied_prob_raw": 0.2242152466367713,
+      "implied_prob_fair": 0.20921985815602834,
       "source": "match:793735"
     },
     {
