@@ -7,7 +7,7 @@
   "team2": "Chivas Esports",
   "event_name": "VCT 2027: America Kickoff - LATAM North Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-01T17:27:09.513804+00:00",
+  "captured_at": "2026-12-01T17:43:40.074559+00:00",
   "lines": [
     {
       "match_id": 794184,
@@ -35,34 +35,6 @@
       "payout": null,
       "implied_prob_raw": 0.45454545454545453,
       "implied_prob_fair": 0.4164456233421751,
-      "source": "match:794184"
-    },
-    {
-      "match_id": 794184,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53248",
-      "stage": "pre-match",
-      "team": "Contra",
-      "team_tag": "BBB",
-      "decimal_odds": 1.57,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.6369426751592356,
-      "implied_prob_fair": 0.5824468085106382,
-      "source": "match:794184"
-    },
-    {
-      "match_id": 794184,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53248",
-      "stage": "pre-match",
-      "team": "Chivas Esports",
-      "team_tag": "CHV",
-      "decimal_odds": 2.19,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.4566210045662101,
-      "implied_prob_fair": 0.4175531914893617,
       "source": "match:794184"
     }
   ]

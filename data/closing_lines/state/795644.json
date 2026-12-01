@@ -7,7 +7,7 @@
   "team2": "30 Attack",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-01T17:26:28.127956+00:00",
+  "captured_at": "2026-12-01T17:42:58.147204+00:00",
   "lines": [
     {
       "match_id": 795644,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Dplus Esports",
       "team_tag": "DK",
-      "decimal_odds": 1.21,
+      "decimal_odds": 1.28,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7681992337164751,
+      "implied_prob_raw": 0.78125,
+      "implied_prob_fair": 0.7282377919320594,
       "source": "match:795644"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "30 Attack",
       "team_tag": "30AT",
-      "decimal_odds": 4.01,
+      "decimal_odds": 3.43,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.24937655860349128,
-      "implied_prob_fair": 0.23180076628352494,
+      "implied_prob_raw": 0.29154518950437314,
+      "implied_prob_fair": 0.2717622080679405,
       "source": "match:795644"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Dplus Esports",
       "team_tag": "DK",
-      "decimal_odds": 1.22,
+      "decimal_odds": 1.33,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.819672131147541,
-      "implied_prob_fair": 0.7612524461839532,
+      "implied_prob_raw": 0.7518796992481203,
+      "implied_prob_fair": 0.706401766004415,
       "source": "match:795644"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "30 Attack",
       "team_tag": "30AT",
-      "decimal_odds": 3.89,
+      "decimal_odds": 3.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2570694087403599,
-      "implied_prob_fair": 0.23874755381604698,
+      "implied_prob_raw": 0.3125,
+      "implied_prob_fair": 0.293598233995585,
       "source": "match:795644"
     }
   ]
