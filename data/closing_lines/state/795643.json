@@ -7,7 +7,7 @@
   "team2": "ToBe Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-01T02:37:59.114013+00:00",
+  "captured_at": "2026-12-01T02:54:29.915118+00:00",
   "lines": [
     {
       "match_id": 795643,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "For You",
       "team_tag": "FY",
-      "decimal_odds": 2.85,
+      "decimal_odds": 2.82,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3508771929824561,
-      "implied_prob_fair": 0.326241134751773,
+      "implied_prob_raw": 0.3546099290780142,
+      "implied_prob_fair": 0.33016627078384797,
       "source": "match:795643"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "ToBe Gaming",
       "team_tag": "2B",
-      "decimal_odds": 1.38,
+      "decimal_odds": 1.39,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7246376811594204,
-      "implied_prob_fair": 0.673758865248227,
+      "implied_prob_raw": 0.7194244604316548,
+      "implied_prob_fair": 0.669833729216152,
       "source": "match:795643"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "For You",
       "team_tag": "FY",
-      "decimal_odds": 2.82,
+      "decimal_odds": 2.8,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3546099290780142,
-      "implied_prob_fair": 0.3269689737470167,
+      "implied_prob_raw": 0.35714285714285715,
+      "implied_prob_fair": 0.3301435406698564,
       "source": "match:795643"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "ToBe Gaming",
       "team_tag": "2B",
-      "decimal_odds": 1.37,
+      "decimal_odds": 1.38,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7299270072992701,
-      "implied_prob_fair": 0.6730310262529833,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.6698564593301435,
       "source": "match:795643"
     },
     {
