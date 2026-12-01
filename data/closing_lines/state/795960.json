@@ -7,7 +7,7 @@
   "team2": "Murash Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-01T20:56:25.300032+00:00",
+  "captured_at": "2026-12-01T21:12:55.227705+00:00",
   "lines": [
     {
       "match_id": 795960,
@@ -39,44 +39,16 @@
     },
     {
       "match_id": 795960,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53331",
-      "stage": "pre-match",
-      "team": "DetonatioN FocusMe",
-      "team_tag": "DFM",
-      "decimal_odds": 1.41,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.7092198581560284,
-      "implied_prob_fair": 0.668235294117647,
-      "source": "match:795960"
-    },
-    {
-      "match_id": 795960,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53331",
-      "stage": "pre-match",
-      "team": "Murash Gaming",
-      "team_tag": "MRG",
-      "decimal_odds": 2.84,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.35211267605633806,
-      "implied_prob_fair": 0.33176470588235296,
-      "source": "match:795960"
-    },
-    {
-      "match_id": 795960,
       "bookmaker": "rainbet",
       "bet_url": "/rr/bet/53345",
       "stage": "pre-match",
       "team": "DetonatioN FocusMe",
       "team_tag": "DFM",
-      "decimal_odds": 1.44,
+      "decimal_odds": 1.43,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6944444444444444,
-      "implied_prob_fair": 0.6487804878048781,
+      "implied_prob_raw": 0.6993006993006994,
+      "implied_prob_fair": 0.6537530266343825,
       "source": "match:795960"
     },
     {
@@ -86,11 +58,11 @@
       "stage": "pre-match",
       "team": "Murash Gaming",
       "team_tag": "MRG",
-      "decimal_odds": 2.66,
+      "decimal_odds": 2.7,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.37593984962406013,
-      "implied_prob_fair": 0.351219512195122,
+      "implied_prob_raw": 0.37037037037037035,
+      "implied_prob_fair": 0.3462469733656174,
       "source": "match:795960"
     }
   ]

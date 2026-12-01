@@ -7,7 +7,7 @@
   "team2": "ARG.MIX",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-01T20:56:48.562455+00:00",
+  "captured_at": "2026-12-01T21:13:18.332272+00:00",
   "lines": [
     {
       "match_id": 794845,
@@ -35,34 +35,6 @@
       "payout": null,
       "implied_prob_raw": 0.3278688524590164,
       "implied_prob_fair": 0.30045871559633036,
-      "source": "match:794845"
-    },
-    {
-      "match_id": 794845,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53282",
-      "stage": "pre-match",
-      "team": "EL LEGADO",
-      "team_tag": "EL L",
-      "decimal_odds": 1.31,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.7633587786259541,
-      "implied_prob_fair": 0.6981566820276498,
-      "source": "match:794845"
-    },
-    {
-      "match_id": 794845,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53282",
-      "stage": "pre-match",
-      "team": "ARG.MIX",
-      "team_tag": "ARG.",
-      "decimal_odds": 3.03,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.33003300330033003,
-      "implied_prob_fair": 0.30184331797235026,
       "source": "match:794845"
     }
   ]
