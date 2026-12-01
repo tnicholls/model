@@ -7,7 +7,7 @@
   "team2": "Oafs",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-12-01T23:08:39.122430+00:00",
+  "captured_at": "2026-12-01T23:25:08.655716+00:00",
   "lines": [
     {
       "match_id": 793736,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.42,
+      "decimal_odds": 1.34,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7042253521126761,
-      "implied_prob_fair": 0.6545012165450123,
+      "implied_prob_raw": 0.7462686567164178,
+      "implied_prob_fair": 0.6926605504587157,
       "source": "match:793736"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Oafs",
       "team_tag": "OAF",
-      "decimal_odds": 2.69,
+      "decimal_odds": 3.02,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3717472118959108,
-      "implied_prob_fair": 0.34549878345498786,
+      "implied_prob_raw": 0.33112582781456956,
+      "implied_prob_fair": 0.30733944954128445,
       "source": "match:793736"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.42,
+      "decimal_odds": 1.35,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7042253521126761,
-      "implied_prob_fair": 0.6553398058252428,
+      "implied_prob_raw": 0.7407407407407407,
+      "implied_prob_fair": 0.6889400921658986,
       "source": "match:793736"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Oafs",
       "team_tag": "OAF",
-      "decimal_odds": 2.7,
+      "decimal_odds": 2.99,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.37037037037037035,
-      "implied_prob_fair": 0.34466019417475724,
+      "implied_prob_raw": 0.33444816053511706,
+      "implied_prob_fair": 0.31105990783410137,
       "source": "match:793736"
     },
     {

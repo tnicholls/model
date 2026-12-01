@@ -7,7 +7,7 @@
   "team2": "F9 EICAR",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Semifinals (B)",
-  "captured_at": "2026-12-01T23:09:05.204704+00:00",
+  "captured_at": "2026-12-01T23:25:34.813845+00:00",
   "lines": [
     {
       "match_id": 795821,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Natus Vincere Junior",
       "team_tag": "NVJ",
-      "decimal_odds": 1.53,
+      "decimal_odds": 1.54,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6535947712418301,
-      "implied_prob_fair": 0.5994764397905759,
+      "implied_prob_raw": 0.6493506493506493,
+      "implied_prob_fair": 0.5989583333333333,
       "source": "match:795821"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "F9 EICAR",
       "team_tag": "F9",
-      "decimal_odds": 2.29,
+      "decimal_odds": 2.3,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4366812227074236,
-      "implied_prob_fair": 0.4005235602094241,
+      "implied_prob_raw": 0.4347826086956522,
+      "implied_prob_fair": 0.40104166666666663,
       "source": "match:795821"
     },
     {
