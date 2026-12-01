@@ -7,7 +7,7 @@
   "team2": "ToBe Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-01T06:10:19.153357+00:00",
+  "captured_at": "2026-12-01T06:26:49.650046+00:00",
   "lines": [
     {
       "match_id": 795643,
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "For You",
       "team_tag": "FY",
-      "decimal_odds": 2.76,
+      "decimal_odds": 2.72,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3623188405797102,
-      "implied_prob_fair": 0.33812949640287776,
+      "implied_prob_raw": 0.3676470588235294,
+      "implied_prob_fair": 0.3429951690821256,
       "source": "match:795643"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "ToBe Gaming",
       "team_tag": "2B",
-      "decimal_odds": 1.41,
+      "decimal_odds": 1.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7092198581560284,
-      "implied_prob_fair": 0.6618705035971223,
+      "implied_prob_raw": 0.7042253521126761,
+      "implied_prob_fair": 0.6570048309178744,
       "source": "match:795643"
     }
   ]
