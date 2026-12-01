@@ -7,7 +7,7 @@
   "team2": "F9 EICAR",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Semifinals (B)",
-  "captured_at": "2026-12-01T03:27:50.725387+00:00",
+  "captured_at": "2026-12-01T04:00:47.055112+00:00",
   "lines": [
     {
       "match_id": 795821,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Natus Vincere Junior",
       "team_tag": "NVJ",
-      "decimal_odds": 1.54,
+      "decimal_odds": 1.53,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6493506493506493,
-      "implied_prob_fair": 0.5947368421052631,
+      "implied_prob_raw": 0.6535947712418301,
+      "implied_prob_fair": 0.5994764397905759,
       "source": "match:795821"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "F9 EICAR",
       "team_tag": "F9",
-      "decimal_odds": 2.26,
+      "decimal_odds": 2.29,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4424778761061947,
-      "implied_prob_fair": 0.4052631578947369,
+      "implied_prob_raw": 0.4366812227074236,
+      "implied_prob_fair": 0.4005235602094241,
       "source": "match:795821"
     },
     {
@@ -48,7 +48,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.6493506493506493,
-      "implied_prob_fair": 0.5958005249343833,
+      "implied_prob_fair": 0.6,
       "source": "match:795821"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "F9 EICAR",
       "team_tag": "F9",
-      "decimal_odds": 2.27,
+      "decimal_odds": 2.31,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.44052863436123346,
-      "implied_prob_fair": 0.4041994750656168,
+      "implied_prob_raw": 0.4329004329004329,
+      "implied_prob_fair": 0.4,
       "source": "match:795821"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "Natus Vincere Junior",
       "team_tag": "NVJ",
-      "decimal_odds": 1.52,
+      "decimal_odds": 1.48,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6578947368421053,
-      "implied_prob_fair": 0.6142131979695432,
+      "implied_prob_raw": 0.6756756756756757,
+      "implied_prob_fair": 0.6318407960199005,
       "source": "match:795821"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "F9 EICAR",
       "team_tag": "F9",
-      "decimal_odds": 2.42,
+      "decimal_odds": 2.54,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4132231404958678,
-      "implied_prob_fair": 0.38578680203045684,
+      "implied_prob_raw": 0.39370078740157477,
+      "implied_prob_fair": 0.3681592039800995,
       "source": "match:795821"
     }
   ]
