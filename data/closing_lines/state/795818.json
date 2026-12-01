@@ -7,7 +7,7 @@
   "team2": "CGN Esports",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Semifinals (A)",
-  "captured_at": "2026-12-01T18:18:02.944108+00:00",
+  "captured_at": "2026-12-01T19:02:55.376541+00:00",
   "lines": [
     {
       "match_id": 795818,
@@ -39,16 +39,44 @@
     },
     {
       "match_id": 795818,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53290",
+      "stage": "pre-match",
+      "team": "MIR",
+      "team_tag": "MIR",
+      "decimal_odds": 3.92,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.25510204081632654,
+      "implied_prob_fair": 0.2328767123287671,
+      "source": "match:795818"
+    },
+    {
+      "match_id": 795818,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53290",
+      "stage": "pre-match",
+      "team": "CGN Esports",
+      "team_tag": "CGN",
+      "decimal_odds": 1.19,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8403361344537815,
+      "implied_prob_fair": 0.7671232876712328,
+      "source": "match:795818"
+    },
+    {
+      "match_id": 795818,
       "bookmaker": "rainbet",
       "bet_url": "/rr/bet/53307",
       "stage": "pre-match",
       "team": "MIR",
       "team_tag": "MIR",
-      "decimal_odds": 4.2,
+      "decimal_odds": 4.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.23809523809523808,
-      "implied_prob_fair": 0.2222222222222222,
+      "implied_prob_raw": 0.25,
+      "implied_prob_fair": 0.23371647509578544,
       "source": "match:795818"
     },
     {
@@ -58,11 +86,11 @@
       "stage": "pre-match",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 1.2,
+      "decimal_odds": 1.22,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8333333333333334,
-      "implied_prob_fair": 0.7777777777777778,
+      "implied_prob_raw": 0.819672131147541,
+      "implied_prob_fair": 0.7662835249042146,
       "source": "match:795818"
     }
   ]
