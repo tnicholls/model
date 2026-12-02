@@ -7,7 +7,7 @@
   "team2": "counterfeit",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Semifinals",
-  "captured_at": "2026-12-02T09:25:13.639826+00:00",
+  "captured_at": "2026-12-02T12:50:32.966035+00:00",
   "lines": [
     {
       "match_id": 793740,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.6,
+      "decimal_odds": 1.5,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.625,
-      "implied_prob_fair": 0.5811518324607331,
+      "implied_prob_raw": 0.6666666666666666,
+      "implied_prob_fair": 0.6212121212121211,
       "source": "match:793740"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "counterfeit",
       "team_tag": "FAKE",
-      "decimal_odds": 2.22,
+      "decimal_odds": 2.46,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4504504504504504,
-      "implied_prob_fair": 0.418848167539267,
+      "implied_prob_raw": 0.4065040650406504,
+      "implied_prob_fair": 0.37878787878787873,
       "source": "match:793740"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.59,
+      "decimal_odds": 1.49,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6289308176100629,
-      "implied_prob_fair": 0.5804749340369394,
+      "implied_prob_raw": 0.6711409395973155,
+      "implied_prob_fair": 0.6227848101265823,
       "source": "match:793740"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "counterfeit",
       "team_tag": "FAKE",
-      "decimal_odds": 2.2,
+      "decimal_odds": 2.46,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.45454545454545453,
-      "implied_prob_fair": 0.4195250659630607,
+      "implied_prob_raw": 0.4065040650406504,
+      "implied_prob_fair": 0.3772151898734177,
       "source": "match:793740"
     }
   ]

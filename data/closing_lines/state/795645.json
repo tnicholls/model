@@ -1,0 +1,69 @@
+{
+  "match_id": 795645,
+  "match_url": "/795645/kiwoom-drx-vs-tobe-gaming-vct-2027-pacific-kickoff-korea-qualifier-lr2",
+  "date_display": "Thu, December 3, 2026",
+  "time_display": "10:00 AM",
+  "team1": "KIWOOM DRX",
+  "team2": "ToBe Gaming",
+  "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
+  "series": "Playoffs\u2013Lower Round 2",
+  "captured_at": "2026-12-02T12:50:37.599730+00:00",
+  "lines": [
+    {
+      "match_id": 795645,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53397",
+      "stage": "pre-match",
+      "team": "KIWOOM DRX",
+      "team_tag": "KRX",
+      "decimal_odds": 1.26,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7936507936507936,
+      "implied_prob_fair": 0.738045738045738,
+      "source": "match:795645"
+    },
+    {
+      "match_id": 795645,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53397",
+      "stage": "pre-match",
+      "team": "ToBe Gaming",
+      "team_tag": "2B",
+      "decimal_odds": 3.55,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.28169014084507044,
+      "implied_prob_fair": 0.26195426195426197,
+      "source": "match:795645"
+    },
+    {
+      "match_id": 795645,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53398",
+      "stage": "pre-match",
+      "team": "KIWOOM DRX",
+      "team_tag": "KRX",
+      "decimal_odds": 1.26,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7936507936507936,
+      "implied_prob_fair": 0.7352941176470589,
+      "source": "match:795645"
+    },
+    {
+      "match_id": 795645,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53398",
+      "stage": "pre-match",
+      "team": "ToBe Gaming",
+      "team_tag": "2B",
+      "decimal_odds": 3.5,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2857142857142857,
+      "implied_prob_fair": 0.2647058823529412,
+      "source": "match:795645"
+    }
+  ]
+}
