@@ -7,7 +7,7 @@
   "team2": "Oafs",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Lower Round 1",
-  "captured_at": "2026-12-02T08:00:48.199234+00:00",
+  "captured_at": "2026-12-02T08:17:37.602070+00:00",
   "lines": [
     {
       "match_id": 793743,
@@ -63,6 +63,34 @@
       "payout": null,
       "implied_prob_raw": 0.7936507936507936,
       "implied_prob_fair": 0.7358490566037735,
+      "source": "match:793743"
+    },
+    {
+      "match_id": 793743,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53388",
+      "stage": "pre-match",
+      "team": "QoR",
+      "team_tag": "QOR",
+      "decimal_odds": 3.8,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2631578947368421,
+      "implied_prob_fair": 0.246031746031746,
+      "source": "match:793743"
+    },
+    {
+      "match_id": 793743,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53388",
+      "stage": "pre-match",
+      "team": "Oafs",
+      "team_tag": "OAF",
+      "decimal_odds": 1.24,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8064516129032259,
+      "implied_prob_fair": 0.753968253968254,
       "source": "match:793743"
     }
   ]
