@@ -7,7 +7,7 @@
   "team2": "Wildcard",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-12-01T23:58:09.315568+00:00",
+  "captured_at": "2026-12-02T00:14:38.934849+00:00",
   "lines": [
     {
       "match_id": 793737,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.4,
+      "decimal_odds": 1.48,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6650717703349281,
+      "implied_prob_raw": 0.6756756756756757,
+      "implied_prob_fair": 0.6290726817042606,
       "source": "match:793737"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Wildcard",
       "team_tag": "WC",
-      "decimal_odds": 2.78,
+      "decimal_odds": 2.51,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3597122302158274,
-      "implied_prob_fair": 0.3349282296650718,
+      "implied_prob_raw": 0.39840637450199207,
+      "implied_prob_fair": 0.3709273182957394,
       "source": "match:793737"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.4,
+      "decimal_odds": 1.51,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6642685851318946,
+      "implied_prob_raw": 0.6622516556291391,
+      "implied_prob_fair": 0.6177215189873417,
       "source": "match:793737"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Wildcard",
       "team_tag": "WC",
-      "decimal_odds": 2.77,
+      "decimal_odds": 2.44,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.36101083032490977,
-      "implied_prob_fair": 0.33573141486810554,
+      "implied_prob_raw": 0.4098360655737705,
+      "implied_prob_fair": 0.3822784810126582,
       "source": "match:793737"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.49,
+      "decimal_odds": 1.59,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6711409395973155,
-      "implied_prob_fair": 0.6284289276807979,
+      "implied_prob_raw": 0.6289308176100629,
+      "implied_prob_fair": 0.5891472868217055,
       "source": "match:793737"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "Wildcard",
       "team_tag": "WC",
-      "decimal_odds": 2.52,
+      "decimal_odds": 2.28,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3968253968253968,
-      "implied_prob_fair": 0.37157107231920194,
+      "implied_prob_raw": 0.4385964912280702,
+      "implied_prob_fair": 0.41085271317829464,
       "source": "match:793737"
     }
   ]
