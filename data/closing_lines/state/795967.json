@@ -1,0 +1,69 @@
+{
+  "match_id": 795967,
+  "match_url": "/795967/amenochihare-vs-detonation-focusme-vct-2027-pacific-kickoff-japan-qualifier-lr1",
+  "date_display": "Fri, December 4, 2026",
+  "time_display": "9:00 AM",
+  "team1": "amenochihare",
+  "team2": "DetonatioN FocusMe",
+  "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+  "series": "Playoffs\u2013Lower Round 1",
+  "captured_at": "2026-12-02T18:17:12.852990+00:00",
+  "lines": [
+    {
+      "match_id": 795967,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53401",
+      "stage": "pre-match",
+      "team": "amenochihare",
+      "team_tag": "AMHR",
+      "decimal_odds": 3.75,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.26666666666666666,
+      "implied_prob_fair": 0.24849699398797592,
+      "source": "match:795967"
+    },
+    {
+      "match_id": 795967,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53401",
+      "stage": "pre-match",
+      "team": "DetonatioN FocusMe",
+      "team_tag": "DFM",
+      "decimal_odds": 1.24,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8064516129032259,
+      "implied_prob_fair": 0.751503006012024,
+      "source": "match:795967"
+    },
+    {
+      "match_id": 795967,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53403",
+      "stage": "pre-match",
+      "team": "amenochihare",
+      "team_tag": "AMHR",
+      "decimal_odds": 3.69,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2710027100271003,
+      "implied_prob_fair": 0.25,
+      "source": "match:795967"
+    },
+    {
+      "match_id": 795967,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53403",
+      "stage": "pre-match",
+      "team": "DetonatioN FocusMe",
+      "team_tag": "DFM",
+      "decimal_odds": 1.23,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8130081300813008,
+      "implied_prob_fair": 0.7499999999999999,
+      "source": "match:795967"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "match_id": 795963,
+  "match_url": "/795963/reject-vs-murash-gaming-vct-2027-pacific-kickoff-japan-qualifier-ubsf",
+  "date_display": "Sat, December 5, 2026",
+  "time_display": "9:00 AM",
+  "team1": "REJECT",
+  "team2": "Murash Gaming",
+  "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+  "series": "Playoffs\u2013Upper Semifinals",
+  "captured_at": "2026-12-02T18:32:53.898301+00:00",
+  "lines": [
+    {
+      "match_id": 795963,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53402",
+      "stage": "pre-match",
+      "team": "REJECT",
+      "team_tag": "RC",
+      "decimal_odds": 2.31,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4329004329004329,
+      "implied_prob_fair": 0.40310077519379844,
+      "source": "match:795963"
+    },
+    {
+      "match_id": 795963,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53402",
+      "stage": "pre-match",
+      "team": "Murash Gaming",
+      "team_tag": "MRG",
+      "decimal_odds": 1.56,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.641025641025641,
+      "implied_prob_fair": 0.5968992248062015,
+      "source": "match:795963"
+    },
+    {
+      "match_id": 795963,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53404",
+      "stage": "pre-match",
+      "team": "REJECT",
+      "team_tag": "RC",
+      "decimal_odds": 2.29,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4366812227074236,
+      "implied_prob_fair": 0.40364583333333337,
+      "source": "match:795963"
+    },
+    {
+      "match_id": 795963,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53404",
+      "stage": "pre-match",
+      "team": "Murash Gaming",
+      "team_tag": "MRG",
+      "decimal_odds": 1.55,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6451612903225806,
+      "implied_prob_fair": 0.5963541666666666,
+      "source": "match:795963"
+    }
+  ]
+}
