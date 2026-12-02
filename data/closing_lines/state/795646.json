@@ -7,7 +7,7 @@
   "team2": "30 Attack",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 2",
-  "captured_at": "2026-12-02T18:01:37.350507+00:00",
+  "captured_at": "2026-12-02T19:42:18.850738+00:00",
   "lines": [
     {
       "match_id": 795646,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
-      "decimal_odds": 1.46,
+      "decimal_odds": 1.45,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.684931506849315,
-      "implied_prob_fair": 0.6368159203980098,
+      "implied_prob_raw": 0.6896551724137931,
+      "implied_prob_fair": 0.641089108910891,
       "source": "match:795646"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "30 Attack",
       "team_tag": "30AT",
-      "decimal_odds": 2.56,
+      "decimal_odds": 2.59,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.390625,
-      "implied_prob_fair": 0.36318407960199,
+      "implied_prob_raw": 0.3861003861003861,
+      "implied_prob_fair": 0.35891089108910884,
       "source": "match:795646"
     },
     {
@@ -48,7 +48,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.6896551724137931,
-      "implied_prob_fair": 0.635678391959799,
+      "implied_prob_fair": 0.6393034825870647,
       "source": "match:795646"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "30 Attack",
       "team_tag": "30AT",
-      "decimal_odds": 2.53,
+      "decimal_odds": 2.57,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3952569169960475,
-      "implied_prob_fair": 0.3643216080402011,
+      "implied_prob_raw": 0.38910505836575876,
+      "implied_prob_fair": 0.36069651741293535,
       "source": "match:795646"
     },
     {
