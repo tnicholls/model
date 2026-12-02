@@ -7,7 +7,7 @@
   "team2": "YFP",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Semifinals",
-  "captured_at": "2026-12-02T20:15:38.796182+00:00",
+  "captured_at": "2026-12-02T20:34:36.341247+00:00",
   "lines": [
     {
       "match_id": 793739,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Cloud9",
       "team_tag": "C9",
-      "decimal_odds": 1.54,
+      "decimal_odds": 1.53,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6493506493506493,
-      "implied_prob_fair": 0.6051282051282051,
+      "implied_prob_raw": 0.6535947712418301,
+      "implied_prob_fair": 0.6086956521739131,
       "source": "match:793739"
     },
     {
@@ -30,39 +30,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 2.36,
+      "decimal_odds": 2.38,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.42372881355932207,
-      "implied_prob_fair": 0.3948717948717949,
-      "source": "match:793739"
-    },
-    {
-      "match_id": 793739,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53376",
-      "stage": "pre-match",
-      "team": "Cloud9",
-      "team_tag": "C9",
-      "decimal_odds": 1.48,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.6756756756756757,
-      "implied_prob_fair": 0.6243654822335025,
-      "source": "match:793739"
-    },
-    {
-      "match_id": 793739,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53376",
-      "stage": "pre-match",
-      "team": "YFP",
-      "team_tag": "YFP",
-      "decimal_odds": 2.46,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.4065040650406504,
-      "implied_prob_fair": 0.3756345177664975,
+      "implied_prob_raw": 0.42016806722689076,
+      "implied_prob_fair": 0.391304347826087,
       "source": "match:793739"
     },
     {

@@ -1,0 +1,69 @@
+{
+  "match_id": 794134,
+  "match_url": "/794134/eternal-fire-vs-galatasaray-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-ubf",
+  "date_display": "Thu, December 3, 2026",
+  "time_display": "4:30 PM",
+  "team1": "Eternal Fire",
+  "team2": "Galatasaray Esports",
+  "event_name": "VCT 2027: EMEA Kickoff - T\u00fcrkiye Qualifier",
+  "series": "Playoffs\u2013Upper Final",
+  "captured_at": "2026-12-02T20:34:48.647025+00:00",
+  "lines": [
+    {
+      "match_id": 794134,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53420",
+      "stage": "pre-match",
+      "team": "Eternal Fire",
+      "team_tag": "EF",
+      "decimal_odds": 1.36,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7352941176470588,
+      "implied_prob_fair": 0.6730769230769231,
+      "source": "match:794134"
+    },
+    {
+      "match_id": 794134,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53420",
+      "stage": "pre-match",
+      "team": "Galatasaray Esports",
+      "team_tag": "GS",
+      "decimal_odds": 2.8,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.35714285714285715,
+      "implied_prob_fair": 0.326923076923077,
+      "source": "match:794134"
+    },
+    {
+      "match_id": 794134,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53421",
+      "stage": "pre-match",
+      "team": "Eternal Fire",
+      "team_tag": "EF",
+      "decimal_odds": 1.36,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7352941176470588,
+      "implied_prob_fair": 0.6754176610978521,
+      "source": "match:794134"
+    },
+    {
+      "match_id": 794134,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53421",
+      "stage": "pre-match",
+      "team": "Galatasaray Esports",
+      "team_tag": "GS",
+      "decimal_odds": 2.83,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.35335689045936397,
+      "implied_prob_fair": 0.324582338902148,
+      "source": "match:794134"
+    }
+  ]
+}
