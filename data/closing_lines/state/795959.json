@@ -7,7 +7,7 @@
   "team2": "REJECT",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-02T01:37:31.581033+00:00",
+  "captured_at": "2026-12-02T02:29:45.127098+00:00",
   "lines": [
     {
       "match_id": 795959,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "amenochihare",
       "team_tag": "AMHR",
-      "decimal_odds": 4.12,
+      "decimal_odds": 4.35,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.24271844660194175,
-      "implied_prob_fair": 0.22556390977443608,
+      "implied_prob_raw": 0.2298850574712644,
+      "implied_prob_fair": 0.21338155515370705,
       "source": "match:795959"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "REJECT",
       "team_tag": "RC",
-      "decimal_odds": 1.2,
+      "decimal_odds": 1.18,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8333333333333334,
-      "implied_prob_fair": 0.7744360902255639,
+      "implied_prob_raw": 0.8474576271186441,
+      "implied_prob_fair": 0.786618444846293,
       "source": "match:795959"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "amenochihare",
       "team_tag": "AMHR",
-      "decimal_odds": 4.12,
+      "decimal_odds": 4.35,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.24271844660194175,
-      "implied_prob_fair": 0.22556390977443608,
+      "implied_prob_raw": 0.2298850574712644,
+      "implied_prob_fair": 0.21338155515370705,
       "source": "match:795959"
     },
     {
@@ -58,11 +58,39 @@
       "stage": "pre-match",
       "team": "REJECT",
       "team_tag": "RC",
-      "decimal_odds": 1.2,
+      "decimal_odds": 1.18,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8333333333333334,
-      "implied_prob_fair": 0.7744360902255639,
+      "implied_prob_raw": 0.8474576271186441,
+      "implied_prob_fair": 0.786618444846293,
+      "source": "match:795959"
+    },
+    {
+      "match_id": 795959,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53369",
+      "stage": "pre-match",
+      "team": "amenochihare",
+      "team_tag": "AMHR",
+      "decimal_odds": 4.1,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.24390243902439027,
+      "implied_prob_fair": 0.2278719397363465,
+      "source": "match:795959"
+    },
+    {
+      "match_id": 795959,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53369",
+      "stage": "pre-match",
+      "team": "REJECT",
+      "team_tag": "RC",
+      "decimal_odds": 1.21,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8264462809917356,
+      "implied_prob_fair": 0.7721280602636534,
       "source": "match:795959"
     }
   ]

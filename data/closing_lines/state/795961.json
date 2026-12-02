@@ -7,7 +7,7 @@
   "team2": "LFT",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-02T01:37:44.029813+00:00",
+  "captured_at": "2026-12-02T02:29:57.626114+00:00",
   "lines": [
     {
       "match_id": 795961,
@@ -63,6 +63,34 @@
       "payout": null,
       "implied_prob_raw": 0.4504504504504504,
       "implied_prob_fair": 0.418848167539267,
+      "source": "match:795961"
+    },
+    {
+      "match_id": 795961,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53370",
+      "stage": "pre-match",
+      "team": "QT DIG\u221e",
+      "team_tag": "QTD",
+      "decimal_odds": 1.6,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.625,
+      "implied_prob_fair": 0.5833333333333334,
+      "source": "match:795961"
+    },
+    {
+      "match_id": 795961,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53370",
+      "stage": "pre-match",
+      "team": "LFT",
+      "team_tag": "LFT",
+      "decimal_odds": 2.24,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4464285714285714,
+      "implied_prob_fair": 0.41666666666666663,
       "source": "match:795961"
     }
   ]
