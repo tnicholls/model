@@ -2,12 +2,12 @@
   "match_id": 795643,
   "match_url": "/795643/for-you-vs-tobe-gaming-vct-2027-pacific-kickoff-korea-qualifier-lr1",
   "date_display": "Wed, December 2, 2026",
-  "time_display": "10:00 AM",
+  "time_display": "11:00 AM",
   "team1": "For You",
   "team2": "ToBe Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-02T05:21:00.571362+00:00",
+  "captured_at": "2026-12-02T08:00:38.897337+00:00",
   "lines": [
     {
       "match_id": 795643,
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "For You",
       "team_tag": "FY",
-      "decimal_odds": 2.78,
+      "decimal_odds": 2.71,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3597122302158274,
-      "implied_prob_fair": 0.3349282296650718,
+      "implied_prob_raw": 0.36900369003690037,
+      "implied_prob_fair": 0.34382566585956414,
       "source": "match:795643"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "ToBe Gaming",
       "team_tag": "2B",
-      "decimal_odds": 1.4,
+      "decimal_odds": 1.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6650717703349281,
+      "implied_prob_raw": 0.7042253521126761,
+      "implied_prob_fair": 0.6561743341404359,
       "source": "match:795643"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "For You",
       "team_tag": "FY",
-      "decimal_odds": 2.72,
+      "decimal_odds": 2.94,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3676470588235294,
-      "implied_prob_fair": 0.3429951690821256,
+      "implied_prob_raw": 0.3401360544217687,
+      "implied_prob_fair": 0.31786542923433875,
       "source": "match:795643"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "ToBe Gaming",
       "team_tag": "2B",
-      "decimal_odds": 1.42,
+      "decimal_odds": 1.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7042253521126761,
-      "implied_prob_fair": 0.6570048309178744,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6821345707656613,
       "source": "match:795643"
     }
   ]

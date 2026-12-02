@@ -2,12 +2,12 @@
   "match_id": 795644,
   "match_url": "/795644/dplus-esports-vs-30-attack-vct-2027-pacific-kickoff-korea-qualifier-lr1",
   "date_display": "Wed, December 2, 2026",
-  "time_display": "12:00 PM",
+  "time_display": "1:00 PM",
   "team1": "Dplus Esports",
   "team2": "30 Attack",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-02T05:21:02.132778+00:00",
+  "captured_at": "2026-12-02T08:00:45.130528+00:00",
   "lines": [
     {
       "match_id": 795644,
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "Dplus Esports",
       "team_tag": "DK",
-      "decimal_odds": 1.37,
+      "decimal_odds": 1.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7299270072992701,
-      "implied_prob_fair": 0.6836027713625867,
+      "implied_prob_raw": 0.7142857142857143,
+      "implied_prob_fair": 0.6666666666666667,
       "source": "match:795644"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "30 Attack",
       "team_tag": "30AT",
-      "decimal_odds": 2.96,
+      "decimal_odds": 2.8,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.33783783783783783,
-      "implied_prob_fair": 0.31639722863741343,
+      "implied_prob_raw": 0.35714285714285715,
+      "implied_prob_fair": 0.33333333333333337,
       "source": "match:795644"
     }
   ]

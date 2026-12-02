@@ -1,0 +1,41 @@
+{
+  "match_id": 793740,
+  "match_url": "/793740/envy-vs-counterfeit-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubsf",
+  "date_display": "Thu, December 3, 2026",
+  "time_display": "2:30 AM",
+  "team1": "ENVY",
+  "team2": "counterfeit",
+  "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
+  "series": "Playoffs \u2013Upper Semifinals",
+  "captured_at": "2026-12-02T08:00:49.747086+00:00",
+  "lines": [
+    {
+      "match_id": 793740,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53382",
+      "stage": "pre-match",
+      "team": "ENVY",
+      "team_tag": "ENVY",
+      "decimal_odds": 1.6,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.625,
+      "implied_prob_fair": 0.5811518324607331,
+      "source": "match:793740"
+    },
+    {
+      "match_id": 793740,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53382",
+      "stage": "pre-match",
+      "team": "counterfeit",
+      "team_tag": "FAKE",
+      "decimal_odds": 2.22,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4504504504504504,
+      "implied_prob_fair": 0.418848167539267,
+      "source": "match:793740"
+    }
+  ]
+}

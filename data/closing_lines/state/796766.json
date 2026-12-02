@@ -1,0 +1,41 @@
+{
+  "match_id": 796766,
+  "match_url": "/796766/unsettled-resentment-vs-a-team-china-national-tournament-season-7-finals-r3-2-0",
+  "date_display": "Wed, December 2, 2026",
+  "time_display": "12:00 PM",
+  "team1": "Unsettled Resentment",
+  "team2": "A Team",
+  "event_name": "China National Tournament Season 7: Finals",
+  "series": "Closed Qualifier\u2013Round 3 (2-0)",
+  "captured_at": "2026-12-02T08:00:43.528726+00:00",
+  "lines": [
+    {
+      "match_id": 796766,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53378",
+      "stage": "pre-match",
+      "team": "Unsettled Resentment",
+      "team_tag": "UR",
+      "decimal_odds": 1.89,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5291005291005292,
+      "implied_prob_fair": 0.4878048780487806,
+      "source": "match:796766"
+    },
+    {
+      "match_id": 796766,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53378",
+      "stage": "pre-match",
+      "team": "A Team",
+      "team_tag": "AT",
+      "decimal_odds": 1.8,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5555555555555556,
+      "implied_prob_fair": 0.5121951219512195,
+      "source": "match:796766"
+    }
+  ]
+}
