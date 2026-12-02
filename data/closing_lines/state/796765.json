@@ -7,7 +7,7 @@
   "team2": "Any Questions Gaming",
   "event_name": "China National Tournament Season 7: Finals",
   "series": "Closed Qualifier\u2013Round 3 (2-0)",
-  "captured_at": "2026-12-02T09:08:33.888275+00:00",
+  "captured_at": "2026-12-02T09:25:04.405864+00:00",
   "lines": [
     {
       "match_id": 796765,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Victory No Limits Gaming",
       "team_tag": "VLG",
-      "decimal_odds": 2.59,
+      "decimal_odds": 5.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3861003861003861,
-      "implied_prob_fair": 0.35732009925558317,
+      "implied_prob_raw": 0.19607843137254904,
+      "implied_prob_fair": 0.18138041733547353,
       "source": "match:796765"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "live",
       "team": "Any Questions Gaming",
       "team_tag": "AQ",
-      "decimal_odds": 1.44,
+      "decimal_odds": 1.13,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6944444444444444,
-      "implied_prob_fair": 0.6426799007444169,
+      "implied_prob_raw": 0.8849557522123894,
+      "implied_prob_fair": 0.8186195826645265,
+      "source": "match:796765"
+    },
+    {
+      "match_id": 796765,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53379",
+      "stage": "live",
+      "team": "Victory No Limits Gaming",
+      "team_tag": "VLG",
+      "decimal_odds": 5.1,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.19607843137254904,
+      "implied_prob_fair": 0.18138041733547353,
+      "source": "match:796765"
+    },
+    {
+      "match_id": 796765,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53379",
+      "stage": "live",
+      "team": "Any Questions Gaming",
+      "team_tag": "AQ",
+      "decimal_odds": 1.13,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8849557522123894,
+      "implied_prob_fair": 0.8186195826645265,
       "source": "match:796765"
     }
   ]

@@ -7,7 +7,7 @@
   "team2": "Shopify Rebellion Black",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Lower Round 1",
-  "captured_at": "2026-12-02T09:08:44.751630+00:00",
+  "captured_at": "2026-12-02T09:25:15.148580+00:00",
   "lines": [
     {
       "match_id": 793744,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.49504950495049505,
       "implied_prob_fair": 0.4613333333333334,
+      "source": "match:793744"
+    },
+    {
+      "match_id": 793744,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53395",
+      "stage": "pre-match",
+      "team": "Wildcard",
+      "team_tag": "WC",
+      "decimal_odds": 1.72,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5813953488372093,
+      "implied_prob_fair": 0.5376344086021505,
+      "source": "match:793744"
+    },
+    {
+      "match_id": 793744,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53395",
+      "stage": "pre-match",
+      "team": "Shopify Rebellion Black",
+      "team_tag": "SRB",
+      "decimal_odds": 2.0,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5,
+      "implied_prob_fair": 0.4623655913978494,
       "source": "match:793744"
     }
   ]
