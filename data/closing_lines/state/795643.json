@@ -7,7 +7,7 @@
   "team2": "ToBe Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-02T00:31:16.952345+00:00",
+  "captured_at": "2026-12-02T00:47:58.871738+00:00",
   "lines": [
     {
       "match_id": 795643,
@@ -27,34 +27,6 @@
       "match_id": 795643,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53324",
-      "stage": "pre-match",
-      "team": "ToBe Gaming",
-      "team_tag": "2B",
-      "decimal_odds": 1.4,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6650717703349281,
-      "source": "match:795643"
-    },
-    {
-      "match_id": 795643,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53326",
-      "stage": "pre-match",
-      "team": "For You",
-      "team_tag": "FY",
-      "decimal_odds": 2.78,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.3597122302158274,
-      "implied_prob_fair": 0.3349282296650718,
-      "source": "match:795643"
-    },
-    {
-      "match_id": 795643,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53326",
       "stage": "pre-match",
       "team": "ToBe Gaming",
       "team_tag": "2B",

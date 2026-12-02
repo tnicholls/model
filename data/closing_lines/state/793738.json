@@ -7,7 +7,7 @@
   "team2": "counterfeit",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-12-02T00:31:10.706837+00:00",
+  "captured_at": "2026-12-02T00:47:52.592663+00:00",
   "lines": [
     {
       "match_id": 793738,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 1.29,
+      "decimal_odds": 1.32,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7751937984496123,
-      "implied_prob_fair": 0.7207792207792207,
+      "implied_prob_raw": 0.7575757575757576,
+      "implied_prob_fair": 0.7046979865771812,
       "source": "match:793738"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "live",
       "team": "counterfeit",
       "team_tag": "FAKE",
-      "decimal_odds": 3.33,
+      "decimal_odds": 3.15,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3003003003003003,
-      "implied_prob_fair": 0.27922077922077926,
+      "implied_prob_raw": 0.31746031746031744,
+      "implied_prob_fair": 0.2953020134228188,
+      "source": "match:793738"
+    },
+    {
+      "match_id": 793738,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/52939",
+      "stage": "live",
+      "team": "Shopify Rebellion Black",
+      "team_tag": "SRB",
+      "decimal_odds": 1.4,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7142857142857143,
+      "implied_prob_fair": 0.6650717703349281,
+      "source": "match:793738"
+    },
+    {
+      "match_id": 793738,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/52939",
+      "stage": "live",
+      "team": "counterfeit",
+      "team_tag": "FAKE",
+      "decimal_odds": 2.78,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3597122302158274,
+      "implied_prob_fair": 0.3349282296650718,
       "source": "match:793738"
     },
     {
