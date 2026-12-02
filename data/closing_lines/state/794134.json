@@ -7,7 +7,7 @@
   "team2": "Galatasaray Esports",
   "event_name": "VCT 2027: EMEA Kickoff - T\u00fcrkiye Qualifier",
   "series": "Playoffs\u2013Upper Final",
-  "captured_at": "2026-12-02T20:34:48.647025+00:00",
+  "captured_at": "2026-12-02T23:57:46.044127+00:00",
   "lines": [
     {
       "match_id": 794134,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 1.36,
+      "decimal_odds": 1.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7352941176470588,
-      "implied_prob_fair": 0.6730769230769231,
+      "implied_prob_raw": 0.7042253521126761,
+      "implied_prob_fair": 0.6441102756892231,
       "source": "match:794134"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Galatasaray Esports",
       "team_tag": "GS",
-      "decimal_odds": 2.8,
+      "decimal_odds": 2.57,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.35714285714285715,
-      "implied_prob_fair": 0.326923076923077,
+      "implied_prob_raw": 0.38910505836575876,
+      "implied_prob_fair": 0.3558897243107769,
       "source": "match:794134"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 1.36,
+      "decimal_odds": 1.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7352941176470588,
-      "implied_prob_fair": 0.6754176610978521,
+      "implied_prob_raw": 0.7042253521126761,
+      "implied_prob_fair": 0.6458852867830424,
       "source": "match:794134"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Galatasaray Esports",
       "team_tag": "GS",
-      "decimal_odds": 2.83,
+      "decimal_odds": 2.59,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.35335689045936397,
-      "implied_prob_fair": 0.324582338902148,
+      "implied_prob_raw": 0.3861003861003861,
+      "implied_prob_fair": 0.3541147132169576,
       "source": "match:794134"
     }
   ]

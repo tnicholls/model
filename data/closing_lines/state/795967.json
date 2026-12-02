@@ -7,7 +7,7 @@
   "team2": "DetonatioN FocusMe",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-02T20:35:07.012328+00:00",
+  "captured_at": "2026-12-02T23:58:04.528780+00:00",
   "lines": [
     {
       "match_id": 795967,
@@ -63,6 +63,34 @@
       "payout": null,
       "implied_prob_raw": 0.8130081300813008,
       "implied_prob_fair": 0.7499999999999999,
+      "source": "match:795967"
+    },
+    {
+      "match_id": 795967,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53425",
+      "stage": "pre-match",
+      "team": "amenochihare",
+      "team_tag": "AMHR",
+      "decimal_odds": 3.9,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.25641025641025644,
+      "implied_prob_fair": 0.23976608187134507,
+      "source": "match:795967"
+    },
+    {
+      "match_id": 795967,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53425",
+      "stage": "pre-match",
+      "team": "DetonatioN FocusMe",
+      "team_tag": "DFM",
+      "decimal_odds": 1.23,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8130081300813008,
+      "implied_prob_fair": 0.7602339181286549,
       "source": "match:795967"
     }
   ]
