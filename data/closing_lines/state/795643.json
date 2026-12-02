@@ -7,7 +7,7 @@
   "team2": "ToBe Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-02T08:35:32.004345+00:00",
+  "captured_at": "2026-12-02T08:52:01.646080+00:00",
   "lines": [
     {
       "match_id": 795643,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "For You",
       "team_tag": "FY",
-      "decimal_odds": 1.94,
+      "decimal_odds": 2.86,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5154639175257733,
-      "implied_prob_fair": 0.47708894878706204,
+      "implied_prob_raw": 0.3496503496503497,
+      "implied_prob_fair": 0.3238770685579197,
       "source": "match:795643"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "ToBe Gaming",
       "team_tag": "2B",
-      "decimal_odds": 1.77,
+      "decimal_odds": 1.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5649717514124294,
-      "implied_prob_fair": 0.522911051212938,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6761229314420805,
       "source": "match:795643"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "For You",
       "team_tag": "FY",
-      "decimal_odds": 2.26,
+      "decimal_odds": 2.81,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4424778761061947,
-      "implied_prob_fair": 0.40992167101827676,
+      "implied_prob_raw": 0.35587188612099646,
+      "implied_prob_fair": 0.32935560859188545,
       "source": "match:795643"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "ToBe Gaming",
       "team_tag": "2B",
-      "decimal_odds": 1.57,
+      "decimal_odds": 1.38,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6369426751592356,
-      "implied_prob_fair": 0.5900783289817232,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.6706443914081146,
       "source": "match:795643"
     },
     {
