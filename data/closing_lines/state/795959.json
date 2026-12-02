@@ -7,7 +7,7 @@
   "team2": "REJECT",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-02T05:04:28.586753+00:00",
+  "captured_at": "2026-12-02T05:20:59.013185+00:00",
   "lines": [
     {
       "match_id": 795959,
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "amenochihare",
       "team_tag": "AMHR",
-      "decimal_odds": 4.1,
+      "decimal_odds": 4.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.24390243902439027,
-      "implied_prob_fair": 0.2278719397363465,
+      "implied_prob_raw": 0.23809523809523808,
+      "implied_prob_fair": 0.2222222222222222,
       "source": "match:795959"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "REJECT",
       "team_tag": "RC",
-      "decimal_odds": 1.21,
+      "decimal_odds": 1.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7721280602636534,
+      "implied_prob_raw": 0.8333333333333334,
+      "implied_prob_fair": 0.7777777777777778,
       "source": "match:795959"
     }
   ]
