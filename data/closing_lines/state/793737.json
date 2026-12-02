@@ -7,7 +7,7 @@
   "team2": "Wildcard",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-12-02T01:20:56.830223+00:00",
+  "captured_at": "2026-12-02T01:37:28.629652+00:00",
   "lines": [
     {
       "match_id": 793737,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 2.21,
+      "decimal_odds": 1.88,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.45248868778280543,
-      "implied_prob_fair": 0.41994750656167984,
+      "implied_prob_raw": 0.5319148936170213,
+      "implied_prob_fair": 0.4946236559139785,
       "source": "match:793737"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Wildcard",
       "team_tag": "WC",
-      "decimal_odds": 1.6,
+      "decimal_odds": 1.84,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.625,
-      "implied_prob_fair": 0.5800524934383202,
+      "implied_prob_raw": 0.5434782608695652,
+      "implied_prob_fair": 0.5053763440860215,
       "source": "match:793737"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 2.21,
+      "decimal_odds": 1.91,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.45248868778280543,
-      "implied_prob_fair": 0.4214659685863874,
+      "implied_prob_raw": 0.5235602094240838,
+      "implied_prob_fair": 0.4865591397849462,
       "source": "match:793737"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Wildcard",
       "team_tag": "WC",
-      "decimal_odds": 1.61,
+      "decimal_odds": 1.81,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6211180124223602,
-      "implied_prob_fair": 0.5785340314136125,
+      "implied_prob_raw": 0.5524861878453039,
+      "implied_prob_fair": 0.5134408602150538,
       "source": "match:793737"
     },
     {
