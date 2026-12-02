@@ -7,7 +7,7 @@
   "team2": "Wildcard",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Quarterfinals",
-  "captured_at": "2026-12-02T02:29:42.052721+00:00",
+  "captured_at": "2026-12-02T02:46:11.028679+00:00",
   "lines": [
     {
       "match_id": 793737,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.78,
+      "decimal_odds": 1.81,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5617977528089888,
-      "implied_prob_fair": 0.5227882037533512,
+      "implied_prob_raw": 0.5524861878453039,
+      "implied_prob_fair": 0.5134408602150538,
       "source": "match:793737"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Wildcard",
       "team_tag": "WC",
-      "decimal_odds": 1.95,
+      "decimal_odds": 1.91,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5128205128205129,
-      "implied_prob_fair": 0.47721179624664883,
+      "implied_prob_raw": 0.5235602094240838,
+      "implied_prob_fair": 0.4865591397849462,
       "source": "match:793737"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 2.02,
+      "decimal_odds": 2.03,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.49504950495049505,
-      "implied_prob_fair": 0.4598930481283422,
+      "implied_prob_raw": 0.4926108374384237,
+      "implied_prob_fair": 0.4586666666666667,
       "source": "match:793737"
     },
     {
@@ -62,7 +62,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.5813953488372093,
-      "implied_prob_fair": 0.5401069518716577,
+      "implied_prob_fair": 0.5413333333333333,
       "source": "match:793737"
     },
     {
