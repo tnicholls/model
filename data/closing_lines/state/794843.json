@@ -7,7 +7,7 @@
   "team2": "University War",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Upper Final",
-  "captured_at": "2026-12-03T20:00:05.566132+00:00",
+  "captured_at": "2026-12-03T20:16:35.476082+00:00",
   "lines": [
     {
       "match_id": 794843,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.1,
+      "decimal_odds": 1.06,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9090909090909091,
-      "implied_prob_fair": 0.8513513513513513,
+      "implied_prob_raw": 0.9433962264150942,
+      "implied_prob_fair": 0.8684863523573201,
       "source": "match:794843"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "University War",
       "team_tag": "UW",
-      "decimal_odds": 6.3,
+      "decimal_odds": 7.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.15873015873015872,
-      "implied_prob_fair": 0.14864864864864866,
+      "implied_prob_raw": 0.14285714285714285,
+      "implied_prob_fair": 0.1315136476426799,
       "source": "match:794843"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.08,
+      "decimal_odds": 1.07,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9259259259259258,
-      "implied_prob_fair": 0.8556149732620321,
+      "implied_prob_raw": 0.9345794392523364,
+      "implied_prob_fair": 0.8622908622908622,
       "source": "match:794843"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "University War",
       "team_tag": "UW",
-      "decimal_odds": 6.4,
+      "decimal_odds": 6.7,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.15625,
-      "implied_prob_fair": 0.14438502673796794,
+      "implied_prob_raw": 0.14925373134328357,
+      "implied_prob_fair": 0.13770913770913767,
       "source": "match:794843"
     }
   ]

@@ -7,7 +7,7 @@
   "team2": "Not Outdone Anywhere",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 3",
-  "captured_at": "2026-12-03T20:00:10.243994+00:00",
+  "captured_at": "2026-12-03T20:16:40.064566+00:00",
   "lines": [
     {
       "match_id": 795647,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.6097560975609756,
       "implied_prob_fair": 0.5603217158176944,
+      "source": "match:795647"
+    },
+    {
+      "match_id": 795647,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53451",
+      "stage": "pre-match",
+      "team": "KIWOOM DRX",
+      "team_tag": "KRX",
+      "decimal_odds": 2.1,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.47619047619047616,
+      "implied_prob_fair": 0.44,
+      "source": "match:795647"
+    },
+    {
+      "match_id": 795647,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53451",
+      "stage": "pre-match",
+      "team": "Not Outdone Anywhere",
+      "team_tag": "NOA",
+      "decimal_odds": 1.65,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6060606060606061,
+      "implied_prob_fair": 0.56,
       "source": "match:795647"
     }
   ]
