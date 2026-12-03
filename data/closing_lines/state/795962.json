@@ -7,7 +7,7 @@
   "team2": "SCARZ",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-03T05:02:15.059112+00:00",
+  "captured_at": "2026-12-03T05:31:08.615204+00:00",
   "lines": [
     {
       "match_id": 795962,
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "FENNEL",
       "team_tag": "FL",
-      "decimal_odds": 1.4,
+      "decimal_odds": 1.41,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6682464454976303,
+      "implied_prob_raw": 0.7092198581560284,
+      "implied_prob_fair": 0.6634844868735083,
       "source": "match:795962"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 2.82,
+      "decimal_odds": 2.78,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3546099290780142,
-      "implied_prob_fair": 0.3317535545023697,
+      "implied_prob_raw": 0.3597122302158274,
+      "implied_prob_fair": 0.33651551312649164,
       "source": "match:795962"
     }
   ]
