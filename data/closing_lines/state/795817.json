@@ -7,7 +7,7 @@
   "team2": "Mandatory",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Semifinals (A)",
-  "captured_at": "2026-12-03T02:44:36.794471+00:00",
+  "captured_at": "2026-12-03T03:01:04.405369+00:00",
   "lines": [
     {
       "match_id": 795817,
@@ -35,34 +35,6 @@
       "payout": null,
       "implied_prob_raw": 0.5076142131979695,
       "implied_prob_fair": 0.4675675675675675,
-      "source": "match:795817"
-    },
-    {
-      "match_id": 795817,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53288",
-      "stage": "pre-match",
-      "team": "Eintracht Frankfurt",
-      "team_tag": "SGE",
-      "decimal_odds": 1.74,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5747126436781609,
-      "implied_prob_fair": 0.5322580645161289,
-      "source": "match:795817"
-    },
-    {
-      "match_id": 795817,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53288",
-      "stage": "pre-match",
-      "team": "Mandatory",
-      "team_tag": "MDR",
-      "decimal_odds": 1.98,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5050505050505051,
-      "implied_prob_fair": 0.46774193548387094,
       "source": "match:795817"
     },
     {
