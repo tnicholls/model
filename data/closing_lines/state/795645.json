@@ -7,7 +7,7 @@
   "team2": "ToBe Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 2",
-  "captured_at": "2026-12-03T04:12:40.198018+00:00",
+  "captured_at": "2026-12-03T04:29:12.839051+00:00",
   "lines": [
     {
       "match_id": 795645,
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "KIWOOM DRX",
       "team_tag": "KRX",
-      "decimal_odds": 1.28,
+      "decimal_odds": 1.29,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.78125,
-      "implied_prob_fair": 0.7322175732217574,
+      "implied_prob_raw": 0.7751937984496123,
+      "implied_prob_fair": 0.7249466950959489,
       "source": "match:795645"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "ToBe Gaming",
       "team_tag": "2B",
-      "decimal_odds": 3.5,
+      "decimal_odds": 3.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2857142857142857,
-      "implied_prob_fair": 0.2677824267782427,
+      "implied_prob_raw": 0.29411764705882354,
+      "implied_prob_fair": 0.2750533049040512,
       "source": "match:795645"
     }
   ]
