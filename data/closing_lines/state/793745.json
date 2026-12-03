@@ -2,12 +2,12 @@
   "match_id": 793745,
   "match_url": "/793745/counterfeit-vs-oafs-vct-2027-america-kickoff-north-america-qualifier-playoffs-lr2",
   "date_display": "Fri, December 4, 2026",
-  "time_display": "2:30 AM",
+  "time_display": "2:05 AM",
   "team1": "counterfeit",
   "team2": "Oafs",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Lower Round 2",
-  "captured_at": "2026-12-03T23:38:15.021642+00:00",
+  "captured_at": "2026-12-03T23:54:42.048884+00:00",
   "lines": [
     {
       "match_id": 793745,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "counterfeit",
       "team_tag": "FAKE",
-      "decimal_odds": 1.87,
+      "decimal_odds": 2.04,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.53475935828877,
-      "implied_prob_fair": 0.49865951742627346,
+      "implied_prob_raw": 0.49019607843137253,
+      "implied_prob_fair": 0.45599999999999996,
       "source": "match:793745"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Oafs",
       "team_tag": "OAF",
-      "decimal_odds": 1.86,
+      "decimal_odds": 1.71,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5376344086021505,
-      "implied_prob_fair": 0.5013404825737265,
+      "implied_prob_raw": 0.5847953216374269,
+      "implied_prob_fair": 0.5439999999999999,
       "source": "match:793745"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "counterfeit",
       "team_tag": "FAKE",
-      "decimal_odds": 1.91,
+      "decimal_odds": 2.17,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5235602094240838,
-      "implied_prob_fair": 0.4865591397849462,
+      "implied_prob_raw": 0.4608294930875576,
+      "implied_prob_fair": 0.4274406332453826,
       "source": "match:793745"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Oafs",
       "team_tag": "OAF",
-      "decimal_odds": 1.81,
+      "decimal_odds": 1.62,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5524861878453039,
-      "implied_prob_fair": 0.5134408602150538,
+      "implied_prob_raw": 0.6172839506172839,
+      "implied_prob_fair": 0.5725593667546175,
       "source": "match:793745"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "counterfeit",
       "team_tag": "FAKE",
-      "decimal_odds": 1.97,
+      "decimal_odds": 1.96,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5076142131979695,
-      "implied_prob_fair": 0.4746666666666666,
+      "implied_prob_raw": 0.5102040816326531,
+      "implied_prob_fair": 0.47733333333333333,
       "source": "match:793745"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "Oafs",
       "team_tag": "OAF",
-      "decimal_odds": 1.78,
+      "decimal_odds": 1.79,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5617977528089888,
-      "implied_prob_fair": 0.5253333333333333,
+      "implied_prob_raw": 0.5586592178770949,
+      "implied_prob_fair": 0.5226666666666666,
       "source": "match:793745"
     }
   ]
