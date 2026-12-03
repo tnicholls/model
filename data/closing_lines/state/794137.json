@@ -1,0 +1,69 @@
+{
+  "match_id": 794137,
+  "match_url": "/794137/eternal-fire-vs-pcific-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-lbf",
+  "date_display": "Fri, December 4, 2026",
+  "time_display": "5:00 PM",
+  "team1": "Eternal Fire",
+  "team2": "PCIFIC Esports",
+  "event_name": "VCT 2027: EMEA Kickoff - T\u00fcrkiye Qualifier",
+  "series": "Playoffs\u2013Lower Final",
+  "captured_at": "2026-12-03T19:27:16.230898+00:00",
+  "lines": [
+    {
+      "match_id": 794137,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53452",
+      "stage": "pre-match",
+      "team": "Eternal Fire",
+      "team_tag": "EF",
+      "decimal_odds": 1.08,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.9259259259259258,
+      "implied_prob_fair": 0.8452722063037249,
+      "source": "match:794137"
+    },
+    {
+      "match_id": 794137,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53452",
+      "stage": "pre-match",
+      "team": "PCIFIC Esports",
+      "team_tag": "PCF",
+      "decimal_odds": 5.9,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.1694915254237288,
+      "implied_prob_fair": 0.15472779369627507,
+      "source": "match:794137"
+    },
+    {
+      "match_id": 794137,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53453",
+      "stage": "pre-match",
+      "team": "Eternal Fire",
+      "team_tag": "EF",
+      "decimal_odds": 1.08,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.9259259259259258,
+      "implied_prob_fair": 0.8495821727019499,
+      "source": "match:794137"
+    },
+    {
+      "match_id": 794137,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53453",
+      "stage": "pre-match",
+      "team": "PCIFIC Esports",
+      "team_tag": "PCF",
+      "decimal_odds": 6.1,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.1639344262295082,
+      "implied_prob_fair": 0.15041782729805017,
+      "source": "match:794137"
+    }
+  ]
+}

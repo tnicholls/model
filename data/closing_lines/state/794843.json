@@ -7,34 +7,34 @@
   "team2": "University War",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Upper Final",
-  "captured_at": "2026-12-03T15:19:48.125698+00:00",
+  "captured_at": "2026-12-03T19:26:59.114302+00:00",
   "lines": [
     {
       "match_id": 794843,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53281",
-      "stage": "pre-match",
+      "stage": "live",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.22,
+      "decimal_odds": 1.05,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.819672131147541,
-      "implied_prob_fair": 0.7545271629778673,
+      "implied_prob_raw": 0.9523809523809523,
+      "implied_prob_fair": 0.8786127167630058,
       "source": "match:794843"
     },
     {
       "match_id": 794843,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53281",
-      "stage": "pre-match",
+      "stage": "live",
       "team": "University War",
       "team_tag": "UW",
-      "decimal_odds": 3.75,
+      "decimal_odds": 7.6,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.26666666666666666,
-      "implied_prob_fair": 0.2454728370221328,
+      "implied_prob_raw": 0.13157894736842105,
+      "implied_prob_fair": 0.12138728323699423,
       "source": "match:794843"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.22,
+      "decimal_odds": 1.05,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.819672131147541,
-      "implied_prob_fair": 0.7545271629778673,
+      "implied_prob_raw": 0.9523809523809523,
+      "implied_prob_fair": 0.8786127167630058,
       "source": "match:794843"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "University War",
       "team_tag": "UW",
-      "decimal_odds": 3.75,
+      "decimal_odds": 7.6,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.26666666666666666,
-      "implied_prob_fair": 0.2454728370221328,
+      "implied_prob_raw": 0.13157894736842105,
+      "implied_prob_fair": 0.12138728323699423,
       "source": "match:794843"
     }
   ]
