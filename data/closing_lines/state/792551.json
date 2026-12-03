@@ -7,7 +7,7 @@
   "team2": "No Org No Problem",
   "event_name": "VCT 2027: EMEA Kickoff - MENA Qualifier",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-03T22:27:57.745797+00:00",
+  "captured_at": "2026-12-03T23:06:09.051075+00:00",
   "lines": [
     {
       "match_id": 792551,
@@ -35,34 +35,6 @@
       "payout": null,
       "implied_prob_raw": 0.5847953216374269,
       "implied_prob_fair": 0.5378378378378379,
-      "source": "match:792551"
-    },
-    {
-      "match_id": 792551,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53396",
-      "stage": "pre-match",
-      "team": "Mix My Miks",
-      "team_tag": "MIX",
-      "decimal_odds": 2.0,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5,
-      "implied_prob_fair": 0.46091644204851756,
-      "source": "match:792551"
-    },
-    {
-      "match_id": 792551,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53396",
-      "stage": "pre-match",
-      "team": "No Org No Problem",
-      "team_tag": "NO O",
-      "decimal_odds": 1.71,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5847953216374269,
-      "implied_prob_fair": 0.5390835579514824,
       "source": "match:792551"
     }
   ]
