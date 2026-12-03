@@ -7,7 +7,7 @@
   "team2": "2Game Esports",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Upper Final",
-  "captured_at": "2026-12-03T07:50:04.999110+00:00",
+  "captured_at": "2026-12-03T08:06:35.766449+00:00",
   "lines": [
     {
       "match_id": 792052,
@@ -27,34 +27,6 @@
       "match_id": 792052,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53294",
-      "stage": "pre-match",
-      "team": "2Game Esports",
-      "team_tag": "2G",
-      "decimal_odds": 1.35,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.7407407407407407,
-      "implied_prob_fair": 0.6785714285714286,
-      "source": "match:792052"
-    },
-    {
-      "match_id": 792052,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53297",
-      "stage": "pre-match",
-      "team": "ELEVATE",
-      "team_tag": "ELV",
-      "decimal_odds": 2.85,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.3508771929824561,
-      "implied_prob_fair": 0.32142857142857145,
-      "source": "match:792052"
-    },
-    {
-      "match_id": 792052,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53297",
       "stage": "pre-match",
       "team": "2Game Esports",
       "team_tag": "2G",
