@@ -7,7 +7,7 @@
   "team2": "Mandatory",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Semifinals (A)",
-  "captured_at": "2026-12-03T01:05:13.019638+00:00",
+  "captured_at": "2026-12-03T01:22:04.881988+00:00",
   "lines": [
     {
       "match_id": 795817,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Eintracht Frankfurt",
       "team_tag": "SGE",
-      "decimal_odds": 1.77,
+      "decimal_odds": 1.73,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5649717514124294,
-      "implied_prob_fair": 0.5203252032520325,
+      "implied_prob_raw": 0.5780346820809249,
+      "implied_prob_fair": 0.5324324324324324,
       "source": "match:795817"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Mandatory",
       "team_tag": "MDR",
-      "decimal_odds": 1.92,
+      "decimal_odds": 1.97,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5208333333333334,
-      "implied_prob_fair": 0.4796747967479675,
+      "implied_prob_raw": 0.5076142131979695,
+      "implied_prob_fair": 0.4675675675675675,
       "source": "match:795817"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Eintracht Frankfurt",
       "team_tag": "SGE",
-      "decimal_odds": 1.78,
+      "decimal_odds": 1.74,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5617977528089888,
-      "implied_prob_fair": 0.5202156334231806,
+      "implied_prob_raw": 0.5747126436781609,
+      "implied_prob_fair": 0.5322580645161289,
       "source": "match:795817"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Mandatory",
       "team_tag": "MDR",
-      "decimal_odds": 1.93,
+      "decimal_odds": 1.98,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5181347150259068,
-      "implied_prob_fair": 0.47978436657681944,
+      "implied_prob_raw": 0.5050505050505051,
+      "implied_prob_fair": 0.46774193548387094,
       "source": "match:795817"
     },
     {

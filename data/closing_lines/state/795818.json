@@ -7,7 +7,7 @@
   "team2": "CGN Esports",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Semifinals (A)",
-  "captured_at": "2026-12-03T01:05:17.832327+00:00",
+  "captured_at": "2026-12-03T01:22:09.539463+00:00",
   "lines": [
     {
       "match_id": 795818,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.7936507936507936,
       "implied_prob_fair": 0.7307692307692307,
+      "source": "match:795818"
+    },
+    {
+      "match_id": 795818,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53290",
+      "stage": "pre-match",
+      "team": "MIR",
+      "team_tag": "MIR",
+      "decimal_odds": 3.47,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2881844380403458,
+      "implied_prob_fair": 0.2648305084745763,
+      "source": "match:795818"
+    },
+    {
+      "match_id": 795818,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53290",
+      "stage": "pre-match",
+      "team": "CGN Esports",
+      "team_tag": "CGN",
+      "decimal_odds": 1.25,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8,
+      "implied_prob_fair": 0.7351694915254238,
       "source": "match:795818"
     },
     {
