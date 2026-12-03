@@ -7,7 +7,7 @@
   "team2": "Bar\u00e7a eSports",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Semifinals (B)",
-  "captured_at": "2026-12-03T19:26:48.294441+00:00",
+  "captured_at": "2026-12-03T19:43:18.907240+00:00",
   "lines": [
     {
       "match_id": 795822,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "UCAM Esports Club",
       "team_tag": "UCAM",
-      "decimal_odds": 2.42,
+      "decimal_odds": 4.67,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4132231404958678,
-      "implied_prob_fair": 0.3842239185750636,
+      "implied_prob_raw": 0.21413276231263384,
+      "implied_prob_fair": 0.19897084048027444,
       "source": "match:795822"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Bar\u00e7a eSports",
       "team_tag": "BAR",
-      "decimal_odds": 1.51,
+      "decimal_odds": 1.16,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6622516556291391,
-      "implied_prob_fair": 0.6157760814249365,
+      "implied_prob_raw": 0.8620689655172414,
+      "implied_prob_fair": 0.8010291595197256,
       "source": "match:795822"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "UCAM Esports Club",
       "team_tag": "UCAM",
-      "decimal_odds": 2.44,
+      "decimal_odds": 4.67,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4098360655737705,
-      "implied_prob_fair": 0.38071065989847713,
+      "implied_prob_raw": 0.21413276231263384,
+      "implied_prob_fair": 0.19897084048027444,
       "source": "match:795822"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Bar\u00e7a eSports",
       "team_tag": "BAR",
-      "decimal_odds": 1.5,
+      "decimal_odds": 1.16,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6666666666666666,
-      "implied_prob_fair": 0.6192893401015228,
+      "implied_prob_raw": 0.8620689655172414,
+      "implied_prob_fair": 0.8010291595197256,
       "source": "match:795822"
     },
     {
