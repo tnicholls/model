@@ -7,7 +7,7 @@
   "team2": "counterfeit",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Semifinals",
-  "captured_at": "2026-12-03T01:54:55.060184+00:00",
+  "captured_at": "2026-12-03T02:11:25.632398+00:00",
   "lines": [
     {
       "match_id": 793740,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.15,
+      "decimal_odds": 1.09,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8695652173913044,
-      "implied_prob_fair": 0.8063973063973064,
+      "implied_prob_raw": 0.9174311926605504,
+      "implied_prob_fair": 0.8544726301735648,
       "source": "match:793740"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "live",
       "team": "counterfeit",
       "team_tag": "FAKE",
-      "decimal_odds": 4.79,
+      "decimal_odds": 6.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.20876826722338204,
-      "implied_prob_fair": 0.1936026936026936,
+      "implied_prob_raw": 0.15625,
+      "implied_prob_fair": 0.14552736982643527,
+      "source": "match:793740"
+    },
+    {
+      "match_id": 793740,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53394",
+      "stage": "live",
+      "team": "ENVY",
+      "team_tag": "ENVY",
+      "decimal_odds": 1.15,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8695652173913044,
+      "implied_prob_fair": 0.8080133555926544,
+      "source": "match:793740"
+    },
+    {
+      "match_id": 793740,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53394",
+      "stage": "live",
+      "team": "counterfeit",
+      "team_tag": "FAKE",
+      "decimal_odds": 4.84,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2066115702479339,
+      "implied_prob_fair": 0.19198664440734556,
       "source": "match:793740"
     },
     {
