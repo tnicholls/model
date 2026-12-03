@@ -7,7 +7,7 @@
   "team2": "ARG.MIX",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-03T22:10:24.100158+00:00",
+  "captured_at": "2026-12-03T22:26:53.925965+00:00",
   "lines": [
     {
       "match_id": 794845,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "EL LEGADO",
       "team_tag": "EL L",
-      "decimal_odds": 1.05,
+      "decimal_odds": 1.07,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9523809523809523,
-      "implied_prob_fair": 0.8813559322033898,
+      "implied_prob_raw": 0.9345794392523364,
+      "implied_prob_fair": 0.8622908622908622,
       "source": "match:794845"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "ARG.MIX",
       "team_tag": "ARG.",
-      "decimal_odds": 7.8,
+      "decimal_odds": 6.7,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.12820512820512822,
-      "implied_prob_fair": 0.11864406779661019,
+      "implied_prob_raw": 0.14925373134328357,
+      "implied_prob_fair": 0.13770913770913767,
       "source": "match:794845"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "EL LEGADO",
       "team_tag": "EL L",
-      "decimal_odds": 1.07,
+      "decimal_odds": 1.04,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9345794392523364,
-      "implied_prob_fair": 0.8640406607369758,
+      "implied_prob_raw": 0.9615384615384615,
+      "implied_prob_fair": 0.8898305084745762,
       "source": "match:794845"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "ARG.MIX",
       "team_tag": "ARG.",
-      "decimal_odds": 6.8,
+      "decimal_odds": 8.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.14705882352941177,
-      "implied_prob_fair": 0.13595933926302414,
+      "implied_prob_raw": 0.11904761904761904,
+      "implied_prob_fair": 0.11016949152542373,
       "source": "match:794845"
     }
   ]

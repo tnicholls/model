@@ -7,7 +7,7 @@
   "team2": "Mafiosos",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Round 2",
-  "captured_at": "2026-12-03T22:10:25.657476+00:00",
+  "captured_at": "2026-12-03T22:26:55.431982+00:00",
   "lines": [
     {
       "match_id": 792051,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Next",
       "team_tag": "NXT",
-      "decimal_odds": 1.59,
+      "decimal_odds": 2.77,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6289308176100629,
-      "implied_prob_fair": 0.581578947368421,
+      "implied_prob_raw": 0.36101083032490977,
+      "implied_prob_fair": 0.33413461538461536,
       "source": "match:792051"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 2.21,
+      "decimal_odds": 1.39,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.45248868778280543,
-      "implied_prob_fair": 0.4184210526315789,
+      "implied_prob_raw": 0.7194244604316548,
+      "implied_prob_fair": 0.6658653846153846,
       "source": "match:792051"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Next",
       "team_tag": "NXT",
-      "decimal_odds": 1.59,
+      "decimal_odds": 2.54,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6289308176100629,
-      "implied_prob_fair": 0.581578947368421,
+      "implied_prob_raw": 0.39370078740157477,
+      "implied_prob_fair": 0.3634085213032581,
       "source": "match:792051"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 2.21,
+      "decimal_odds": 1.45,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.45248868778280543,
-      "implied_prob_fair": 0.4184210526315789,
+      "implied_prob_raw": 0.6896551724137931,
+      "implied_prob_fair": 0.6365914786967419,
       "source": "match:792051"
     },
     {
