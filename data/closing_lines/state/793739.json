@@ -7,7 +7,7 @@
   "team2": "YFP",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Semifinals",
-  "captured_at": "2026-12-02T23:57:33.694188+00:00",
+  "captured_at": "2026-12-03T00:14:17.396674+00:00",
   "lines": [
     {
       "match_id": 793739,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Cloud9",
       "team_tag": "C9",
-      "decimal_odds": 1.24,
+      "decimal_odds": 1.31,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8064516129032259,
-      "implied_prob_fair": 0.7534791252485089,
+      "implied_prob_raw": 0.7633587786259541,
+      "implied_prob_fair": 0.7088888888888888,
       "source": "match:793739"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 3.79,
+      "decimal_odds": 3.19,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2638522427440633,
-      "implied_prob_fair": 0.24652087475149104,
+      "implied_prob_raw": 0.31347962382445144,
+      "implied_prob_fair": 0.29111111111111115,
       "source": "match:793739"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Cloud9",
       "team_tag": "C9",
-      "decimal_odds": 1.23,
+      "decimal_odds": 1.32,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8130081300813008,
-      "implied_prob_fair": 0.7564356435643564,
+      "implied_prob_raw": 0.7575757575757576,
+      "implied_prob_fair": 0.7073170731707317,
       "source": "match:793739"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 3.82,
+      "decimal_odds": 3.19,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2617801047120419,
-      "implied_prob_fair": 0.2435643564356436,
+      "implied_prob_raw": 0.31347962382445144,
+      "implied_prob_fair": 0.2926829268292683,
       "source": "match:793739"
     },
     {
