@@ -7,7 +7,7 @@
   "team2": "ToBe Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 2",
-  "captured_at": "2026-12-03T08:05:52.840389+00:00",
+  "captured_at": "2026-12-03T08:40:53.875241+00:00",
   "lines": [
     {
       "match_id": 795645,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "KIWOOM DRX",
       "team_tag": "KRX",
-      "decimal_odds": 1.57,
+      "decimal_odds": 2.47,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6369426751592356,
-      "implied_prob_fair": 0.5900783289817232,
+      "implied_prob_raw": 0.4048582995951417,
+      "implied_prob_fair": 0.37468354430379747,
       "source": "match:795645"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "ToBe Gaming",
       "team_tag": "2B",
-      "decimal_odds": 2.26,
+      "decimal_odds": 1.48,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4424778761061947,
-      "implied_prob_fair": 0.40992167101827676,
+      "implied_prob_raw": 0.6756756756756757,
+      "implied_prob_fair": 0.6253164556962025,
       "source": "match:795645"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "KIWOOM DRX",
       "team_tag": "KRX",
-      "decimal_odds": 1.6,
+      "decimal_odds": 2.47,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.625,
-      "implied_prob_fair": 0.5800524934383202,
+      "implied_prob_raw": 0.4048582995951417,
+      "implied_prob_fair": 0.37468354430379747,
       "source": "match:795645"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "ToBe Gaming",
       "team_tag": "2B",
-      "decimal_odds": 2.21,
+      "decimal_odds": 1.48,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.45248868778280543,
-      "implied_prob_fair": 0.41994750656167984,
+      "implied_prob_raw": 0.6756756756756757,
+      "implied_prob_fair": 0.6253164556962025,
       "source": "match:795645"
     },
     {
