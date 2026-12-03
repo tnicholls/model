@@ -7,7 +7,7 @@
   "team2": "Shopify Rebellion Black",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Lower Round 2",
-  "captured_at": "2026-12-03T23:05:05.961557+00:00",
+  "captured_at": "2026-12-03T23:21:35.008776+00:00",
   "lines": [
     {
       "match_id": 793746,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Cloud9",
       "team_tag": "C9",
-      "decimal_odds": 3.18,
+      "decimal_odds": 5.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.31446540880503143,
-      "implied_prob_fair": 0.2917594654788419,
+      "implied_prob_raw": 0.19607843137254904,
+      "implied_prob_fair": 0.18138041733547353,
       "source": "match:793746"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 1.31,
+      "decimal_odds": 1.13,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7633587786259541,
-      "implied_prob_fair": 0.7082405345211582,
+      "implied_prob_raw": 0.8849557522123894,
+      "implied_prob_fair": 0.8186195826645265,
       "source": "match:793746"
     },
     {
