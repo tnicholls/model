@@ -7,7 +7,7 @@
   "team2": "CGN Esports",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Semifinals (A)",
-  "captured_at": "2026-12-03T09:57:03.900208+00:00",
+  "captured_at": "2026-12-03T15:19:36.755849+00:00",
   "lines": [
     {
       "match_id": 795818,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "MIR",
       "team_tag": "MIR",
-      "decimal_odds": 3.42,
+      "decimal_odds": 2.85,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.29239766081871343,
-      "implied_prob_fair": 0.2692307692307692,
+      "implied_prob_raw": 0.3508771929824561,
+      "implied_prob_fair": 0.32304038004750596,
       "source": "match:795818"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "pre-match",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 1.26,
+      "decimal_odds": 1.36,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7936507936507936,
-      "implied_prob_fair": 0.7307692307692307,
+      "implied_prob_raw": 0.7352941176470588,
+      "implied_prob_fair": 0.6769596199524941,
+      "source": "match:795818"
+    },
+    {
+      "match_id": 795818,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53290",
+      "stage": "pre-match",
+      "team": "MIR",
+      "team_tag": "MIR",
+      "decimal_odds": 2.8,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.35714285714285715,
+      "implied_prob_fair": 0.3301435406698564,
+      "source": "match:795818"
+    },
+    {
+      "match_id": 795818,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53290",
+      "stage": "pre-match",
+      "team": "CGN Esports",
+      "team_tag": "CGN",
+      "decimal_odds": 1.38,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.6698564593301435,
       "source": "match:795818"
     },
     {
@@ -44,11 +72,11 @@
       "stage": "pre-match",
       "team": "MIR",
       "team_tag": "MIR",
-      "decimal_odds": 3.1,
+      "decimal_odds": 3.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3225806451612903,
-      "implied_prob_fair": 0.30022573363431154,
+      "implied_prob_raw": 0.3333333333333333,
+      "implied_prob_fair": 0.3103448275862069,
       "source": "match:795818"
     },
     {
@@ -58,11 +86,11 @@
       "stage": "pre-match",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 1.33,
+      "decimal_odds": 1.35,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7518796992481203,
-      "implied_prob_fair": 0.6997742663656885,
+      "implied_prob_raw": 0.7407407407407407,
+      "implied_prob_fair": 0.6896551724137931,
       "source": "match:795818"
     }
   ]

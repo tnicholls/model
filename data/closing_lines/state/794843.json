@@ -7,7 +7,7 @@
   "team2": "University War",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Upper Final",
-  "captured_at": "2026-12-03T09:57:15.197924+00:00",
+  "captured_at": "2026-12-03T15:19:48.125698+00:00",
   "lines": [
     {
       "match_id": 794843,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.21,
+      "decimal_odds": 1.22,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7584830339321357,
+      "implied_prob_raw": 0.819672131147541,
+      "implied_prob_fair": 0.7545271629778673,
       "source": "match:794843"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "University War",
       "team_tag": "UW",
-      "decimal_odds": 3.8,
+      "decimal_odds": 3.75,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2631578947368421,
-      "implied_prob_fair": 0.24151696606786424,
+      "implied_prob_raw": 0.26666666666666666,
+      "implied_prob_fair": 0.2454728370221328,
       "source": "match:794843"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.21,
+      "decimal_odds": 1.22,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7594433399602385,
+      "implied_prob_raw": 0.819672131147541,
+      "implied_prob_fair": 0.7545271629778673,
       "source": "match:794843"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "University War",
       "team_tag": "UW",
-      "decimal_odds": 3.82,
+      "decimal_odds": 3.75,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2617801047120419,
-      "implied_prob_fair": 0.24055666003976142,
+      "implied_prob_raw": 0.26666666666666666,
+      "implied_prob_fair": 0.2454728370221328,
       "source": "match:794843"
     }
   ]

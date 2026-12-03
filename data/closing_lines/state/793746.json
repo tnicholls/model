@@ -7,7 +7,7 @@
   "team2": "Shopify Rebellion Black",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Lower Round 2",
-  "captured_at": "2026-12-03T09:57:08.748554+00:00",
+  "captured_at": "2026-12-03T15:19:41.659400+00:00",
   "lines": [
     {
       "match_id": 793746,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Cloud9",
       "team_tag": "C9",
-      "decimal_odds": 1.73,
+      "decimal_odds": 1.71,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5780346820809249,
-      "implied_prob_fair": 0.5386666666666667,
+      "implied_prob_raw": 0.5847953216374269,
+      "implied_prob_fair": 0.5427807486631016,
       "source": "match:793746"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "pre-match",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 2.02,
+      "decimal_odds": 2.03,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.49504950495049505,
-      "implied_prob_fair": 0.4613333333333334,
+      "implied_prob_raw": 0.4926108374384237,
+      "implied_prob_fair": 0.45721925133689845,
+      "source": "match:793746"
+    },
+    {
+      "match_id": 793746,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53443",
+      "stage": "pre-match",
+      "team": "Cloud9",
+      "team_tag": "C9",
+      "decimal_odds": 1.71,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5847953216374269,
+      "implied_prob_fair": 0.5427807486631016,
+      "source": "match:793746"
+    },
+    {
+      "match_id": 793746,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53443",
+      "stage": "pre-match",
+      "team": "Shopify Rebellion Black",
+      "team_tag": "SRB",
+      "decimal_odds": 2.03,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4926108374384237,
+      "implied_prob_fair": 0.45721925133689845,
       "source": "match:793746"
     },
     {

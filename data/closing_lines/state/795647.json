@@ -1,0 +1,69 @@
+{
+  "match_id": 795647,
+  "match_url": "/795647/kiwoom-drx-vs-not-outdone-anywhere-vct-2027-pacific-kickoff-korea-qualifier-lr3",
+  "date_display": "Fri, December 4, 2026",
+  "time_display": "12:00 PM",
+  "team1": "KIWOOM DRX",
+  "team2": "Not Outdone Anywhere",
+  "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
+  "series": "Playoffs\u2013Lower Round 3",
+  "captured_at": "2026-12-03T15:19:53.042359+00:00",
+  "lines": [
+    {
+      "match_id": 795647,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53450",
+      "stage": "pre-match",
+      "team": "KIWOOM DRX",
+      "team_tag": "KRX",
+      "decimal_odds": 2.1,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.47619047619047616,
+      "implied_prob_fair": 0.43548387096774194,
+      "source": "match:795647"
+    },
+    {
+      "match_id": 795647,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53450",
+      "stage": "pre-match",
+      "team": "Not Outdone Anywhere",
+      "team_tag": "NOA",
+      "decimal_odds": 1.62,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6172839506172839,
+      "implied_prob_fair": 0.5645161290322581,
+      "source": "match:795647"
+    },
+    {
+      "match_id": 795647,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53451",
+      "stage": "pre-match",
+      "team": "KIWOOM DRX",
+      "team_tag": "KRX",
+      "decimal_odds": 2.11,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.47393364928909953,
+      "implied_prob_fair": 0.4358288770053476,
+      "source": "match:795647"
+    },
+    {
+      "match_id": 795647,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53451",
+      "stage": "pre-match",
+      "team": "Not Outdone Anywhere",
+      "team_tag": "NOA",
+      "decimal_odds": 1.63,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6134969325153374,
+      "implied_prob_fair": 0.5641711229946524,
+      "source": "match:795647"
+    }
+  ]
+}

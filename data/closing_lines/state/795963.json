@@ -7,7 +7,7 @@
   "team2": "Murash Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Semifinals",
-  "captured_at": "2026-12-03T10:14:40.257124+00:00",
+  "captured_at": "2026-12-03T15:35:38.614530+00:00",
   "lines": [
     {
       "match_id": 795963,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "REJECT",
       "team_tag": "RC",
-      "decimal_odds": 2.29,
+      "decimal_odds": 1.97,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4366812227074236,
-      "implied_prob_fair": 0.4067357512953368,
+      "implied_prob_raw": 0.5076142131979695,
+      "implied_prob_fair": 0.4732620320855615,
       "source": "match:795963"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Murash Gaming",
       "team_tag": "MRG",
-      "decimal_odds": 1.57,
+      "decimal_odds": 1.77,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6369426751592356,
-      "implied_prob_fair": 0.5932642487046632,
+      "implied_prob_raw": 0.5649717514124294,
+      "implied_prob_fair": 0.5267379679144386,
       "source": "match:795963"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "REJECT",
       "team_tag": "RC",
-      "decimal_odds": 2.28,
+      "decimal_odds": 1.95,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4385964912280702,
-      "implied_prob_fair": 0.40625000000000006,
+      "implied_prob_raw": 0.5128205128205129,
+      "implied_prob_fair": 0.47580645161290325,
       "source": "match:795963"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Murash Gaming",
       "team_tag": "MRG",
-      "decimal_odds": 1.56,
+      "decimal_odds": 1.77,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.641025641025641,
-      "implied_prob_fair": 0.59375,
+      "implied_prob_raw": 0.5649717514124294,
+      "implied_prob_fair": 0.5241935483870968,
       "source": "match:795963"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "REJECT",
       "team_tag": "RC",
-      "decimal_odds": 2.32,
+      "decimal_odds": 2.02,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4310344827586207,
-      "implied_prob_fair": 0.4035989717223651,
+      "implied_prob_raw": 0.49504950495049505,
+      "implied_prob_fair": 0.46419098143236076,
       "source": "match:795963"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "Murash Gaming",
       "team_tag": "MRG",
-      "decimal_odds": 1.57,
+      "decimal_odds": 1.75,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6369426751592356,
-      "implied_prob_fair": 0.596401028277635,
+      "implied_prob_raw": 0.5714285714285714,
+      "implied_prob_fair": 0.5358090185676393,
       "source": "match:795963"
     }
   ]

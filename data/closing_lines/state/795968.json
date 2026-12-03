@@ -1,0 +1,69 @@
+{
+  "match_id": 795968,
+  "match_url": "/795968/lft-vs-fennel-vct-2027-pacific-kickoff-japan-qualifier-lr1",
+  "date_display": "Fri, December 4, 2026",
+  "time_display": "12:00 PM",
+  "team1": "LFT",
+  "team2": "FENNEL",
+  "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+  "series": "Playoffs\u2013Lower Round 1",
+  "captured_at": "2026-12-03T15:19:54.686360+00:00",
+  "lines": [
+    {
+      "match_id": 795968,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53446",
+      "stage": "pre-match",
+      "team": "LFT",
+      "team_tag": "LFT",
+      "decimal_odds": 2.01,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.49751243781094534,
+      "implied_prob_fair": 0.4552845528455285,
+      "source": "match:795968"
+    },
+    {
+      "match_id": 795968,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53446",
+      "stage": "pre-match",
+      "team": "FENNEL",
+      "team_tag": "FL",
+      "decimal_odds": 1.68,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5952380952380952,
+      "implied_prob_fair": 0.5447154471544715,
+      "source": "match:795968"
+    },
+    {
+      "match_id": 795968,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53448",
+      "stage": "pre-match",
+      "team": "LFT",
+      "team_tag": "LFT",
+      "decimal_odds": 2.02,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.49504950495049505,
+      "implied_prob_fair": 0.45552560646900275,
+      "source": "match:795968"
+    },
+    {
+      "match_id": 795968,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53448",
+      "stage": "pre-match",
+      "team": "FENNEL",
+      "team_tag": "FL",
+      "decimal_odds": 1.69,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.591715976331361,
+      "implied_prob_fair": 0.5444743935309974,
+      "source": "match:795968"
+    }
+  ]
+}
