@@ -7,7 +7,7 @@
   "team2": "Fire Flux Esports",
   "event_name": "VCT 2027: EMEA Kickoff - T\u00fcrkiye Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-03T03:39:51.252448+00:00",
+  "captured_at": "2026-12-03T03:56:20.588663+00:00",
   "lines": [
     {
       "match_id": 794136,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 4.54,
+      "decimal_odds": 4.36,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.22026431718061673,
-      "implied_prob_fair": 0.20210896309314585,
+      "implied_prob_raw": 0.2293577981651376,
+      "implied_prob_fair": 0.21014492753623185,
       "source": "match:794136"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Fire Flux Esports",
       "team_tag": "FF",
-      "decimal_odds": 1.15,
+      "decimal_odds": 1.16,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8695652173913044,
-      "implied_prob_fair": 0.7978910369068541,
+      "implied_prob_raw": 0.8620689655172414,
+      "implied_prob_fair": 0.7898550724637681,
       "source": "match:794136"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 4.6,
+      "decimal_odds": 4.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2173913043478261,
-      "implied_prob_fair": 0.19999999999999998,
+      "implied_prob_raw": 0.22624434389140272,
+      "implied_prob_fair": 0.20930232558139533,
       "source": "match:794136"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Fire Flux Esports",
       "team_tag": "FF",
-      "decimal_odds": 1.15,
+      "decimal_odds": 1.17,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8695652173913044,
-      "implied_prob_fair": 0.7999999999999999,
+      "implied_prob_raw": 0.8547008547008548,
+      "implied_prob_fair": 0.7906976744186046,
       "source": "match:794136"
     },
     {
