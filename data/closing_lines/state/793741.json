@@ -1,0 +1,41 @@
+{
+  "match_id": 793741,
+  "match_url": "/793741/yfp-vs-envy-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubf",
+  "date_display": "Sat, December 5, 2026",
+  "time_display": "12:00 AM",
+  "team1": "YFP",
+  "team2": "ENVY",
+  "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
+  "series": "Playoffs \u2013Upper Final",
+  "captured_at": "2026-12-03T06:44:06.908827+00:00",
+  "lines": [
+    {
+      "match_id": 793741,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53436",
+      "stage": "pre-match",
+      "team": "YFP",
+      "team_tag": "YFP",
+      "decimal_odds": 2.24,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4464285714285714,
+      "implied_prob_fair": 0.41514360313315923,
+      "source": "match:793741"
+    },
+    {
+      "match_id": 793741,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53436",
+      "stage": "pre-match",
+      "team": "ENVY",
+      "team_tag": "ENVY",
+      "decimal_odds": 1.59,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6289308176100629,
+      "implied_prob_fair": 0.5848563968668407,
+      "source": "match:793741"
+    }
+  ]
+}

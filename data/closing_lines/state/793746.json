@@ -1,0 +1,41 @@
+{
+  "match_id": 793746,
+  "match_url": "/793746/cloud9-vs-shopify-rebellion-black-vct-2027-america-kickoff-north-america-qualifier-playoffs-lr2",
+  "date_display": "Fri, December 4, 2026",
+  "time_display": "12:00 AM",
+  "team1": "Cloud9",
+  "team2": "Shopify Rebellion Black",
+  "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
+  "series": "Playoffs \u2013Lower Round 2",
+  "captured_at": "2026-12-03T06:43:39.330109+00:00",
+  "lines": [
+    {
+      "match_id": 793746,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53434",
+      "stage": "pre-match",
+      "team": "Cloud9",
+      "team_tag": "C9",
+      "decimal_odds": 1.73,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5780346820809249,
+      "implied_prob_fair": 0.5386666666666667,
+      "source": "match:793746"
+    },
+    {
+      "match_id": 793746,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53434",
+      "stage": "pre-match",
+      "team": "Shopify Rebellion Black",
+      "team_tag": "SRB",
+      "decimal_odds": 2.02,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.49504950495049505,
+      "implied_prob_fair": 0.4613333333333334,
+      "source": "match:793746"
+    }
+  ]
+}

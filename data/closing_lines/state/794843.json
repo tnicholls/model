@@ -7,7 +7,7 @@
   "team2": "University War",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Upper Final",
-  "captured_at": "2026-12-03T05:52:59.252912+00:00",
+  "captured_at": "2026-12-03T06:43:45.363773+00:00",
   "lines": [
     {
       "match_id": 794843,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.2631578947368421,
       "implied_prob_fair": 0.24151696606786424,
+      "source": "match:794843"
+    },
+    {
+      "match_id": 794843,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53283",
+      "stage": "pre-match",
+      "team": "9z Globant",
+      "team_tag": "9ZG",
+      "decimal_odds": 1.21,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8264462809917356,
+      "implied_prob_fair": 0.7594433399602385,
+      "source": "match:794843"
+    },
+    {
+      "match_id": 794843,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53283",
+      "stage": "pre-match",
+      "team": "University War",
+      "team_tag": "UW",
+      "decimal_odds": 3.82,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2617801047120419,
+      "implied_prob_fair": 0.24055666003976142,
       "source": "match:794843"
     }
   ]
