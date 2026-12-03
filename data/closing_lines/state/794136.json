@@ -7,7 +7,7 @@
   "team2": "Fire Flux Esports",
   "event_name": "VCT 2027: EMEA Kickoff - T\u00fcrkiye Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-03T01:38:38.437469+00:00",
+  "captured_at": "2026-12-03T01:55:09.167431+00:00",
   "lines": [
     {
       "match_id": 794136,
@@ -63,6 +63,34 @@
       "payout": null,
       "implied_prob_raw": 0.8695652173913044,
       "implied_prob_fair": 0.8006932409012132,
+      "source": "match:794136"
+    },
+    {
+      "match_id": 794136,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53433",
+      "stage": "pre-match",
+      "team": "PCIFIC Esports",
+      "team_tag": "PCF",
+      "decimal_odds": 4.8,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.20833333333333334,
+      "implied_prob_fair": 0.19463087248322147,
+      "source": "match:794136"
+    },
+    {
+      "match_id": 794136,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53433",
+      "stage": "pre-match",
+      "team": "Fire Flux Esports",
+      "team_tag": "FF",
+      "decimal_odds": 1.16,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8620689655172414,
+      "implied_prob_fair": 0.8053691275167785,
       "source": "match:794136"
     }
   ]
