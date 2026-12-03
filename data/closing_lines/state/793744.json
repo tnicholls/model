@@ -7,7 +7,7 @@
   "team2": "Shopify Rebellion Black",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Lower Round 1",
-  "captured_at": "2026-12-03T02:11:27.073038+00:00",
+  "captured_at": "2026-12-03T02:27:58.337085+00:00",
   "lines": [
     {
       "match_id": 793744,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Wildcard",
       "team_tag": "WC",
-      "decimal_odds": 1.84,
+      "decimal_odds": 3.47,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5434782608695652,
-      "implied_prob_fair": 0.5053763440860215,
+      "implied_prob_raw": 0.2881844380403458,
+      "implied_prob_fair": 0.26793248945147685,
       "source": "match:793744"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 1.88,
+      "decimal_odds": 1.27,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5319148936170213,
-      "implied_prob_fair": 0.4946236559139785,
+      "implied_prob_raw": 0.7874015748031495,
+      "implied_prob_fair": 0.7320675105485233,
       "source": "match:793744"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Wildcard",
       "team_tag": "WC",
-      "decimal_odds": 1.84,
+      "decimal_odds": 3.47,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5434782608695652,
-      "implied_prob_fair": 0.5053763440860215,
+      "implied_prob_raw": 0.2881844380403458,
+      "implied_prob_fair": 0.26793248945147685,
       "source": "match:793744"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 1.88,
+      "decimal_odds": 1.27,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5319148936170213,
-      "implied_prob_fair": 0.4946236559139785,
+      "implied_prob_raw": 0.7874015748031495,
+      "implied_prob_fair": 0.7320675105485233,
       "source": "match:793744"
     },
     {
