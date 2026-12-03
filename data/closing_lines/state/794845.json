@@ -7,34 +7,34 @@
   "team2": "ARG.MIX",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-03T20:38:06.160026+00:00",
+  "captured_at": "2026-12-03T21:37:23.661845+00:00",
   "lines": [
     {
       "match_id": 794845,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53280",
-      "stage": "pre-match",
+      "stage": "live",
       "team": "EL LEGADO",
       "team_tag": "EL L",
-      "decimal_odds": 1.31,
+      "decimal_odds": 1.32,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7633587786259541,
-      "implied_prob_fair": 0.7015945330296127,
+      "implied_prob_raw": 0.7575757575757576,
+      "implied_prob_fair": 0.7013574660633485,
       "source": "match:794845"
     },
     {
       "match_id": 794845,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53280",
-      "stage": "pre-match",
+      "stage": "live",
       "team": "ARG.MIX",
       "team_tag": "ARG.",
-      "decimal_odds": 3.08,
+      "decimal_odds": 3.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3246753246753247,
-      "implied_prob_fair": 0.2984054669703873,
+      "implied_prob_raw": 0.3225806451612903,
+      "implied_prob_fair": 0.2986425339366516,
       "source": "match:794845"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "EL LEGADO",
       "team_tag": "EL L",
-      "decimal_odds": 1.31,
+      "decimal_odds": 1.32,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7633587786259541,
-      "implied_prob_fair": 0.7015945330296127,
+      "implied_prob_raw": 0.7575757575757576,
+      "implied_prob_fair": 0.7006802721088435,
       "source": "match:794845"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "ARG.MIX",
       "team_tag": "ARG.",
-      "decimal_odds": 3.08,
+      "decimal_odds": 3.09,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3246753246753247,
-      "implied_prob_fair": 0.2984054669703873,
+      "implied_prob_raw": 0.3236245954692557,
+      "implied_prob_fair": 0.2993197278911565,
       "source": "match:794845"
     }
   ]

@@ -7,7 +7,7 @@
   "team2": "Not Outdone Anywhere",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 3",
-  "captured_at": "2026-12-03T20:38:15.866877+00:00",
+  "captured_at": "2026-12-03T21:37:33.064993+00:00",
   "lines": [
     {
       "match_id": 795647,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "KIWOOM DRX",
       "team_tag": "KRX",
-      "decimal_odds": 2.09,
+      "decimal_odds": 2.11,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.47846889952153115,
-      "implied_prob_fair": 0.4396782841823057,
+      "implied_prob_raw": 0.47393364928909953,
+      "implied_prob_fair": 0.4358288770053476,
       "source": "match:795647"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
-      "decimal_odds": 1.64,
+      "decimal_odds": 1.63,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6097560975609756,
-      "implied_prob_fair": 0.5603217158176944,
+      "implied_prob_raw": 0.6134969325153374,
+      "implied_prob_fair": 0.5641711229946524,
       "source": "match:795647"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "KIWOOM DRX",
       "team_tag": "KRX",
-      "decimal_odds": 2.1,
+      "decimal_odds": 2.12,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.47619047619047616,
-      "implied_prob_fair": 0.44,
+      "implied_prob_raw": 0.4716981132075471,
+      "implied_prob_fair": 0.43466666666666665,
       "source": "match:795647"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
-      "decimal_odds": 1.65,
+      "decimal_odds": 1.63,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6060606060606061,
-      "implied_prob_fair": 0.56,
+      "implied_prob_raw": 0.6134969325153374,
+      "implied_prob_fair": 0.5653333333333334,
       "source": "match:795647"
     }
   ]
