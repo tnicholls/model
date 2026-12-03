@@ -7,7 +7,7 @@
   "team2": "Oafs",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Lower Round 2",
-  "captured_at": "2026-12-03T20:16:33.983534+00:00",
+  "captured_at": "2026-12-03T20:38:09.407306+00:00",
   "lines": [
     {
       "match_id": 793745,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.5376344086021505,
       "implied_prob_fair": 0.5,
+      "source": "match:793745"
+    },
+    {
+      "match_id": 793745,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53444",
+      "stage": "pre-match",
+      "team": "counterfeit",
+      "team_tag": "FAKE",
+      "decimal_odds": 1.9,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5263157894736842,
+      "implied_prob_fair": 0.489247311827957,
+      "source": "match:793745"
+    },
+    {
+      "match_id": 793745,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53444",
+      "stage": "pre-match",
+      "team": "Oafs",
+      "team_tag": "OAF",
+      "decimal_odds": 1.82,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5494505494505494,
+      "implied_prob_fair": 0.510752688172043,
       "source": "match:793745"
     },
     {
