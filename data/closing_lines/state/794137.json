@@ -7,7 +7,7 @@
   "team2": "PCIFIC Esports",
   "event_name": "VCT 2027: EMEA Kickoff - T\u00fcrkiye Qualifier",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-03T19:43:46.307277+00:00",
+  "captured_at": "2026-12-03T20:00:22.670007+00:00",
   "lines": [
     {
       "match_id": 794137,
@@ -35,34 +35,6 @@
       "payout": null,
       "implied_prob_raw": 0.1694915254237288,
       "implied_prob_fair": 0.15472779369627507,
-      "source": "match:794137"
-    },
-    {
-      "match_id": 794137,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53453",
-      "stage": "pre-match",
-      "team": "Eternal Fire",
-      "team_tag": "EF",
-      "decimal_odds": 1.08,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.9259259259259258,
-      "implied_prob_fair": 0.8495821727019499,
-      "source": "match:794137"
-    },
-    {
-      "match_id": 794137,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53453",
-      "stage": "pre-match",
-      "team": "PCIFIC Esports",
-      "team_tag": "PCF",
-      "decimal_odds": 6.1,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.1639344262295082,
-      "implied_prob_fair": 0.15041782729805017,
       "source": "match:794137"
     }
   ]

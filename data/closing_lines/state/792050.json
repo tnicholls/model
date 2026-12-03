@@ -7,7 +7,7 @@
   "team2": "Fluxo W7M",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Round 2",
-  "captured_at": "2026-12-03T19:43:22.031242+00:00",
+  "captured_at": "2026-12-03T19:59:57.921208+00:00",
   "lines": [
     {
       "match_id": 792050,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Team Solid",
       "team_tag": "TSS",
-      "decimal_odds": 1.55,
+      "decimal_odds": 1.54,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6451612903225806,
-      "implied_prob_fair": 0.5921052631578947,
+      "implied_prob_raw": 0.6493506493506493,
+      "implied_prob_fair": 0.5968586387434555,
       "source": "match:792050"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Fluxo W7M",
       "team_tag": "FX",
-      "decimal_odds": 2.25,
+      "decimal_odds": 2.28,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4444444444444444,
-      "implied_prob_fair": 0.4078947368421052,
+      "implied_prob_raw": 0.4385964912280702,
+      "implied_prob_fair": 0.40314136125654454,
       "source": "match:792050"
     },
     {
