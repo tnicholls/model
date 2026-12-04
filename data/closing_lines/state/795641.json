@@ -7,7 +7,7 @@
   "team2": "VARREL",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Upper Final",
-  "captured_at": "2026-12-04T09:26:04.476111+00:00",
+  "captured_at": "2026-12-04T09:42:28.124577+00:00",
   "lines": [
     {
       "match_id": 795641,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Nongshim RedForce",
       "team_tag": "NS",
-      "decimal_odds": 1.09,
+      "decimal_odds": 1.12,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9174311926605504,
-      "implied_prob_fair": 0.8484005563282336,
+      "implied_prob_raw": 0.8928571428571428,
+      "implied_prob_fair": 0.8227848101265823,
       "source": "match:795641"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "VARREL",
       "team_tag": "VL",
-      "decimal_odds": 6.1,
+      "decimal_odds": 5.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.1639344262295082,
-      "implied_prob_fair": 0.15159944367176637,
+      "implied_prob_raw": 0.1923076923076923,
+      "implied_prob_fair": 0.17721518987341772,
       "source": "match:795641"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Nongshim RedForce",
       "team_tag": "NS",
-      "decimal_odds": 1.16,
+      "decimal_odds": 1.12,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8620689655172414,
-      "implied_prob_fair": 0.7996545768566494,
+      "implied_prob_raw": 0.8928571428571428,
+      "implied_prob_fair": 0.8227848101265823,
       "source": "match:795641"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "VARREL",
       "team_tag": "VL",
-      "decimal_odds": 4.63,
+      "decimal_odds": 5.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2159827213822894,
-      "implied_prob_fair": 0.20034542314335058,
+      "implied_prob_raw": 0.1923076923076923,
+      "implied_prob_fair": 0.17721518987341772,
       "source": "match:795641"
     },
     {

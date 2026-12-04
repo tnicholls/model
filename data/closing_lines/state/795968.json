@@ -7,7 +7,7 @@
   "team2": "FENNEL",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-04T09:26:09.083666+00:00",
+  "captured_at": "2026-12-04T09:42:32.726926+00:00",
   "lines": [
     {
       "match_id": 795968,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "LFT",
       "team_tag": "LFT",
-      "decimal_odds": 2.33,
+      "decimal_odds": 2.31,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4291845493562232,
-      "implied_prob_fair": 0.39480519480519477,
+      "implied_prob_raw": 0.4329004329004329,
+      "implied_prob_fair": 0.39843750000000006,
       "source": "match:795968"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "FENNEL",
       "team_tag": "FL",
-      "decimal_odds": 1.52,
+      "decimal_odds": 1.53,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6578947368421053,
-      "implied_prob_fair": 0.6051948051948052,
+      "implied_prob_raw": 0.6535947712418301,
+      "implied_prob_fair": 0.6015625000000001,
       "source": "match:795968"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "LFT",
       "team_tag": "LFT",
-      "decimal_odds": 2.39,
+      "decimal_odds": 2.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.41841004184100417,
-      "implied_prob_fair": 0.38717948717948714,
+      "implied_prob_raw": 0.42194092827004215,
+      "implied_prob_fair": 0.3891752577319587,
       "source": "match:795968"
     },
     {
@@ -62,7 +62,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.6622516556291391,
-      "implied_prob_fair": 0.6128205128205129,
+      "implied_prob_fair": 0.6108247422680413,
       "source": "match:795968"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "LFT",
       "team_tag": "LFT",
-      "decimal_odds": 2.42,
+      "decimal_odds": 2.46,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4132231404958678,
-      "implied_prob_fair": 0.38734177215189874,
+      "implied_prob_raw": 0.4065040650406504,
+      "implied_prob_fair": 0.380352644836272,
       "source": "match:795968"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "FENNEL",
       "team_tag": "FL",
-      "decimal_odds": 1.53,
+      "decimal_odds": 1.51,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6535947712418301,
-      "implied_prob_fair": 0.6126582278481012,
+      "implied_prob_raw": 0.6622516556291391,
+      "implied_prob_fair": 0.6196473551637279,
       "source": "match:795968"
     }
   ]
