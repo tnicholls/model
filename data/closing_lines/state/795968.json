@@ -7,7 +7,7 @@
   "team2": "FENNEL",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-04T11:29:25.783691+00:00",
+  "captured_at": "2026-12-04T11:45:49.230031+00:00",
   "lines": [
     {
       "match_id": 795968,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "LFT",
       "team_tag": "LFT",
-      "decimal_odds": 1.35,
+      "decimal_odds": 1.49,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7407407407407407,
-      "implied_prob_fair": 0.6853146853146853,
+      "implied_prob_raw": 0.6711409395973155,
+      "implied_prob_fair": 0.6208651399491093,
       "source": "match:795968"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "FENNEL",
       "team_tag": "FL",
-      "decimal_odds": 2.94,
+      "decimal_odds": 2.44,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3401360544217687,
-      "implied_prob_fair": 0.3146853146853147,
+      "implied_prob_raw": 0.4098360655737705,
+      "implied_prob_fair": 0.37913486005089053,
       "source": "match:795968"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "LFT",
       "team_tag": "LFT",
-      "decimal_odds": 1.38,
+      "decimal_odds": 1.51,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7246376811594204,
-      "implied_prob_fair": 0.6752941176470588,
+      "implied_prob_raw": 0.6622516556291391,
+      "implied_prob_fair": 0.6138107416879796,
       "source": "match:795968"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "FENNEL",
       "team_tag": "FL",
-      "decimal_odds": 2.87,
+      "decimal_odds": 2.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3484320557491289,
-      "implied_prob_fair": 0.3247058823529411,
+      "implied_prob_raw": 0.4166666666666667,
+      "implied_prob_fair": 0.38618925831202044,
       "source": "match:795968"
     },
     {
