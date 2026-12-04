@@ -7,7 +7,7 @@
   "team2": "PCIFIC Esports",
   "event_name": "VCT 2027: EMEA Kickoff - T\u00fcrkiye Qualifier",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-04T08:53:31.419375+00:00",
+  "captured_at": "2026-12-04T09:09:56.277004+00:00",
   "lines": [
     {
       "match_id": 794137,
@@ -39,16 +39,44 @@
     },
     {
       "match_id": 794137,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53453",
+      "stage": "pre-match",
+      "team": "Eternal Fire",
+      "team_tag": "EF",
+      "decimal_odds": 1.11,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.9009009009009008,
+      "implied_prob_fair": 0.832072617246596,
+      "source": "match:794137"
+    },
+    {
+      "match_id": 794137,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53453",
+      "stage": "pre-match",
+      "team": "PCIFIC Esports",
+      "team_tag": "PCF",
+      "decimal_odds": 5.5,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.18181818181818182,
+      "implied_prob_fair": 0.16792738275340394,
+      "source": "match:794137"
+    },
+    {
+      "match_id": 794137,
       "bookmaker": "rainbet",
       "bet_url": "/rr/bet/53473",
       "stage": "pre-match",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 1.08,
+      "decimal_odds": 1.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9259259259259258,
-      "implied_prob_fair": 0.8629441624365483,
+      "implied_prob_raw": 0.9090909090909091,
+      "implied_prob_fair": 0.8493150684931507,
       "source": "match:794137"
     },
     {
@@ -58,11 +86,11 @@
       "stage": "pre-match",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 6.8,
+      "decimal_odds": 6.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.14705882352941177,
-      "implied_prob_fair": 0.1370558375634518,
+      "implied_prob_raw": 0.16129032258064516,
+      "implied_prob_fair": 0.1506849315068493,
       "source": "match:794137"
     }
   ]

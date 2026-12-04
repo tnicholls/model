@@ -7,7 +7,7 @@
   "team2": "Not Outdone Anywhere",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 3",
-  "captured_at": "2026-12-04T08:53:17.571423+00:00",
+  "captured_at": "2026-12-04T09:09:42.468042+00:00",
   "lines": [
     {
       "match_id": 795647,
@@ -39,44 +39,16 @@
     },
     {
       "match_id": 795647,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53451",
-      "stage": "pre-match",
-      "team": "KIWOOM DRX",
-      "team_tag": "KRX",
-      "decimal_odds": 1.96,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5102040816326531,
-      "implied_prob_fair": 0.47311827956989244,
-      "source": "match:795647"
-    },
-    {
-      "match_id": 795647,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53451",
-      "stage": "pre-match",
-      "team": "Not Outdone Anywhere",
-      "team_tag": "NOA",
-      "decimal_odds": 1.76,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5681818181818182,
-      "implied_prob_fair": 0.5268817204301075,
-      "source": "match:795647"
-    },
-    {
-      "match_id": 795647,
       "bookmaker": "rainbet",
       "bet_url": "/rr/bet/53481",
       "stage": "pre-match",
       "team": "KIWOOM DRX",
       "team_tag": "KRX",
-      "decimal_odds": 2.02,
+      "decimal_odds": 2.14,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.49504950495049505,
-      "implied_prob_fair": 0.46276595744680854,
+      "implied_prob_raw": 0.4672897196261682,
+      "implied_prob_fair": 0.4368421052631579,
       "source": "match:795647"
     },
     {
@@ -86,11 +58,11 @@
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
-      "decimal_odds": 1.74,
+      "decimal_odds": 1.66,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5747126436781609,
-      "implied_prob_fair": 0.5372340425531915,
+      "implied_prob_raw": 0.6024096385542169,
+      "implied_prob_fair": 0.5631578947368422,
       "source": "match:795647"
     }
   ]

@@ -7,7 +7,7 @@
   "team2": "FENNEL",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-04T08:53:19.058072+00:00",
+  "captured_at": "2026-12-04T09:09:43.973993+00:00",
   "lines": [
     {
       "match_id": 795968,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "LFT",
       "team_tag": "LFT",
-      "decimal_odds": 2.46,
+      "decimal_odds": 2.33,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4065040650406504,
-      "implied_prob_fair": 0.3740458015267175,
+      "implied_prob_raw": 0.4291845493562232,
+      "implied_prob_fair": 0.39480519480519477,
       "source": "match:795968"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "FENNEL",
       "team_tag": "FL",
-      "decimal_odds": 1.47,
+      "decimal_odds": 1.52,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6802721088435374,
-      "implied_prob_fair": 0.6259541984732824,
+      "implied_prob_raw": 0.6578947368421053,
+      "implied_prob_fair": 0.6051948051948052,
       "source": "match:795968"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "LFT",
       "team_tag": "LFT",
-      "decimal_odds": 2.52,
+      "decimal_odds": 2.39,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3968253968253968,
-      "implied_prob_fair": 0.36683417085427134,
+      "implied_prob_raw": 0.41841004184100417,
+      "implied_prob_fair": 0.38717948717948714,
       "source": "match:795968"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "FENNEL",
       "team_tag": "FL",
-      "decimal_odds": 1.46,
+      "decimal_odds": 1.51,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.684931506849315,
-      "implied_prob_fair": 0.6331658291457286,
+      "implied_prob_raw": 0.6622516556291391,
+      "implied_prob_fair": 0.6128205128205129,
       "source": "match:795968"
     },
     {
