@@ -7,7 +7,7 @@
   "team2": "ENVY",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Final",
-  "captured_at": "2026-12-04T05:34:08.210866+00:00",
+  "captured_at": "2026-12-04T05:50:31.629641+00:00",
   "lines": [
     {
       "match_id": 793741,
@@ -63,6 +63,34 @@
       "payout": null,
       "implied_prob_raw": 0.625,
       "implied_prob_fair": 0.5811518324607331,
+      "source": "match:793741"
+    },
+    {
+      "match_id": 793741,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53490",
+      "stage": "pre-match",
+      "team": "YFP",
+      "team_tag": "YFP",
+      "decimal_odds": null,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": null,
+      "implied_prob_fair": null,
+      "source": "match:793741"
+    },
+    {
+      "match_id": 793741,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53490",
+      "stage": "pre-match",
+      "team": "ENVY",
+      "team_tag": "ENVY",
+      "decimal_odds": null,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": null,
+      "implied_prob_fair": null,
       "source": "match:793741"
     }
   ]

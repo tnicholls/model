@@ -7,7 +7,7 @@
   "team2": "Mafiosos",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Round 3",
-  "captured_at": "2026-12-04T05:34:11.273369+00:00",
+  "captured_at": "2026-12-04T05:50:34.763702+00:00",
   "lines": [
     {
       "match_id": 792053,
@@ -63,6 +63,34 @@
       "payout": null,
       "implied_prob_raw": 0.27027027027027023,
       "implied_prob_fair": 0.24643584521384923,
+      "source": "match:792053"
+    },
+    {
+      "match_id": 792053,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53491",
+      "stage": "pre-match",
+      "team": "Team Solid",
+      "team_tag": "TSS",
+      "decimal_odds": null,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": null,
+      "implied_prob_fair": null,
+      "source": "match:792053"
+    },
+    {
+      "match_id": 792053,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53491",
+      "stage": "pre-match",
+      "team": "Mafiosos",
+      "team_tag": "MAFI",
+      "decimal_odds": null,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": null,
+      "implied_prob_fair": null,
       "source": "match:792053"
     }
   ]
