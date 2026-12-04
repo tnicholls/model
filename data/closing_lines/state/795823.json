@@ -7,7 +7,7 @@
   "team2": "Bar\u00e7a eSports",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Grand Final (B)",
-  "captured_at": "2026-12-04T04:12:15.364721+00:00",
+  "captured_at": "2026-12-04T04:28:37.281021+00:00",
   "lines": [
     {
       "match_id": 795823,
@@ -63,6 +63,34 @@
       "payout": null,
       "implied_prob_raw": 0.8620689655172414,
       "implied_prob_fair": 0.7975567190226877,
+      "source": "match:795823"
+    },
+    {
+      "match_id": 795823,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53474",
+      "stage": "pre-match",
+      "team": "F9 EICAR",
+      "team_tag": "F9",
+      "decimal_odds": 5.2,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.1923076923076923,
+      "implied_prob_fair": 0.17981072555205044,
+      "source": "match:795823"
+    },
+    {
+      "match_id": 795823,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53474",
+      "stage": "pre-match",
+      "team": "Bar\u00e7a eSports",
+      "team_tag": "BAR",
+      "decimal_odds": 1.14,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8771929824561404,
+      "implied_prob_fair": 0.8201892744479495,
       "source": "match:795823"
     }
   ]
