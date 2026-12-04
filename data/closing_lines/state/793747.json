@@ -7,7 +7,7 @@
   "team2": "Shopify Rebellion Black",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Lower Round 3",
-  "captured_at": "2026-12-04T09:42:55.718296+00:00",
+  "captured_at": "2026-12-04T09:59:20.135023+00:00",
   "lines": [
     {
       "match_id": 793747,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Oafs",
       "team_tag": "OAF",
-      "decimal_odds": 3.23,
+      "decimal_odds": 3.22,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.30959752321981426,
-      "implied_prob_fair": 0.28854625550660795,
+      "implied_prob_raw": 0.3105590062111801,
+      "implied_prob_fair": 0.28918322295805743,
       "source": "match:793747"
     },
     {
@@ -34,7 +34,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.7633587786259541,
-      "implied_prob_fair": 0.711453744493392,
+      "implied_prob_fair": 0.7108167770419427,
       "source": "match:793747"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Oafs",
       "team_tag": "OAF",
-      "decimal_odds": 3.19,
+      "decimal_odds": 3.21,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.31347962382445144,
-      "implied_prob_fair": 0.289532293986637,
+      "implied_prob_raw": 0.3115264797507788,
+      "implied_prob_fair": 0.2882483370288248,
       "source": "match:793747"
     },
     {
@@ -62,7 +62,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.7692307692307692,
-      "implied_prob_fair": 0.710467706013363,
+      "implied_prob_fair": 0.7117516629711751,
       "source": "match:793747"
     },
     {
