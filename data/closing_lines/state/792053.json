@@ -7,7 +7,7 @@
   "team2": "Mafiosos",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Round 3",
-  "captured_at": "2026-12-04T14:11:43.950840+00:00",
+  "captured_at": "2026-12-04T23:38:23.263288+00:00",
   "lines": [
     {
       "match_id": 792053,
@@ -20,7 +20,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.8333333333333334,
-      "implied_prob_fair": 0.7633136094674556,
+      "implied_prob_fair": 0.7628458498023715,
       "source": "match:792053"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "pre-match",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 3.87,
+      "decimal_odds": 3.86,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.25839793281653745,
-      "implied_prob_fair": 0.23668639053254437,
+      "implied_prob_raw": 0.2590673575129534,
+      "implied_prob_fair": 0.23715415019762845,
+      "source": "match:792053"
+    },
+    {
+      "match_id": 792053,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53476",
+      "stage": "live",
+      "team": "Team Solid",
+      "team_tag": "TSS",
+      "decimal_odds": 1.2,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8333333333333334,
+      "implied_prob_fair": 0.7628458498023715,
+      "source": "match:792053"
+    },
+    {
+      "match_id": 792053,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53476",
+      "stage": "live",
+      "team": "Mafiosos",
+      "team_tag": "MAFI",
+      "decimal_odds": 3.86,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2590673575129534,
+      "implied_prob_fair": 0.23715415019762845,
       "source": "match:792053"
     },
     {
@@ -44,11 +72,11 @@
       "stage": "pre-match",
       "team": "Team Solid",
       "team_tag": "TSS",
-      "decimal_odds": 1.23,
+      "decimal_odds": 1.12,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8130081300813008,
-      "implied_prob_fair": 0.7578740157480315,
+      "implied_prob_raw": 0.8928571428571428,
+      "implied_prob_fair": 0.8282208588957055,
       "source": "match:792053"
     },
     {
@@ -58,11 +86,11 @@
       "stage": "pre-match",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 3.85,
+      "decimal_odds": 5.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2597402597402597,
-      "implied_prob_fair": 0.24212598425196846,
+      "implied_prob_raw": 0.18518518518518517,
+      "implied_prob_fair": 0.17177914110429449,
       "source": "match:792053"
     }
   ]

@@ -7,7 +7,7 @@
   "team2": "CGN Esports",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Grand Final (A)",
-  "captured_at": "2026-12-04T14:12:03.102105+00:00",
+  "captured_at": "2026-12-04T23:38:44.872876+00:00",
   "lines": [
     {
       "match_id": 795819,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Mandatory",
       "team_tag": "MDR",
-      "decimal_odds": 1.72,
+      "decimal_odds": 1.71,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5813953488372093,
-      "implied_prob_fair": 0.5338753387533877,
+      "implied_prob_raw": 0.5847953216374269,
+      "implied_prob_fair": 0.5390835579514824,
       "source": "match:795819"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 1.97,
+      "decimal_odds": 2.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5076142131979695,
-      "implied_prob_fair": 0.4661246612466125,
+      "implied_prob_raw": 0.5,
+      "implied_prob_fair": 0.46091644204851756,
       "source": "match:795819"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Mandatory",
       "team_tag": "MDR",
-      "decimal_odds": 1.8,
+      "decimal_odds": 1.78,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5555555555555556,
-      "implied_prob_fair": 0.5121951219512195,
+      "implied_prob_raw": 0.5617977528089888,
+      "implied_prob_fair": 0.5202156334231806,
       "source": "match:795819"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 1.89,
+      "decimal_odds": 1.93,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5291005291005292,
-      "implied_prob_fair": 0.4878048780487806,
+      "implied_prob_raw": 0.5181347150259068,
+      "implied_prob_fair": 0.47978436657681944,
       "source": "match:795819"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "Mandatory",
       "team_tag": "MDR",
-      "decimal_odds": 1.91,
+      "decimal_odds": 1.86,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5235602094240838,
-      "implied_prob_fair": 0.48930481283422456,
+      "implied_prob_raw": 0.5376344086021505,
+      "implied_prob_fair": 0.5026737967914439,
       "source": "match:795819"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 1.83,
+      "decimal_odds": 1.88,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5464480874316939,
-      "implied_prob_fair": 0.5106951871657753,
+      "implied_prob_raw": 0.5319148936170213,
+      "implied_prob_fair": 0.49732620320855614,
       "source": "match:795819"
     }
   ]

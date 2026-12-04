@@ -7,7 +7,7 @@
   "team2": "Not Outdone Anywhere",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-04T14:11:52.158614+00:00",
+  "captured_at": "2026-12-04T23:38:32.670704+00:00",
   "lines": [
     {
       "match_id": 795648,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "VARREL",
       "team_tag": "VL",
-      "decimal_odds": 1.28,
+      "decimal_odds": 1.33,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.78125,
-      "implied_prob_fair": 0.7288135593220338,
+      "implied_prob_raw": 0.7518796992481203,
+      "implied_prob_fair": 0.701123595505618,
       "source": "match:795648"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
-      "decimal_odds": 3.44,
+      "decimal_odds": 3.12,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.29069767441860467,
-      "implied_prob_fair": 0.2711864406779661,
+      "implied_prob_raw": 0.3205128205128205,
+      "implied_prob_fair": 0.298876404494382,
       "source": "match:795648"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "VARREL",
       "team_tag": "VL",
-      "decimal_odds": 1.28,
+      "decimal_odds": 1.33,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.78125,
-      "implied_prob_fair": 0.7241379310344828,
+      "implied_prob_raw": 0.7518796992481203,
+      "implied_prob_fair": 0.6997742663656885,
       "source": "match:795648"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
-      "decimal_odds": 3.36,
+      "decimal_odds": 3.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2976190476190476,
-      "implied_prob_fair": 0.27586206896551724,
+      "implied_prob_raw": 0.3225806451612903,
+      "implied_prob_fair": 0.30022573363431154,
       "source": "match:795648"
     }
   ]

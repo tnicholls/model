@@ -7,7 +7,7 @@
   "team2": "SCARZ",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Semifinals",
-  "captured_at": "2026-12-04T14:11:58.232611+00:00",
+  "captured_at": "2026-12-04T23:38:38.651752+00:00",
   "lines": [
     {
       "match_id": 795964,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "QT DIG\u221e",
       "team_tag": "QTD",
-      "decimal_odds": 1.37,
+      "decimal_odds": 1.38,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7299270072992701,
-      "implied_prob_fair": 0.6722488038277512,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.6682692307692308,
       "source": "match:795964"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 2.81,
+      "decimal_odds": 2.78,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.35587188612099646,
-      "implied_prob_fair": 0.32775119617224885,
+      "implied_prob_raw": 0.3597122302158274,
+      "implied_prob_fair": 0.3317307692307692,
       "source": "match:795964"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "QT DIG\u221e",
       "team_tag": "QTD",
-      "decimal_odds": 1.41,
+      "decimal_odds": 1.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7092198581560284,
-      "implied_prob_fair": 0.6610576923076923,
+      "implied_prob_raw": 0.7042253521126761,
+      "implied_prob_fair": 0.6570048309178744,
       "source": "match:795964"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 2.75,
+      "decimal_odds": 2.72,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.36363636363636365,
-      "implied_prob_fair": 0.3389423076923077,
+      "implied_prob_raw": 0.3676470588235294,
+      "implied_prob_fair": 0.3429951690821256,
       "source": "match:795964"
     },
     {
