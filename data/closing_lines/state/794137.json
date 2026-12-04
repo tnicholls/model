@@ -7,7 +7,7 @@
   "team2": "PCIFIC Esports",
   "event_name": "VCT 2027: EMEA Kickoff - T\u00fcrkiye Qualifier",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-04T11:46:02.985277+00:00",
+  "captured_at": "2026-12-04T14:11:36.011779+00:00",
   "lines": [
     {
       "match_id": 794137,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 1.13,
+      "decimal_odds": 1.15,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8849557522123894,
-      "implied_prob_fair": 0.8186195826645265,
+      "implied_prob_raw": 0.8695652173913044,
+      "implied_prob_fair": 0.8057432432432432,
       "source": "match:794137"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 5.1,
+      "decimal_odds": 4.77,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.19607843137254904,
-      "implied_prob_fair": 0.18138041733547353,
+      "implied_prob_raw": 0.20964360587002098,
+      "implied_prob_fair": 0.19425675675675674,
       "source": "match:794137"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 1.12,
+      "decimal_odds": 1.19,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8928571428571428,
-      "implied_prob_fair": 0.8255451713395638,
+      "implied_prob_raw": 0.8403361344537815,
+      "implied_prob_fair": 0.7955326460481099,
       "source": "match:794137"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 5.3,
+      "decimal_odds": 4.63,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.18867924528301888,
-      "implied_prob_fair": 0.17445482866043616,
+      "implied_prob_raw": 0.2159827213822894,
+      "implied_prob_fair": 0.20446735395189003,
       "source": "match:794137"
     },
     {

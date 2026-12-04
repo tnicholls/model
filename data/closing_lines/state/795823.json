@@ -7,7 +7,7 @@
   "team2": "Bar\u00e7a eSports",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Grand Final (B)",
-  "captured_at": "2026-12-04T11:46:04.521523+00:00",
+  "captured_at": "2026-12-04T14:11:37.628612+00:00",
   "lines": [
     {
       "match_id": 795823,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "F9 EICAR",
       "team_tag": "F9",
-      "decimal_odds": 4.22,
+      "decimal_odds": 4.09,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.23696682464454977,
-      "implied_prob_fair": 0.21996303142329018,
+      "implied_prob_raw": 0.24449877750611249,
+      "implied_prob_fair": 0.2268431001890359,
       "source": "match:795823"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Bar\u00e7a eSports",
       "team_tag": "BAR",
-      "decimal_odds": 1.19,
+      "decimal_odds": 1.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8403361344537815,
-      "implied_prob_fair": 0.7800369685767097,
+      "implied_prob_raw": 0.8333333333333334,
+      "implied_prob_fair": 0.773156899810964,
       "source": "match:795823"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "F9 EICAR",
       "team_tag": "F9",
-      "decimal_odds": 4.33,
+      "decimal_odds": 4.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.23094688221709006,
-      "implied_prob_fair": 0.21415607985480942,
+      "implied_prob_raw": 0.24390243902439027,
+      "implied_prob_fair": 0.2278719397363465,
       "source": "match:795823"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Bar\u00e7a eSports",
       "team_tag": "BAR",
-      "decimal_odds": 1.18,
+      "decimal_odds": 1.21,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8474576271186441,
-      "implied_prob_fair": 0.7858439201451906,
+      "implied_prob_raw": 0.8264462809917356,
+      "implied_prob_fair": 0.7721280602636534,
       "source": "match:795823"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "F9 EICAR",
       "team_tag": "F9",
-      "decimal_odds": 5.2,
+      "decimal_odds": 4.9,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.1923076923076923,
-      "implied_prob_fair": 0.17981072555205044,
+      "implied_prob_raw": 0.2040816326530612,
+      "implied_prob_fair": 0.19008264462809912,
       "source": "match:795823"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "Bar\u00e7a eSports",
       "team_tag": "BAR",
-      "decimal_odds": 1.14,
+      "decimal_odds": 1.15,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8771929824561404,
-      "implied_prob_fair": 0.8201892744479495,
+      "implied_prob_raw": 0.8695652173913044,
+      "implied_prob_fair": 0.8099173553719008,
       "source": "match:795823"
     }
   ]
