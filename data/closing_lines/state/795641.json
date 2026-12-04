@@ -7,7 +7,7 @@
   "team2": "VARREL",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Upper Final",
-  "captured_at": "2026-12-04T06:06:36.177225+00:00",
+  "captured_at": "2026-12-04T06:34:13.891049+00:00",
   "lines": [
     {
       "match_id": 795641,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Nongshim RedForce",
       "team_tag": "NS",
-      "decimal_odds": 1.57,
+      "decimal_odds": 1.53,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6369426751592356,
-      "implied_prob_fair": 0.5932642487046632,
+      "implied_prob_raw": 0.6535947712418301,
+      "implied_prob_fair": 0.6076923076923076,
       "source": "match:795641"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "VARREL",
       "team_tag": "VL",
-      "decimal_odds": 2.29,
+      "decimal_odds": 2.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4366812227074236,
-      "implied_prob_fair": 0.4067357512953368,
+      "implied_prob_raw": 0.42194092827004215,
+      "implied_prob_fair": 0.39230769230769225,
       "source": "match:795641"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Nongshim RedForce",
       "team_tag": "NS",
-      "decimal_odds": 1.57,
+      "decimal_odds": 1.54,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6369426751592356,
-      "implied_prob_fair": 0.5932642487046632,
+      "implied_prob_raw": 0.6493506493506493,
+      "implied_prob_fair": 0.6051282051282051,
       "source": "match:795641"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "VARREL",
       "team_tag": "VL",
-      "decimal_odds": 2.29,
+      "decimal_odds": 2.36,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4366812227074236,
-      "implied_prob_fair": 0.4067357512953368,
+      "implied_prob_raw": 0.42372881355932207,
+      "implied_prob_fair": 0.3948717948717949,
       "source": "match:795641"
     },
     {
