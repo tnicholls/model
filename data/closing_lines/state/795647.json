@@ -7,7 +7,7 @@
   "team2": "Not Outdone Anywhere",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Round 3",
-  "captured_at": "2026-12-04T01:00:52.791800+00:00",
+  "captured_at": "2026-12-04T01:17:19.201580+00:00",
   "lines": [
     {
       "match_id": 795647,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "KIWOOM DRX",
       "team_tag": "KRX",
-      "decimal_odds": 2.04,
+      "decimal_odds": 1.99,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.49019607843137253,
-      "implied_prob_fair": 0.45161290322580644,
+      "implied_prob_raw": 0.5025125628140703,
+      "implied_prob_fair": 0.46361185983827485,
       "source": "match:795647"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
-      "decimal_odds": 1.68,
+      "decimal_odds": 1.72,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5952380952380952,
-      "implied_prob_fair": 0.5483870967741936,
+      "implied_prob_raw": 0.5813953488372093,
+      "implied_prob_fair": 0.5363881401617251,
       "source": "match:795647"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "KIWOOM DRX",
       "team_tag": "KRX",
-      "decimal_odds": 1.97,
+      "decimal_odds": 1.92,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5076142131979695,
-      "implied_prob_fair": 0.47184986595174266,
+      "implied_prob_raw": 0.5208333333333334,
+      "implied_prob_fair": 0.48387096774193555,
       "source": "match:795647"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
-      "decimal_odds": 1.76,
+      "decimal_odds": 1.8,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5681818181818182,
-      "implied_prob_fair": 0.5281501340482575,
+      "implied_prob_raw": 0.5555555555555556,
+      "implied_prob_fair": 0.5161290322580646,
       "source": "match:795647"
     }
   ]
