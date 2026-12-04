@@ -7,7 +7,7 @@
   "team2": "SCARZ",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Semifinals",
-  "captured_at": "2026-12-04T08:13:02.685992+00:00",
+  "captured_at": "2026-12-04T08:37:27.445153+00:00",
   "lines": [
     {
       "match_id": 795964,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "QT DIG\u221e",
       "team_tag": "QTD",
-      "decimal_odds": 1.33,
+      "decimal_odds": 1.38,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7518796992481203,
-      "implied_prob_fair": 0.691415313225058,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.6666666666666666,
       "source": "match:795964"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 2.98,
+      "decimal_odds": 2.76,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.33557046979865773,
-      "implied_prob_fair": 0.30858468677494205,
+      "implied_prob_raw": 0.3623188405797102,
+      "implied_prob_fair": 0.3333333333333333,
       "source": "match:795964"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "QT DIG\u221e",
       "team_tag": "QTD",
-      "decimal_odds": 1.33,
+      "decimal_odds": 1.41,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7518796992481203,
-      "implied_prob_fair": 0.6935483870967742,
+      "implied_prob_raw": 0.7092198581560284,
+      "implied_prob_fair": 0.656934306569343,
       "source": "match:795964"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 3.01,
+      "decimal_odds": 2.7,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.33222591362126247,
-      "implied_prob_fair": 0.30645161290322587,
+      "implied_prob_raw": 0.37037037037037035,
+      "implied_prob_fair": 0.3430656934306569,
       "source": "match:795964"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "QT DIG\u221e",
       "team_tag": "QTD",
-      "decimal_odds": 1.33,
+      "decimal_odds": 1.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7518796992481203,
-      "implied_prob_fair": 0.703125,
+      "implied_prob_raw": 0.7042253521126761,
+      "implied_prob_fair": 0.6586538461538461,
       "source": "match:795964"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 3.15,
+      "decimal_odds": 2.74,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.31746031746031744,
-      "implied_prob_fair": 0.296875,
+      "implied_prob_raw": 0.36496350364963503,
+      "implied_prob_fair": 0.3413461538461538,
       "source": "match:795964"
     }
   ]

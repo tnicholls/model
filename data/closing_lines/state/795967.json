@@ -7,7 +7,7 @@
   "team2": "DetonatioN FocusMe",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-04T08:12:24.984218+00:00",
+  "captured_at": "2026-12-04T08:36:47.526787+00:00",
   "lines": [
     {
       "match_id": 795967,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "amenochihare",
       "team_tag": "AMHR",
-      "decimal_odds": 4.21,
+      "decimal_odds": 2.58,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.23752969121140144,
-      "implied_prob_fair": 0.22037037037037038,
+      "implied_prob_raw": 0.38759689922480617,
+      "implied_prob_fair": 0.3582089552238806,
       "source": "match:795967"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "DetonatioN FocusMe",
       "team_tag": "DFM",
-      "decimal_odds": 1.19,
+      "decimal_odds": 1.44,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8403361344537815,
-      "implied_prob_fair": 0.7796296296296297,
+      "implied_prob_raw": 0.6944444444444444,
+      "implied_prob_fair": 0.6417910447761194,
       "source": "match:795967"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "amenochihare",
       "team_tag": "AMHR",
-      "decimal_odds": 4.64,
+      "decimal_odds": 2.84,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.21551724137931036,
-      "implied_prob_fair": 0.19999999999999998,
+      "implied_prob_raw": 0.35211267605633806,
+      "implied_prob_fair": 0.32541567695962,
       "source": "match:795967"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "DetonatioN FocusMe",
       "team_tag": "DFM",
-      "decimal_odds": 1.16,
+      "decimal_odds": 1.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8620689655172414,
-      "implied_prob_fair": 0.7999999999999999,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6745843230403801,
       "source": "match:795967"
     },
     {

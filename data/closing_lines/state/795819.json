@@ -7,7 +7,7 @@
   "team2": "CGN Esports",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Grand Final (A)",
-  "captured_at": "2026-12-04T08:13:07.442944+00:00",
+  "captured_at": "2026-12-04T08:37:32.145768+00:00",
   "lines": [
     {
       "match_id": 795819,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Mandatory",
       "team_tag": "MDR",
-      "decimal_odds": 1.67,
+      "decimal_odds": 1.71,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5988023952095809,
-      "implied_prob_fair": 0.5474254742547425,
+      "implied_prob_raw": 0.5847953216374269,
+      "implied_prob_fair": 0.5378378378378379,
       "source": "match:795819"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 2.02,
+      "decimal_odds": 1.99,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.49504950495049505,
-      "implied_prob_fair": 0.4525745257452574,
+      "implied_prob_raw": 0.5025125628140703,
+      "implied_prob_fair": 0.46216216216216216,
       "source": "match:795819"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Mandatory",
       "team_tag": "MDR",
-      "decimal_odds": 1.72,
+      "decimal_odds": 1.76,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5813953488372093,
-      "implied_prob_fair": 0.5351351351351351,
+      "implied_prob_raw": 0.5681818181818182,
+      "implied_prob_fair": 0.5243243243243243,
       "source": "match:795819"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 1.98,
+      "decimal_odds": 1.94,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5050505050505051,
-      "implied_prob_fair": 0.4648648648648649,
+      "implied_prob_raw": 0.5154639175257733,
+      "implied_prob_fair": 0.4756756756756757,
       "source": "match:795819"
     },
     {
