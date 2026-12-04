@@ -7,7 +7,7 @@
   "team2": "DetonatioN FocusMe",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-04T09:09:37.976663+00:00",
+  "captured_at": "2026-12-04T09:26:02.957050+00:00",
   "lines": [
     {
       "match_id": 795967,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "amenochihare",
       "team_tag": "AMHR",
-      "decimal_odds": 5.3,
+      "decimal_odds": 15.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.18867924528301888,
-      "implied_prob_fair": 0.17445482866043616,
+      "implied_prob_raw": 0.06666666666666667,
+      "implied_prob_fair": 0.0625,
       "source": "match:795967"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "DetonatioN FocusMe",
       "team_tag": "DFM",
-      "decimal_odds": 1.12,
+      "decimal_odds": 1.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8928571428571428,
-      "implied_prob_fair": 0.8255451713395638,
+      "implied_prob_raw": 1.0,
+      "implied_prob_fair": 0.9375,
       "source": "match:795967"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "amenochihare",
       "team_tag": "AMHR",
-      "decimal_odds": 5.3,
+      "decimal_odds": 15.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.18867924528301888,
-      "implied_prob_fair": 0.17445482866043616,
+      "implied_prob_raw": 0.06666666666666667,
+      "implied_prob_fair": 0.0625,
       "source": "match:795967"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "DetonatioN FocusMe",
       "team_tag": "DFM",
-      "decimal_odds": 1.12,
+      "decimal_odds": 1.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8928571428571428,
-      "implied_prob_fair": 0.8255451713395638,
+      "implied_prob_raw": 1.0,
+      "implied_prob_fair": 0.9375,
       "source": "match:795967"
     },
     {
