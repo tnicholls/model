@@ -7,7 +7,7 @@
   "team2": "Murash Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Semifinals",
-  "captured_at": "2026-12-05T07:32:43.837363+00:00",
+  "captured_at": "2026-12-05T07:48:48.025024+00:00",
   "lines": [
     {
       "match_id": 795963,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "REJECT",
       "team_tag": "RC",
-      "decimal_odds": 3.42,
+      "decimal_odds": 3.71,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.29239766081871343,
-      "implied_prob_fair": 0.2707889125799574,
+      "implied_prob_raw": 0.2695417789757412,
+      "implied_prob_fair": 0.24898785425101214,
       "source": "match:795963"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Murash Gaming",
       "team_tag": "MRG",
-      "decimal_odds": 1.27,
+      "decimal_odds": 1.23,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7874015748031495,
-      "implied_prob_fair": 0.7292110874200427,
+      "implied_prob_raw": 0.8130081300813008,
+      "implied_prob_fair": 0.7510121457489878,
       "source": "match:795963"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "REJECT",
       "team_tag": "RC",
-      "decimal_odds": 2.89,
+      "decimal_odds": 3.69,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3460207612456747,
-      "implied_prob_fair": 0.31999999999999995,
+      "implied_prob_raw": 0.2710027100271003,
+      "implied_prob_fair": 0.2515212981744422,
       "source": "match:795963"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Murash Gaming",
       "team_tag": "MRG",
-      "decimal_odds": 1.36,
+      "decimal_odds": 1.24,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7352941176470588,
-      "implied_prob_fair": 0.6799999999999999,
+      "implied_prob_raw": 0.8064516129032259,
+      "implied_prob_fair": 0.7484787018255578,
       "source": "match:795963"
     },
     {
