@@ -7,7 +7,7 @@
   "team2": "GODX",
   "event_name": "VCT 2027: Pacific Kickoff - Thailand Qualifier 2",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-05T03:24:24.391126+00:00",
+  "captured_at": "2026-12-05T03:40:27.321092+00:00",
   "lines": [
     {
       "match_id": 796706,
@@ -35,34 +35,6 @@
       "payout": null,
       "implied_prob_raw": 0.78125,
       "implied_prob_fair": 0.7180616740088106,
-      "source": "match:796706"
-    },
-    {
-      "match_id": 796706,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53514",
-      "stage": "pre-match",
-      "team": "XOXO-01",
-      "team_tag": "XOXO",
-      "decimal_odds": 3.23,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.30959752321981426,
-      "implied_prob_fair": 0.28222222222222226,
-      "source": "match:796706"
-    },
-    {
-      "match_id": 796706,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53514",
-      "stage": "pre-match",
-      "team": "GODX",
-      "team_tag": "GODX",
-      "decimal_odds": 1.27,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.7874015748031495,
-      "implied_prob_fair": 0.7177777777777777,
       "source": "match:796706"
     }
   ]
