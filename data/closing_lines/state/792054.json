@@ -7,7 +7,7 @@
   "team2": "Mafiosos",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-05T21:11:19.230675+00:00",
+  "captured_at": "2026-12-05T21:43:06.039036+00:00",
   "lines": [
     {
       "match_id": 792054,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 2.49,
+      "decimal_odds": 1.26,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4016064257028112,
-      "implied_prob_fair": 0.37121212121212116,
+      "implied_prob_raw": 0.7936507936507936,
+      "implied_prob_fair": 0.7358490566037735,
       "source": "match:792054"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 1.47,
+      "decimal_odds": 3.51,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6802721088435374,
-      "implied_prob_fair": 0.6287878787878788,
+      "implied_prob_raw": 0.2849002849002849,
+      "implied_prob_fair": 0.2641509433962264,
       "source": "match:792054"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 2.59,
+      "decimal_odds": 1.25,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3861003861003861,
-      "implied_prob_fair": 0.35891089108910884,
+      "implied_prob_raw": 0.8,
+      "implied_prob_fair": 0.7401247401247402,
       "source": "match:792054"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 1.45,
+      "decimal_odds": 3.56,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6896551724137931,
-      "implied_prob_fair": 0.641089108910891,
+      "implied_prob_raw": 0.2808988764044944,
+      "implied_prob_fair": 0.2598752598752599,
       "source": "match:792054"
     },
     {

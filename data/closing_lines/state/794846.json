@@ -7,7 +7,7 @@
   "team2": "EL LEGADO",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-05T21:11:24.094375+00:00",
+  "captured_at": "2026-12-05T21:43:10.597918+00:00",
   "lines": [
     {
       "match_id": 794846,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "University War",
       "team_tag": "UW",
-      "decimal_odds": 11.0,
+      "decimal_odds": 14.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.09090909090909091,
-      "implied_prob_fair": 0.0848585690515807,
+      "implied_prob_raw": 0.07142857142857142,
+      "implied_prob_fair": 0.06728847435043304,
       "source": "match:794846"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "live",
       "team": "EL LEGADO",
       "team_tag": "EL L",
-      "decimal_odds": 1.02,
+      "decimal_odds": 1.01,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9803921568627451,
-      "implied_prob_fair": 0.9151414309484193,
+      "implied_prob_raw": 0.9900990099009901,
+      "implied_prob_fair": 0.9327115256495669,
+      "source": "match:794846"
+    },
+    {
+      "match_id": 794846,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53480",
+      "stage": "pre-match",
+      "team": "University War",
+      "team_tag": "UW",
+      "decimal_odds": 14.0,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.07142857142857142,
+      "implied_prob_fair": 0.06728847435043304,
+      "source": "match:794846"
+    },
+    {
+      "match_id": 794846,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53480",
+      "stage": "pre-match",
+      "team": "EL LEGADO",
+      "team_tag": "EL L",
+      "decimal_odds": 1.01,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.9900990099009901,
+      "implied_prob_fair": 0.9327115256495669,
       "source": "match:794846"
     }
   ]
