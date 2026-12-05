@@ -7,7 +7,7 @@
   "team2": "FNATIC",
   "event_name": "Shanghai Esports Masters 2026",
   "series": "Playoffs\u2013Semifinals",
-  "captured_at": "2026-12-05T08:04:54.025960+00:00",
+  "captured_at": "2026-12-05T08:20:56.569333+00:00",
   "lines": [
     {
       "match_id": 797264,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Dragon Ranger Gaming",
       "team_tag": "DRG",
-      "decimal_odds": 3.65,
+      "decimal_odds": 5.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.273972602739726,
-      "implied_prob_fair": 0.25357873210633947,
+      "implied_prob_raw": 0.18518518518518517,
+      "implied_prob_fair": 0.17177914110429449,
       "source": "match:797264"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.24,
+      "decimal_odds": 1.12,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8064516129032259,
-      "implied_prob_fair": 0.7464212678936606,
+      "implied_prob_raw": 0.8928571428571428,
+      "implied_prob_fair": 0.8282208588957055,
       "source": "match:797264"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Dragon Ranger Gaming",
       "team_tag": "DRG",
-      "decimal_odds": 3.65,
+      "decimal_odds": 5.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.273972602739726,
-      "implied_prob_fair": 0.25357873210633947,
+      "implied_prob_raw": 0.18518518518518517,
+      "implied_prob_fair": 0.17177914110429449,
       "source": "match:797264"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.24,
+      "decimal_odds": 1.12,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8064516129032259,
-      "implied_prob_fair": 0.7464212678936606,
+      "implied_prob_raw": 0.8928571428571428,
+      "implied_prob_fair": 0.8282208588957055,
       "source": "match:797264"
     },
     {
