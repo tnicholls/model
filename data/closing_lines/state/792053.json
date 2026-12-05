@@ -7,7 +7,7 @@
   "team2": "Mafiosos",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Round 3",
-  "captured_at": "2026-12-05T00:43:00.758052+00:00",
+  "captured_at": "2026-12-05T00:59:07.463002+00:00",
   "lines": [
     {
       "match_id": 792053,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Team Solid",
       "team_tag": "TSS",
-      "decimal_odds": 1.39,
+      "decimal_odds": 1.45,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7194244604316548,
-      "implied_prob_fair": 0.667464114832536,
+      "implied_prob_raw": 0.6896551724137931,
+      "implied_prob_fair": 0.6384039900249376,
       "source": "match:792053"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 2.79,
+      "decimal_odds": 2.56,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.35842293906810035,
-      "implied_prob_fair": 0.33253588516746413,
+      "implied_prob_raw": 0.390625,
+      "implied_prob_fair": 0.3615960099750623,
       "source": "match:792053"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Team Solid",
       "team_tag": "TSS",
-      "decimal_odds": 1.39,
+      "decimal_odds": 1.45,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7194244604316548,
-      "implied_prob_fair": 0.6666666666666666,
+      "implied_prob_raw": 0.6896551724137931,
+      "implied_prob_fair": 0.6384039900249376,
       "source": "match:792053"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 2.78,
+      "decimal_odds": 2.56,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3597122302158274,
-      "implied_prob_fair": 0.3333333333333333,
+      "implied_prob_raw": 0.390625,
+      "implied_prob_fair": 0.3615960099750623,
       "source": "match:792053"
     },
     {
