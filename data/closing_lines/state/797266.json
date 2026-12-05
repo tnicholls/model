@@ -1,0 +1,41 @@
+{
+  "match_id": 797266,
+  "match_url": "/797266/fnatic-vs-bilibili-gaming-shanghai-esports-masters-2026-playoffs-gf",
+  "date_display": "Sun, December 6, 2026",
+  "time_display": "12:00 PM",
+  "team1": "FNATIC",
+  "team2": "Bilibili Gaming",
+  "event_name": "Shanghai Esports Masters 2026",
+  "series": "Playoffs\u2013Grand Final",
+  "captured_at": "2026-12-05T14:39:52.325267+00:00",
+  "lines": [
+    {
+      "match_id": 797266,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53542",
+      "stage": "pre-match",
+      "team": "FNATIC",
+      "team_tag": "FNC",
+      "decimal_odds": 1.54,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6493506493506493,
+      "implied_prob_fair": 0.6041131105398457,
+      "source": "match:797266"
+    },
+    {
+      "match_id": 797266,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53542",
+      "stage": "pre-match",
+      "team": "Bilibili Gaming",
+      "team_tag": "BLG",
+      "decimal_odds": 2.35,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.425531914893617,
+      "implied_prob_fair": 0.39588688946015427,
+      "source": "match:797266"
+    }
+  ]
+}

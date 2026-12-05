@@ -1,0 +1,69 @@
+{
+  "match_id": 795969,
+  "match_url": "/795969/scarz-vs-detonation-focusme-vct-2027-pacific-kickoff-japan-qualifier-lr2",
+  "date_display": "Sun, December 6, 2026",
+  "time_display": "6:00 AM",
+  "team1": "SCARZ",
+  "team2": "DetonatioN FocusMe",
+  "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+  "series": "Playoffs\u2013Lower Round 2",
+  "captured_at": "2026-12-05T14:24:31.677897+00:00",
+  "lines": [
+    {
+      "match_id": 795969,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53536",
+      "stage": "pre-match",
+      "team": "SCARZ",
+      "team_tag": "SZ",
+      "decimal_odds": 2.24,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4464285714285714,
+      "implied_prob_fair": 0.41514360313315923,
+      "source": "match:795969"
+    },
+    {
+      "match_id": 795969,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53536",
+      "stage": "pre-match",
+      "team": "DetonatioN FocusMe",
+      "team_tag": "DFM",
+      "decimal_odds": 1.59,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6289308176100629,
+      "implied_prob_fair": 0.5848563968668407,
+      "source": "match:795969"
+    },
+    {
+      "match_id": 795969,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53538",
+      "stage": "pre-match",
+      "team": "SCARZ",
+      "team_tag": "SZ",
+      "decimal_odds": 2.22,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4504504504504504,
+      "implied_prob_fair": 0.41578947368421054,
+      "source": "match:795969"
+    },
+    {
+      "match_id": 795969,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53538",
+      "stage": "pre-match",
+      "team": "DetonatioN FocusMe",
+      "team_tag": "DFM",
+      "decimal_odds": 1.58,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6329113924050632,
+      "implied_prob_fair": 0.5842105263157895,
+      "source": "match:795969"
+    }
+  ]
+}
