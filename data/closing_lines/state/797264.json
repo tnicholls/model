@@ -7,7 +7,7 @@
   "team2": "FNATIC",
   "event_name": "Shanghai Esports Masters 2026",
   "series": "Playoffs\u2013Semifinals",
-  "captured_at": "2026-12-05T05:12:45.936504+00:00",
+  "captured_at": "2026-12-05T05:28:51.980227+00:00",
   "lines": [
     {
       "match_id": 797264,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Dragon Ranger Gaming",
       "team_tag": "DRG",
-      "decimal_odds": 2.78,
+      "decimal_odds": 2.86,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3597122302158274,
-      "implied_prob_fair": 0.3349282296650718,
+      "implied_prob_raw": 0.3496503496503497,
+      "implied_prob_fair": 0.3254716981132076,
       "source": "match:797264"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.4,
+      "decimal_odds": 1.38,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6650717703349281,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.6745283018867926,
       "source": "match:797264"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Dragon Ranger Gaming",
       "team_tag": "DRG",
-      "decimal_odds": 2.8,
+      "decimal_odds": 2.87,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.35714285714285715,
-      "implied_prob_fair": 0.3317422434367542,
+      "implied_prob_raw": 0.3484320557491289,
+      "implied_prob_fair": 0.32311320754716977,
       "source": "match:797264"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.39,
+      "decimal_odds": 1.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7194244604316548,
-      "implied_prob_fair": 0.6682577565632459,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6768867924528301,
       "source": "match:797264"
     },
     {

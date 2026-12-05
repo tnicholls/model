@@ -7,7 +7,7 @@
   "team2": "CGN Esports",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Grand Final (A)",
-  "captured_at": "2026-12-05T05:13:03.191664+00:00",
+  "captured_at": "2026-12-05T05:29:09.092009+00:00",
   "lines": [
     {
       "match_id": 795819,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Mandatory",
       "team_tag": "MDR",
-      "decimal_odds": 1.71,
+      "decimal_odds": 1.68,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5847953216374269,
-      "implied_prob_fair": 0.5390835579514824,
+      "implied_prob_raw": 0.5952380952380952,
+      "implied_prob_fair": 0.5483870967741936,
       "source": "match:795819"
     },
     {
@@ -30,39 +30,11 @@
       "stage": "pre-match",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 2.0,
+      "decimal_odds": 2.04,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5,
-      "implied_prob_fair": 0.46091644204851756,
-      "source": "match:795819"
-    },
-    {
-      "match_id": 795819,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53461",
-      "stage": "pre-match",
-      "team": "Mandatory",
-      "team_tag": "MDR",
-      "decimal_odds": 1.78,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5617977528089888,
-      "implied_prob_fair": 0.5202156334231806,
-      "source": "match:795819"
-    },
-    {
-      "match_id": 795819,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53461",
-      "stage": "pre-match",
-      "team": "CGN Esports",
-      "team_tag": "CGN",
-      "decimal_odds": 1.93,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5181347150259068,
-      "implied_prob_fair": 0.47978436657681944,
+      "implied_prob_raw": 0.49019607843137253,
+      "implied_prob_fair": 0.45161290322580644,
       "source": "match:795819"
     },
     {
