@@ -2,12 +2,12 @@
   "match_id": 797264,
   "match_url": "/797264/dragon-ranger-gaming-vs-fnatic-shanghai-esports-masters-2026-playoffs-sf",
   "date_display": "Sat, December 5, 2026",
-  "time_display": "9:00 AM",
+  "time_display": "10:00 AM",
   "team1": "Dragon Ranger Gaming",
   "team2": "FNATIC",
   "event_name": "Shanghai Esports Masters 2026",
   "series": "Playoffs\u2013Semifinals",
-  "captured_at": "2026-12-05T06:58:57.571264+00:00",
+  "captured_at": "2026-12-05T07:32:51.542029+00:00",
   "lines": [
     {
       "match_id": 797264,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Dragon Ranger Gaming",
       "team_tag": "DRG",
-      "decimal_odds": 2.89,
+      "decimal_odds": 2.93,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3460207612456747,
-      "implied_prob_fair": 0.3215962441314554,
+      "implied_prob_raw": 0.341296928327645,
+      "implied_prob_fair": 0.31701631701631705,
       "source": "match:797264"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.37,
+      "decimal_odds": 1.36,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7299270072992701,
-      "implied_prob_fair": 0.6784037558685446,
+      "implied_prob_raw": 0.7352941176470588,
+      "implied_prob_fair": 0.6829836829836831,
       "source": "match:797264"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Dragon Ranger Gaming",
       "team_tag": "DRG",
-      "decimal_odds": 2.89,
+      "decimal_odds": 2.97,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3460207612456747,
-      "implied_prob_fair": 0.3215962441314554,
+      "implied_prob_raw": 0.33670033670033667,
+      "implied_prob_fair": 0.3125,
       "source": "match:797264"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.37,
+      "decimal_odds": 1.35,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7299270072992701,
-      "implied_prob_fair": 0.6784037558685446,
+      "implied_prob_raw": 0.7407407407407407,
+      "implied_prob_fair": 0.6875,
       "source": "match:797264"
     },
     {

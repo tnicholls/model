@@ -7,7 +7,7 @@
   "team2": "DMY",
   "event_name": "China National Tournament Season 7: Finals",
   "series": "Playoffs\u2013Quarterfinals",
-  "captured_at": "2026-12-05T06:58:53.130185+00:00",
+  "captured_at": "2026-12-05T07:32:42.459683+00:00",
   "lines": [
     {
       "match_id": 797686,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "A Team",
       "team_tag": "AT",
-      "decimal_odds": 1.52,
+      "decimal_odds": 1.24,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6578947368421053,
-      "implied_prob_fair": 0.609254498714653,
+      "implied_prob_raw": 0.8064516129032259,
+      "implied_prob_fair": 0.7443298969072164,
       "source": "match:797686"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "DMY",
       "team_tag": "DMY",
-      "decimal_odds": 2.37,
+      "decimal_odds": 3.61,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.42194092827004215,
-      "implied_prob_fair": 0.390745501285347,
+      "implied_prob_raw": 0.2770083102493075,
+      "implied_prob_fair": 0.2556701030927835,
       "source": "match:797686"
     }
   ]
