@@ -7,7 +7,7 @@
   "team2": "Murash Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Semifinals",
-  "captured_at": "2026-12-05T01:31:26.373747+00:00",
+  "captured_at": "2026-12-05T01:47:47.193987+00:00",
   "lines": [
     {
       "match_id": 795963,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.5714285714285714,
       "implied_prob_fair": 0.5308310991957105,
+      "source": "match:795963"
+    },
+    {
+      "match_id": 795963,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53404",
+      "stage": "pre-match",
+      "team": "REJECT",
+      "team_tag": "RC",
+      "decimal_odds": 1.97,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5076142131979695,
+      "implied_prob_fair": 0.47184986595174266,
+      "source": "match:795963"
+    },
+    {
+      "match_id": 795963,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53404",
+      "stage": "pre-match",
+      "team": "Murash Gaming",
+      "team_tag": "MRG",
+      "decimal_odds": 1.76,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5681818181818182,
+      "implied_prob_fair": 0.5281501340482575,
       "source": "match:795963"
     },
     {
