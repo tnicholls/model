@@ -7,7 +7,7 @@
   "team2": "ENVY",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Upper Final",
-  "captured_at": "2026-12-05T00:59:04.453312+00:00",
+  "captured_at": "2026-12-05T01:15:12.354014+00:00",
   "lines": [
     {
       "match_id": 793741,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 3.97,
+      "decimal_odds": 2.73,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2518891687657431,
-      "implied_prob_fair": 0.2335907335907336,
+      "implied_prob_raw": 0.3663003663003663,
+      "implied_prob_fair": 0.34057971014492755,
       "source": "match:793741"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "live",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.21,
+      "decimal_odds": 1.41,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7664092664092664,
+      "implied_prob_raw": 0.7092198581560284,
+      "implied_prob_fair": 0.6594202898550725,
+      "source": "match:793741"
+    },
+    {
+      "match_id": 793741,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53445",
+      "stage": "live",
+      "team": "YFP",
+      "team_tag": "YFP",
+      "decimal_odds": 2.88,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3472222222222222,
+      "implied_prob_fair": 0.3239436619718309,
+      "source": "match:793741"
+    },
+    {
+      "match_id": 793741,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53445",
+      "stage": "live",
+      "team": "ENVY",
+      "team_tag": "ENVY",
+      "decimal_odds": 1.38,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.676056338028169,
       "source": "match:793741"
     },
     {

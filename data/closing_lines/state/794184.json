@@ -7,7 +7,7 @@
   "team2": "Chivas Esports",
   "event_name": "VCT 2027: America Kickoff - LATAM North Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Round 1",
-  "captured_at": "2026-12-05T00:59:05.889225+00:00",
+  "captured_at": "2026-12-05T01:15:13.824421+00:00",
   "lines": [
     {
       "match_id": 794184,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Contra",
       "team_tag": "BBB",
-      "decimal_odds": 1.17,
+      "decimal_odds": 1.05,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8547008547008548,
-      "implied_prob_fair": 0.7925531914893617,
+      "implied_prob_raw": 0.9523809523809523,
+      "implied_prob_fair": 0.8813559322033898,
       "source": "match:794184"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Chivas Esports",
       "team_tag": "CHV",
-      "decimal_odds": 4.47,
+      "decimal_odds": 7.8,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2237136465324385,
-      "implied_prob_fair": 0.2074468085106383,
+      "implied_prob_raw": 0.12820512820512822,
+      "implied_prob_fair": 0.11864406779661019,
       "source": "match:794184"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Contra",
       "team_tag": "BBB",
-      "decimal_odds": 1.19,
+      "decimal_odds": 1.06,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8403361344537815,
-      "implied_prob_fair": 0.7859712230215827,
+      "implied_prob_raw": 0.9433962264150942,
+      "implied_prob_fair": 0.8789954337899544,
       "source": "match:794184"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Chivas Esports",
       "team_tag": "CHV",
-      "decimal_odds": 4.37,
+      "decimal_odds": 7.7,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.22883295194508008,
-      "implied_prob_fair": 0.21402877697841724,
+      "implied_prob_raw": 0.12987012987012986,
+      "implied_prob_fair": 0.12100456621004567,
       "source": "match:794184"
     }
   ]
