@@ -7,7 +7,7 @@
   "team2": "FunPlus Phoenix",
   "event_name": "China National Tournament Season 7: Finals",
   "series": "Playoffs\u2013Quarterfinals",
-  "captured_at": "2026-12-05T04:24:20.805750+00:00",
+  "captured_at": "2026-12-05T04:40:29.128163+00:00",
   "lines": [
     {
       "match_id": 797687,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Victory No Limits Gaming",
       "team_tag": "VLG",
-      "decimal_odds": 1.71,
+      "decimal_odds": 1.9,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5847953216374269,
-      "implied_prob_fair": 0.5415549597855228,
+      "implied_prob_raw": 0.5263157894736842,
+      "implied_prob_fair": 0.4878706199460916,
       "source": "match:797687"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "FunPlus Phoenix",
       "team_tag": "FPX",
-      "decimal_odds": 2.02,
+      "decimal_odds": 1.81,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.49504950495049505,
-      "implied_prob_fair": 0.45844504021447724,
+      "implied_prob_raw": 0.5524861878453039,
+      "implied_prob_fair": 0.5121293800539084,
       "source": "match:797687"
     }
   ]
