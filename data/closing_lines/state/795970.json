@@ -7,7 +7,7 @@
   "team2": "FENNEL",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Round 2",
-  "captured_at": "2026-12-05T14:24:33.318974+00:00",
+  "captured_at": "2026-12-05T19:13:35.343722+00:00",
   "lines": [
     {
       "match_id": 795970,
@@ -48,7 +48,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6593673965936739,
+      "implied_prob_fair": 0.6618357487922706,
       "source": "match:795970"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "FENNEL",
       "team_tag": "FL",
-      "decimal_odds": 2.71,
+      "decimal_odds": 2.74,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.36900369003690037,
-      "implied_prob_fair": 0.340632603406326,
+      "implied_prob_raw": 0.36496350364963503,
+      "implied_prob_fair": 0.33816425120772947,
       "source": "match:795970"
     }
   ]
