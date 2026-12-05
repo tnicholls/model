@@ -7,7 +7,7 @@
   "team2": "SCARZ",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Semifinals",
-  "captured_at": "2026-12-05T09:43:01.149127+00:00",
+  "captured_at": "2026-12-05T09:59:00.463819+00:00",
   "lines": [
     {
       "match_id": 795964,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "QT DIG\u221e",
       "team_tag": "QTD",
-      "decimal_odds": 2.35,
+      "decimal_odds": 2.68,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.425531914893617,
-      "implied_prob_fair": 0.3943298969072165,
+      "implied_prob_raw": 0.3731343283582089,
+      "implied_prob_fair": 0.3447432762836185,
       "source": "match:795964"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 1.53,
+      "decimal_odds": 1.41,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6535947712418301,
-      "implied_prob_fair": 0.6056701030927835,
+      "implied_prob_raw": 0.7092198581560284,
+      "implied_prob_fair": 0.6552567237163813,
       "source": "match:795964"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "QT DIG\u221e",
       "team_tag": "QTD",
-      "decimal_odds": 1.88,
+      "decimal_odds": 2.24,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5319148936170213,
-      "implied_prob_fair": 0.491891891891892,
+      "implied_prob_raw": 0.4464285714285714,
+      "implied_prob_fair": 0.41207349081364825,
       "source": "match:795964"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 1.82,
+      "decimal_odds": 1.57,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5494505494505494,
-      "implied_prob_fair": 0.5081081081081081,
+      "implied_prob_raw": 0.6369426751592356,
+      "implied_prob_fair": 0.5879265091863517,
       "source": "match:795964"
     },
     {
