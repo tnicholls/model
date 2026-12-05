@@ -1,0 +1,69 @@
+{
+  "match_id": 796706,
+  "match_url": "/796706/xoxo-01-vs-godx-vct-2027-pacific-kickoff-thailand-qualifier-2-lbf",
+  "date_display": "Sat, December 5, 2026",
+  "time_display": "10:00 AM",
+  "team1": "XOXO-01",
+  "team2": "GODX",
+  "event_name": "VCT 2027: Pacific Kickoff - Thailand Qualifier 2",
+  "series": "Playoffs\u2013Lower Final",
+  "captured_at": "2026-12-05T01:31:33.953667+00:00",
+  "lines": [
+    {
+      "match_id": 796706,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53513",
+      "stage": "pre-match",
+      "team": "XOXO-01",
+      "team_tag": "XOXO",
+      "decimal_odds": 3.3,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.30303030303030304,
+      "implied_prob_fair": 0.2778993435448578,
+      "source": "match:796706"
+    },
+    {
+      "match_id": 796706,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53513",
+      "stage": "pre-match",
+      "team": "GODX",
+      "team_tag": "GODX",
+      "decimal_odds": 1.27,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7874015748031495,
+      "implied_prob_fair": 0.7221006564551422,
+      "source": "match:796706"
+    },
+    {
+      "match_id": 796706,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53514",
+      "stage": "pre-match",
+      "team": "XOXO-01",
+      "team_tag": "XOXO",
+      "decimal_odds": 3.24,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.30864197530864196,
+      "implied_prob_fair": 0.28159645232815966,
+      "source": "match:796706"
+    },
+    {
+      "match_id": 796706,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53514",
+      "stage": "pre-match",
+      "team": "GODX",
+      "team_tag": "GODX",
+      "decimal_odds": 1.27,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7874015748031495,
+      "implied_prob_fair": 0.7184035476718403,
+      "source": "match:796706"
+    }
+  ]
+}
