@@ -7,7 +7,7 @@
   "team2": "CGN Esports",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Grand Final (A)",
-  "captured_at": "2026-12-05T19:29:29.202802+00:00",
+  "captured_at": "2026-12-05T19:45:49.558442+00:00",
   "lines": [
     {
       "match_id": 795819,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Mandatory",
       "team_tag": "MDR",
-      "decimal_odds": 6.5,
+      "decimal_odds": 2.79,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.15384615384615385,
-      "implied_prob_fair": 0.1424802110817942,
+      "implied_prob_raw": 0.35842293906810035,
+      "implied_prob_fair": 0.3341288782816229,
       "source": "match:795819"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 1.08,
+      "decimal_odds": 1.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9259259259259258,
-      "implied_prob_fair": 0.8575197889182057,
+      "implied_prob_raw": 0.7142857142857143,
+      "implied_prob_fair": 0.6658711217183771,
       "source": "match:795819"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Mandatory",
       "team_tag": "MDR",
-      "decimal_odds": 7.0,
+      "decimal_odds": 2.79,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.14285714285714285,
-      "implied_prob_fair": 0.1325898389095415,
+      "implied_prob_raw": 0.35842293906810035,
+      "implied_prob_fair": 0.3341288782816229,
       "source": "match:795819"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 1.07,
+      "decimal_odds": 1.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9345794392523364,
-      "implied_prob_fair": 0.8674101610904584,
+      "implied_prob_raw": 0.7142857142857143,
+      "implied_prob_fair": 0.6658711217183771,
       "source": "match:795819"
     },
     {
