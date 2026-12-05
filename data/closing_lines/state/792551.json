@@ -7,7 +7,7 @@
   "team2": "No Org No Problem",
   "event_name": "VCT 2027: EMEA Kickoff - MENA Qualifier",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-05T22:14:42.184188+00:00",
+  "captured_at": "2026-12-05T22:30:22.159869+00:00",
   "lines": [
     {
       "match_id": 792551,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Mix My Miks",
       "team_tag": "MIX",
-      "decimal_odds": 1.94,
+      "decimal_odds": 1.9,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5154639175257733,
-      "implied_prob_fair": 0.4756756756756757,
+      "implied_prob_raw": 0.5263157894736842,
+      "implied_prob_fair": 0.48509485094850946,
       "source": "match:792551"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "No Org No Problem",
       "team_tag": "NO O",
-      "decimal_odds": 1.76,
+      "decimal_odds": 1.79,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5681818181818182,
-      "implied_prob_fair": 0.5243243243243243,
+      "implied_prob_raw": 0.5586592178770949,
+      "implied_prob_fair": 0.5149051490514905,
       "source": "match:792551"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Mix My Miks",
       "team_tag": "MIX",
-      "decimal_odds": 1.9,
+      "decimal_odds": 1.82,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5263157894736842,
-      "implied_prob_fair": 0.4878706199460916,
+      "implied_prob_raw": 0.5494505494505494,
+      "implied_prob_fair": 0.5081081081081081,
       "source": "match:792551"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "No Org No Problem",
       "team_tag": "NO O",
-      "decimal_odds": 1.81,
+      "decimal_odds": 1.88,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5524861878453039,
-      "implied_prob_fair": 0.5121293800539084,
+      "implied_prob_raw": 0.5319148936170213,
+      "implied_prob_fair": 0.491891891891892,
       "source": "match:792551"
     }
   ]
