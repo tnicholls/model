@@ -7,7 +7,7 @@
   "team2": "Bilibili Gaming",
   "event_name": "Shanghai Esports Masters 2026",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-05T23:17:20.000616+00:00",
+  "captured_at": "2026-12-05T23:33:00.408126+00:00",
   "lines": [
     {
       "match_id": 797266,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.52,
+      "decimal_odds": 1.53,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6578947368421053,
-      "implied_prob_fair": 0.6102564102564102,
+      "implied_prob_raw": 0.6535947712418301,
+      "implied_prob_fair": 0.6086956521739131,
       "source": "match:797266"
     },
     {
@@ -34,7 +34,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.42016806722689076,
-      "implied_prob_fair": 0.3897435897435897,
+      "implied_prob_fair": 0.391304347826087,
       "source": "match:797266"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.52,
+      "decimal_odds": 1.53,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6578947368421053,
-      "implied_prob_fair": 0.609254498714653,
+      "implied_prob_raw": 0.6535947712418301,
+      "implied_prob_fair": 0.6086956521739131,
       "source": "match:797266"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Bilibili Gaming",
       "team_tag": "BLG",
-      "decimal_odds": 2.37,
+      "decimal_odds": 2.38,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.42194092827004215,
-      "implied_prob_fair": 0.390745501285347,
+      "implied_prob_raw": 0.42016806722689076,
+      "implied_prob_fair": 0.391304347826087,
       "source": "match:797266"
     }
   ]
