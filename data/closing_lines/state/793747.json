@@ -2,12 +2,12 @@
   "match_id": 793747,
   "match_url": "/793747/oafs-vs-shopify-rebellion-black-vct-2027-america-kickoff-north-america-qualifier-playoffs-lr3",
   "date_display": "Sat, December 5, 2026",
-  "time_display": "4:30 AM",
+  "time_display": "5:00 AM",
   "team1": "Oafs",
   "team2": "Shopify Rebellion Black",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Lower Round 3",
-  "captured_at": "2026-12-05T02:03:51.884121+00:00",
+  "captured_at": "2026-12-05T02:19:58.501266+00:00",
   "lines": [
     {
       "match_id": 793747,
@@ -39,16 +39,44 @@
     },
     {
       "match_id": 793747,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53478",
+      "stage": "pre-match",
+      "team": "Oafs",
+      "team_tag": "OAF",
+      "decimal_odds": 3.06,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.32679738562091504,
+      "implied_prob_fair": 0.3029612756264237,
+      "source": "match:793747"
+    },
+    {
+      "match_id": 793747,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53478",
+      "stage": "pre-match",
+      "team": "Shopify Rebellion Black",
+      "team_tag": "SRB",
+      "decimal_odds": 1.33,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7518796992481203,
+      "implied_prob_fair": 0.6970387243735763,
+      "source": "match:793747"
+    },
+    {
+      "match_id": 793747,
       "bookmaker": "rainbet",
       "bet_url": "/rr/bet/53496",
       "stage": "pre-match",
       "team": "Oafs",
       "team_tag": "OAF",
-      "decimal_odds": 3.1,
+      "decimal_odds": 2.92,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3225806451612903,
-      "implied_prob_fair": 0.30180180180180183,
+      "implied_prob_raw": 0.3424657534246575,
+      "implied_prob_fair": 0.32093023255813946,
       "source": "match:793747"
     },
     {
@@ -58,11 +86,11 @@
       "stage": "pre-match",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 1.34,
+      "decimal_odds": 1.38,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7462686567164178,
-      "implied_prob_fair": 0.6981981981981982,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.6790697674418604,
       "source": "match:793747"
     }
   ]

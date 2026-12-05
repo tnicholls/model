@@ -7,7 +7,7 @@
   "team2": "Not Outdone Anywhere",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-05T02:03:58.072526+00:00",
+  "captured_at": "2026-12-05T02:20:04.971606+00:00",
   "lines": [
     {
       "match_id": 795648,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "VARREL",
       "team_tag": "VL",
-      "decimal_odds": 1.33,
+      "decimal_odds": 1.32,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7518796992481203,
-      "implied_prob_fair": 0.701123595505618,
+      "implied_prob_raw": 0.7575757575757576,
+      "implied_prob_fair": 0.7060133630289532,
       "source": "match:795648"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
-      "decimal_odds": 3.12,
+      "decimal_odds": 3.17,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3205128205128205,
-      "implied_prob_fair": 0.298876404494382,
+      "implied_prob_raw": 0.31545741324921134,
+      "implied_prob_fair": 0.29398663697104677,
       "source": "match:795648"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "VARREL",
       "team_tag": "VL",
-      "decimal_odds": 1.33,
+      "decimal_odds": 1.32,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7518796992481203,
-      "implied_prob_fair": 0.6997742663656885,
+      "implied_prob_raw": 0.7575757575757576,
+      "implied_prob_fair": 0.7040358744394619,
       "source": "match:795648"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
-      "decimal_odds": 3.1,
+      "decimal_odds": 3.14,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3225806451612903,
-      "implied_prob_fair": 0.30022573363431154,
+      "implied_prob_raw": 0.3184713375796178,
+      "implied_prob_fair": 0.29596412556053814,
       "source": "match:795648"
     }
   ]
