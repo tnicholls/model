@@ -7,7 +7,7 @@
   "team2": "VARREL",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-05T22:30:16.067666+00:00",
+  "captured_at": "2026-12-05T22:45:56.219518+00:00",
   "lines": [
     {
       "match_id": 795642,
@@ -63,6 +63,34 @@
       "payout": null,
       "implied_prob_raw": 0.3508771929824561,
       "implied_prob_fair": 0.326241134751773,
+      "source": "match:795642"
+    },
+    {
+      "match_id": 795642,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53560",
+      "stage": "pre-match",
+      "team": "Nongshim RedForce",
+      "team_tag": "NS",
+      "decimal_odds": 1.36,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7352941176470588,
+      "implied_prob_fair": 0.6880733944954128,
+      "source": "match:795642"
+    },
+    {
+      "match_id": 795642,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53560",
+      "stage": "pre-match",
+      "team": "VARREL",
+      "team_tag": "VL",
+      "decimal_odds": 3.0,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3333333333333333,
+      "implied_prob_fair": 0.3119266055045871,
       "source": "match:795642"
     }
   ]
