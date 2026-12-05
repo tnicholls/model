@@ -7,7 +7,7 @@
   "team2": "Not Outdone Anywhere",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-05T06:01:02.211429+00:00",
+  "captured_at": "2026-12-05T06:42:55.382123+00:00",
   "lines": [
     {
       "match_id": 795648,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "VARREL",
       "team_tag": "VL",
-      "decimal_odds": 1.32,
+      "decimal_odds": 1.36,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7575757575757576,
-      "implied_prob_fair": 0.7060133630289532,
+      "implied_prob_raw": 0.7352941176470588,
+      "implied_prob_fair": 0.6859122401847575,
       "source": "match:795648"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
-      "decimal_odds": 3.17,
+      "decimal_odds": 2.97,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.31545741324921134,
-      "implied_prob_fair": 0.29398663697104677,
+      "implied_prob_raw": 0.33670033670033667,
+      "implied_prob_fair": 0.3140877598152425,
       "source": "match:795648"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "VARREL",
       "team_tag": "VL",
-      "decimal_odds": 1.32,
+      "decimal_odds": 1.35,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7575757575757576,
-      "implied_prob_fair": 0.7040358744394619,
+      "implied_prob_raw": 0.7407407407407407,
+      "implied_prob_fair": 0.6910755148741418,
       "source": "match:795648"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
-      "decimal_odds": 3.14,
+      "decimal_odds": 3.02,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3184713375796178,
-      "implied_prob_fair": 0.29596412556053814,
+      "implied_prob_raw": 0.33112582781456956,
+      "implied_prob_fair": 0.30892448512585813,
       "source": "match:795648"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "VARREL",
       "team_tag": "VL",
-      "decimal_odds": null,
+      "decimal_odds": 1.33,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": null,
-      "implied_prob_fair": null,
+      "implied_prob_raw": 0.7518796992481203,
+      "implied_prob_fair": 0.703125,
       "source": "match:795648"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "Not Outdone Anywhere",
       "team_tag": "NOA",
-      "decimal_odds": null,
+      "decimal_odds": 3.15,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": null,
-      "implied_prob_fair": null,
+      "implied_prob_raw": 0.31746031746031744,
+      "implied_prob_fair": 0.296875,
       "source": "match:795648"
     }
   ]
