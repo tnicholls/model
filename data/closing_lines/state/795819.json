@@ -7,7 +7,7 @@
   "team2": "CGN Esports",
   "event_name": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs",
   "series": "Playoffs\u2013Grand Final (A)",
-  "captured_at": "2026-12-05T19:45:49.558442+00:00",
+  "captured_at": "2026-12-05T20:01:32.333339+00:00",
   "lines": [
     {
       "match_id": 795819,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Mandatory",
       "team_tag": "MDR",
-      "decimal_odds": 2.79,
+      "decimal_odds": 1.65,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.35842293906810035,
-      "implied_prob_fair": 0.3341288782816229,
+      "implied_prob_raw": 0.6060606060606061,
+      "implied_prob_fair": 0.5634920634920635,
       "source": "match:795819"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 1.4,
+      "decimal_odds": 2.13,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6658711217183771,
+      "implied_prob_raw": 0.4694835680751174,
+      "implied_prob_fair": 0.4365079365079365,
       "source": "match:795819"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Mandatory",
       "team_tag": "MDR",
-      "decimal_odds": 2.79,
+      "decimal_odds": 1.74,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.35842293906810035,
-      "implied_prob_fair": 0.3341288782816229,
+      "implied_prob_raw": 0.5747126436781609,
+      "implied_prob_fair": 0.5347593582887701,
       "source": "match:795819"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 1.4,
+      "decimal_odds": 2.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6658711217183771,
+      "implied_prob_raw": 0.5,
+      "implied_prob_fair": 0.46524064171123,
       "source": "match:795819"
     },
     {
