@@ -7,7 +7,7 @@
   "team2": "Mafiosos",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Round 3",
-  "captured_at": "2026-12-05T00:26:52.635105+00:00",
+  "captured_at": "2026-12-05T00:43:00.758052+00:00",
   "lines": [
     {
       "match_id": 792053,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Team Solid",
       "team_tag": "TSS",
-      "decimal_odds": 1.15,
+      "decimal_odds": 1.39,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8695652173913044,
-      "implied_prob_fair": 0.8076923076923078,
+      "implied_prob_raw": 0.7194244604316548,
+      "implied_prob_fair": 0.667464114832536,
       "source": "match:792053"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 4.83,
+      "decimal_odds": 2.79,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.20703933747412007,
-      "implied_prob_fair": 0.1923076923076923,
+      "implied_prob_raw": 0.35842293906810035,
+      "implied_prob_fair": 0.33253588516746413,
       "source": "match:792053"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Team Solid",
       "team_tag": "TSS",
-      "decimal_odds": 1.15,
+      "decimal_odds": 1.39,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8695652173913044,
-      "implied_prob_fair": 0.8070469798657718,
+      "implied_prob_raw": 0.7194244604316548,
+      "implied_prob_fair": 0.6666666666666666,
       "source": "match:792053"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 4.81,
+      "decimal_odds": 2.78,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2079002079002079,
-      "implied_prob_fair": 0.1929530201342282,
+      "implied_prob_raw": 0.3597122302158274,
+      "implied_prob_fair": 0.3333333333333333,
       "source": "match:792053"
     },
     {

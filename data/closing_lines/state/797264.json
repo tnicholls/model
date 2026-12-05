@@ -7,7 +7,7 @@
   "team2": "FNATIC",
   "event_name": "Shanghai Esports Masters 2026",
   "series": "Playoffs\u2013Semifinals",
-  "captured_at": "2026-12-05T00:27:00.521904+00:00",
+  "captured_at": "2026-12-05T00:43:08.546852+00:00",
   "lines": [
     {
       "match_id": 797264,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Dragon Ranger Gaming",
       "team_tag": "DRG",
-      "decimal_odds": 2.68,
+      "decimal_odds": 2.69,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3731343283582089,
-      "implied_prob_fair": 0.3463414634146341,
+      "implied_prob_raw": 0.3717472118959108,
+      "implied_prob_fair": 0.34549878345498786,
       "source": "match:797264"
     },
     {
@@ -34,7 +34,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.7042253521126761,
-      "implied_prob_fair": 0.653658536585366,
+      "implied_prob_fair": 0.6545012165450123,
       "source": "match:797264"
     },
     {

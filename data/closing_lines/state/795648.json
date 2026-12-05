@@ -7,7 +7,7 @@
   "team2": "Not Outdone Anywhere",
   "event_name": "VCT 2027: Pacific Kickoff - Korea Qualifier",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-05T00:27:02.125564+00:00",
+  "captured_at": "2026-12-05T00:43:10.137658+00:00",
   "lines": [
     {
       "match_id": 795648,
@@ -35,34 +35,6 @@
       "payout": null,
       "implied_prob_raw": 0.3205128205128205,
       "implied_prob_fair": 0.298876404494382,
-      "source": "match:795648"
-    },
-    {
-      "match_id": 795648,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53504",
-      "stage": "pre-match",
-      "team": "VARREL",
-      "team_tag": "VL",
-      "decimal_odds": 1.33,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.7518796992481203,
-      "implied_prob_fair": 0.6997742663656885,
-      "source": "match:795648"
-    },
-    {
-      "match_id": 795648,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53504",
-      "stage": "pre-match",
-      "team": "Not Outdone Anywhere",
-      "team_tag": "NOA",
-      "decimal_odds": 3.1,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.3225806451612903,
-      "implied_prob_fair": 0.30022573363431154,
       "source": "match:795648"
     }
   ]
