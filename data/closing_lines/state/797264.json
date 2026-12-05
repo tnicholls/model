@@ -7,7 +7,7 @@
   "team2": "FNATIC",
   "event_name": "Shanghai Esports Masters 2026",
   "series": "Playoffs\u2013Semifinals",
-  "captured_at": "2026-12-05T05:44:56.996959+00:00",
+  "captured_at": "2026-12-05T06:01:00.597949+00:00",
   "lines": [
     {
       "match_id": 797264,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Dragon Ranger Gaming",
       "team_tag": "DRG",
-      "decimal_odds": 2.86,
+      "decimal_odds": 2.89,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3496503496503497,
-      "implied_prob_fair": 0.3254716981132076,
+      "implied_prob_raw": 0.3460207612456747,
+      "implied_prob_fair": 0.3215962441314554,
       "source": "match:797264"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.38,
+      "decimal_odds": 1.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7246376811594204,
-      "implied_prob_fair": 0.6745283018867926,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6784037558685446,
       "source": "match:797264"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Dragon Ranger Gaming",
       "team_tag": "DRG",
-      "decimal_odds": 2.87,
+      "decimal_odds": 2.92,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3484320557491289,
-      "implied_prob_fair": 0.32311320754716977,
+      "implied_prob_raw": 0.3424657534246575,
+      "implied_prob_fair": 0.31775700934579443,
       "source": "match:797264"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.37,
+      "decimal_odds": 1.36,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7299270072992701,
-      "implied_prob_fair": 0.6768867924528301,
+      "implied_prob_raw": 0.7352941176470588,
+      "implied_prob_fair": 0.6822429906542057,
       "source": "match:797264"
     },
     {

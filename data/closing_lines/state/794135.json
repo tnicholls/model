@@ -7,7 +7,7 @@
   "team2": "Eternal Fire",
   "event_name": "VCT 2027: EMEA Kickoff - T\u00fcrkiye Qualifier",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-05T05:45:29.473101+00:00",
+  "captured_at": "2026-12-05T06:01:32.983982+00:00",
   "lines": [
     {
       "match_id": 794135,
@@ -63,6 +63,34 @@
       "payout": null,
       "implied_prob_raw": 0.5847953216374269,
       "implied_prob_fair": 0.5378378378378379,
+      "source": "match:794135"
+    },
+    {
+      "match_id": 794135,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53527",
+      "stage": "pre-match",
+      "team": "Galatasaray Esports",
+      "team_tag": "GS",
+      "decimal_odds": 2.06,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4854368932038835,
+      "implied_prob_fair": 0.4535809018567639,
+      "source": "match:794135"
+    },
+    {
+      "match_id": 794135,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53527",
+      "stage": "pre-match",
+      "team": "Eternal Fire",
+      "team_tag": "EF",
+      "decimal_odds": 1.71,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5847953216374269,
+      "implied_prob_fair": 0.5464190981432361,
       "source": "match:794135"
     }
   ]
