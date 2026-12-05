@@ -7,7 +7,7 @@
   "team2": "WLH",
   "event_name": "China National Tournament Season 7: Finals",
   "series": "Playoffs\u2013Quarterfinals",
-  "captured_at": "2026-12-05T09:26:45.304299+00:00",
+  "captured_at": "2026-12-05T09:42:59.619246+00:00",
   "lines": [
     {
       "match_id": 797684,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Any Questions Gaming",
       "team_tag": "AQ",
-      "decimal_odds": 1.1,
+      "decimal_odds": 1.02,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9090909090909091,
-      "implied_prob_fair": 0.8405797101449275,
+      "implied_prob_raw": 0.9803921568627451,
+      "implied_prob_fair": 0.9185303514376997,
       "source": "match:797684"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "WLH",
       "team_tag": "WLH",
-      "decimal_odds": 5.8,
+      "decimal_odds": 11.5,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.1724137931034483,
-      "implied_prob_fair": 0.15942028985507248,
+      "implied_prob_raw": 0.08695652173913043,
+      "implied_prob_fair": 0.08146964856230032,
       "source": "match:797684"
     }
   ]
