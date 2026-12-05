@@ -1,0 +1,41 @@
+{
+  "match_id": 796848,
+  "match_url": "/796848/voodoo-esports-vs-mio-ahp-vct-2027-pacific-kickoff-southeast-asia-qualifier-2-lbf",
+  "date_display": "Sat, December 5, 2026",
+  "time_display": "9:00 AM",
+  "team1": "VOODOO ESPORTS",
+  "team2": "MIO AHP",
+  "event_name": "VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2",
+  "series": "Playoffs\u2013Lower Final",
+  "captured_at": "2026-12-05T05:12:44.382122+00:00",
+  "lines": [
+    {
+      "match_id": 796848,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53521",
+      "stage": "pre-match",
+      "team": "VOODOO ESPORTS",
+      "team_tag": "VOOD",
+      "decimal_odds": 2.45,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4081632653061224,
+      "implied_prob_fair": 0.375,
+      "source": "match:796848"
+    },
+    {
+      "match_id": 796848,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53521",
+      "stage": "pre-match",
+      "team": "MIO AHP",
+      "team_tag": "MIO",
+      "decimal_odds": 1.47,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6802721088435374,
+      "implied_prob_fair": 0.625,
+      "source": "match:796848"
+    }
+  ]
+}

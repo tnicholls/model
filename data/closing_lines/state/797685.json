@@ -1,0 +1,41 @@
+{
+  "match_id": 797685,
+  "match_url": "/797685/mxg-vs-unsettled-resentment-china-national-tournament-season-7-finals-qf",
+  "date_display": "Sat, December 5, 2026",
+  "time_display": "1:30 PM",
+  "team1": "MXG",
+  "team2": "Unsettled Resentment",
+  "event_name": "China National Tournament Season 7: Finals",
+  "series": "Playoffs\u2013Quarterfinals",
+  "captured_at": "2026-12-05T05:13:01.586360+00:00",
+  "lines": [
+    {
+      "match_id": 797685,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53523",
+      "stage": "pre-match",
+      "team": "MXG",
+      "team_tag": "MXG",
+      "decimal_odds": 3.57,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2801120448179272,
+      "implied_prob_fair": 0.2577962577962578,
+      "source": "match:797685"
+    },
+    {
+      "match_id": 797685,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53523",
+      "stage": "pre-match",
+      "team": "Unsettled Resentment",
+      "team_tag": "UR",
+      "decimal_odds": 1.24,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8064516129032259,
+      "implied_prob_fair": 0.7422037422037422,
+      "source": "match:797685"
+    }
+  ]
+}

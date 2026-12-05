@@ -1,0 +1,41 @@
+{
+  "match_id": 797686,
+  "match_url": "/797686/a-team-vs-dmy-china-national-tournament-season-7-finals-qf",
+  "date_display": "Sat, December 5, 2026",
+  "time_display": "8:30 AM",
+  "team1": "A Team",
+  "team2": "DMY",
+  "event_name": "China National Tournament Season 7: Finals",
+  "series": "Playoffs\u2013Quarterfinals",
+  "captured_at": "2026-12-05T05:12:41.226570+00:00",
+  "lines": [
+    {
+      "match_id": 797686,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53520",
+      "stage": "pre-match",
+      "team": "A Team",
+      "team_tag": "AT",
+      "decimal_odds": 1.38,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.6674698795180724,
+      "source": "match:797686"
+    },
+    {
+      "match_id": 797686,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53520",
+      "stage": "pre-match",
+      "team": "DMY",
+      "team_tag": "DMY",
+      "decimal_odds": 2.77,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.36101083032490977,
+      "implied_prob_fair": 0.3325301204819277,
+      "source": "match:797686"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "match_id": 797684,
+  "match_url": "/797684/any-questions-gaming-vs-wlh-china-national-tournament-season-7-finals-qf",
+  "date_display": "Sat, December 5, 2026",
+  "time_display": "11:00 AM",
+  "team1": "Any Questions Gaming",
+  "team2": "WLH",
+  "event_name": "China National Tournament Season 7: Finals",
+  "series": "Playoffs\u2013Quarterfinals",
+  "captured_at": "2026-12-05T05:12:53.783574+00:00",
+  "lines": [
+    {
+      "match_id": 797684,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53522",
+      "stage": "pre-match",
+      "team": "Any Questions Gaming",
+      "team_tag": "AQ",
+      "decimal_odds": 1.11,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.9009009009009008,
+      "implied_prob_fair": 0.8294930875576038,
+      "source": "match:797684"
+    },
+    {
+      "match_id": 797684,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53522",
+      "stage": "pre-match",
+      "team": "WLH",
+      "team_tag": "WLH",
+      "decimal_odds": 5.4,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.18518518518518517,
+      "implied_prob_fair": 0.17050691244239632,
+      "source": "match:797684"
+    }
+  ]
+}
