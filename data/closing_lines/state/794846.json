@@ -7,7 +7,7 @@
   "team2": "EL LEGADO",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-05T20:01:38.311154+00:00",
+  "captured_at": "2026-12-05T20:17:20.283813+00:00",
   "lines": [
     {
       "match_id": 794846,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "University War",
       "team_tag": "UW",
-      "decimal_odds": 9.0,
+      "decimal_odds": 5.3,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.1111111111111111,
-      "implied_prob_fair": 0.10269192422731803,
+      "implied_prob_raw": 0.18867924528301888,
+      "implied_prob_fair": 0.17445482866043616,
       "source": "match:794846"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "EL LEGADO",
       "team_tag": "EL L",
-      "decimal_odds": 1.03,
+      "decimal_odds": 1.12,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.970873786407767,
-      "implied_prob_fair": 0.8973080757726819,
+      "implied_prob_raw": 0.8928571428571428,
+      "implied_prob_fair": 0.8255451713395638,
       "source": "match:794846"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "University War",
       "team_tag": "UW",
-      "decimal_odds": 9.0,
+      "decimal_odds": 5.7,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.1111111111111111,
-      "implied_prob_fair": 0.10269192422731803,
+      "implied_prob_raw": 0.17543859649122806,
+      "implied_prob_fair": 0.1629955947136564,
       "source": "match:794846"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "EL LEGADO",
       "team_tag": "EL L",
-      "decimal_odds": 1.03,
+      "decimal_odds": 1.11,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.970873786407767,
-      "implied_prob_fair": 0.8973080757726819,
+      "implied_prob_raw": 0.9009009009009008,
+      "implied_prob_fair": 0.8370044052863437,
       "source": "match:794846"
     }
   ]
