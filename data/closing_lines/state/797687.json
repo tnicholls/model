@@ -1,0 +1,41 @@
+{
+  "match_id": 797687,
+  "match_url": "/797687/victory-no-limits-gaming-vs-funplus-phoenix-china-national-tournament-season-7-finals-qf",
+  "date_display": "Sat, December 5, 2026",
+  "time_display": "6:00 AM",
+  "team1": "Victory No Limits Gaming",
+  "team2": "FunPlus Phoenix",
+  "event_name": "China National Tournament Season 7: Finals",
+  "series": "Playoffs\u2013Quarterfinals",
+  "captured_at": "2026-12-05T04:08:11.145543+00:00",
+  "lines": [
+    {
+      "match_id": 797687,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53515",
+      "stage": "pre-match",
+      "team": "Victory No Limits Gaming",
+      "team_tag": "VLG",
+      "decimal_odds": 1.75,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5714285714285714,
+      "implied_prob_fair": 0.527027027027027,
+      "source": "match:797687"
+    },
+    {
+      "match_id": 797687,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53515",
+      "stage": "pre-match",
+      "team": "FunPlus Phoenix",
+      "team_tag": "FPX",
+      "decimal_odds": 1.95,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5128205128205129,
+      "implied_prob_fair": 0.47297297297297297,
+      "source": "match:797687"
+    }
+  ]
+}
