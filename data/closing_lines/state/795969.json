@@ -7,7 +7,7 @@
   "team2": "DetonatioN FocusMe",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Round 2",
-  "captured_at": "2026-12-06T04:26:40.419638+00:00",
+  "captured_at": "2026-12-06T04:55:02.889671+00:00",
   "lines": [
     {
       "match_id": 795969,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 1.52,
+      "decimal_odds": 1.34,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6578947368421053,
-      "implied_prob_fair": 0.6082474226804124,
+      "implied_prob_raw": 0.7462686567164178,
+      "implied_prob_fair": 0.6926605504587157,
       "source": "match:795969"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "DetonatioN FocusMe",
       "team_tag": "DFM",
-      "decimal_odds": 2.36,
+      "decimal_odds": 3.02,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.42372881355932207,
-      "implied_prob_fair": 0.3917525773195877,
+      "implied_prob_raw": 0.33112582781456956,
+      "implied_prob_fair": 0.30733944954128445,
       "source": "match:795969"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 1.66,
+      "decimal_odds": 1.34,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6024096385542169,
-      "implied_prob_fair": 0.5585106382978724,
+      "implied_prob_raw": 0.7462686567164178,
+      "implied_prob_fair": 0.6926605504587157,
       "source": "match:795969"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "DetonatioN FocusMe",
       "team_tag": "DFM",
-      "decimal_odds": 2.1,
+      "decimal_odds": 3.02,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.47619047619047616,
-      "implied_prob_fair": 0.4414893617021276,
+      "implied_prob_raw": 0.33112582781456956,
+      "implied_prob_fair": 0.30733944954128445,
       "source": "match:795969"
     }
   ]
