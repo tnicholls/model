@@ -7,7 +7,7 @@
   "team2": "REJECT",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Round 3",
-  "captured_at": "2026-12-06T10:50:16.642092+00:00",
+  "captured_at": "2026-12-06T11:06:10.313563+00:00",
   "lines": [
     {
       "match_id": 795971,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 1.3,
+      "decimal_odds": 2.58,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7692307692307692,
-      "implied_prob_fair": 0.7136563876651982,
+      "implied_prob_raw": 0.38759689922480617,
+      "implied_prob_fair": 0.3582089552238806,
       "source": "match:795971"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "REJECT",
       "team_tag": "RC",
-      "decimal_odds": 3.24,
+      "decimal_odds": 1.44,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.30864197530864196,
-      "implied_prob_fair": 0.28634361233480177,
+      "implied_prob_raw": 0.6944444444444444,
+      "implied_prob_fair": 0.6417910447761194,
       "source": "match:795971"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 1.28,
+      "decimal_odds": 2.54,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.78125,
-      "implied_prob_fair": 0.7199124726477024,
+      "implied_prob_raw": 0.39370078740157477,
+      "implied_prob_fair": 0.36500000000000005,
       "source": "match:795971"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "REJECT",
       "team_tag": "RC",
-      "decimal_odds": 3.29,
+      "decimal_odds": 1.46,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.303951367781155,
-      "implied_prob_fair": 0.2800875273522976,
+      "implied_prob_raw": 0.684931506849315,
+      "implied_prob_fair": 0.6350000000000001,
       "source": "match:795971"
     }
   ]
