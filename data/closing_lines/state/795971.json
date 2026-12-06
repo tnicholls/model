@@ -1,0 +1,69 @@
+{
+  "match_id": 795971,
+  "match_url": "/795971/scarz-vs-reject-vct-2027-pacific-kickoff-japan-qualifier-lr3",
+  "date_display": "Sun, December 6, 2026",
+  "time_display": "12:00 PM",
+  "team1": "SCARZ",
+  "team2": "REJECT",
+  "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+  "series": "Playoffs\u2013Lower Round 3",
+  "captured_at": "2026-12-06T08:52:06.856470+00:00",
+  "lines": [
+    {
+      "match_id": 795971,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53581",
+      "stage": "pre-match",
+      "team": "SCARZ",
+      "team_tag": "SZ",
+      "decimal_odds": 4.07,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.24570024570024568,
+      "implied_prob_fair": 0.22916666666666666,
+      "source": "match:795971"
+    },
+    {
+      "match_id": 795971,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53581",
+      "stage": "pre-match",
+      "team": "REJECT",
+      "team_tag": "RC",
+      "decimal_odds": 1.21,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8264462809917356,
+      "implied_prob_fair": 0.7708333333333334,
+      "source": "match:795971"
+    },
+    {
+      "match_id": 795971,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53582",
+      "stage": "pre-match",
+      "team": "SCARZ",
+      "team_tag": "SZ",
+      "decimal_odds": 3.98,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.25125628140703515,
+      "implied_prob_fair": 0.23314065510597304,
+      "source": "match:795971"
+    },
+    {
+      "match_id": 795971,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53582",
+      "stage": "pre-match",
+      "team": "REJECT",
+      "team_tag": "RC",
+      "decimal_odds": 1.21,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8264462809917356,
+      "implied_prob_fair": 0.7668593448940271,
+      "source": "match:795971"
+    }
+  ]
+}
