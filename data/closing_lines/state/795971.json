@@ -2,12 +2,12 @@
   "match_id": 795971,
   "match_url": "/795971/scarz-vs-reject-vct-2027-pacific-kickoff-japan-qualifier-lr3",
   "date_display": "Sun, December 6, 2026",
-  "time_display": "12:00 PM",
+  "time_display": "11:10 AM",
   "team1": "SCARZ",
   "team2": "REJECT",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Round 3",
-  "captured_at": "2026-12-06T08:52:06.856470+00:00",
+  "captured_at": "2026-12-06T09:08:01.049936+00:00",
   "lines": [
     {
       "match_id": 795971,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 4.07,
+      "decimal_odds": 4.01,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.24570024570024568,
-      "implied_prob_fair": 0.22916666666666666,
+      "implied_prob_raw": 0.24937655860349128,
+      "implied_prob_fair": 0.23180076628352494,
       "source": "match:795971"
     },
     {
@@ -34,7 +34,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7708333333333334,
+      "implied_prob_fair": 0.7681992337164751,
       "source": "match:795971"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 3.98,
+      "decimal_odds": 3.85,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.25125628140703515,
-      "implied_prob_fair": 0.23314065510597304,
+      "implied_prob_raw": 0.2597402597402597,
+      "implied_prob_fair": 0.24212598425196846,
       "source": "match:795971"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "REJECT",
       "team_tag": "RC",
-      "decimal_odds": 1.21,
+      "decimal_odds": 1.23,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7668593448940271,
+      "implied_prob_raw": 0.8130081300813008,
+      "implied_prob_fair": 0.7578740157480315,
       "source": "match:795971"
     }
   ]
