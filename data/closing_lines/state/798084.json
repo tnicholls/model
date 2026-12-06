@@ -1,0 +1,41 @@
+{
+  "match_id": 798084,
+  "match_url": "/798084/godx-vs-oasis-gaming-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf",
+  "date_display": "Mon, December 7, 2026",
+  "time_display": "12:00 PM",
+  "team1": "GODX",
+  "team2": "Oasis Gaming",
+  "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
+  "series": "Main Event\u2013Upper Quarterfinals",
+  "captured_at": "2026-12-06T03:23:18.206096+00:00",
+  "lines": [
+    {
+      "match_id": 798084,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53561",
+      "stage": "pre-match",
+      "team": "GODX",
+      "team_tag": "GODX",
+      "decimal_odds": 2.08,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4807692307692307,
+      "implied_prob_fair": 0.43935309973045816,
+      "source": "match:798084"
+    },
+    {
+      "match_id": 798084,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53561",
+      "stage": "pre-match",
+      "team": "Oasis Gaming",
+      "team_tag": "OAS",
+      "decimal_odds": 1.63,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6134969325153374,
+      "implied_prob_fair": 0.5606469002695418,
+      "source": "match:798084"
+    }
+  ]
+}
