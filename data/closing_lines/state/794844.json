@@ -7,7 +7,7 @@
   "team2": "EL LEGADO",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-06T22:07:41.340228+00:00",
+  "captured_at": "2026-12-06T23:00:18.614290+00:00",
   "lines": [
     {
       "match_id": 794844,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.23,
+      "decimal_odds": 1.08,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8130081300813008,
-      "implied_prob_fair": 0.7535070140280561,
+      "implied_prob_raw": 0.9259259259259258,
+      "implied_prob_fair": 0.8575197889182057,
       "source": "match:794844"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "EL LEGADO",
       "team_tag": "EL L",
-      "decimal_odds": 3.76,
+      "decimal_odds": 6.5,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.26595744680851063,
-      "implied_prob_fair": 0.24649298597194388,
+      "implied_prob_raw": 0.15384615384615385,
+      "implied_prob_fair": 0.1424802110817942,
       "source": "match:794844"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.23,
+      "decimal_odds": 1.09,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8130081300813008,
-      "implied_prob_fair": 0.7535070140280561,
+      "implied_prob_raw": 0.9174311926605504,
+      "implied_prob_fair": 0.846262341325811,
       "source": "match:794844"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "EL LEGADO",
       "team_tag": "EL L",
-      "decimal_odds": 3.76,
+      "decimal_odds": 6.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.26595744680851063,
-      "implied_prob_fair": 0.24649298597194388,
+      "implied_prob_raw": 0.16666666666666666,
+      "implied_prob_fair": 0.153737658674189,
       "source": "match:794844"
     }
   ]
