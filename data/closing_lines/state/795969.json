@@ -7,7 +7,7 @@
   "team2": "DetonatioN FocusMe",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Round 2",
-  "captured_at": "2026-12-06T05:11:00.445313+00:00",
+  "captured_at": "2026-12-06T05:26:56.922078+00:00",
   "lines": [
     {
       "match_id": 795969,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 1.61,
+      "decimal_odds": 1.26,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6211180124223602,
-      "implied_prob_fair": 0.575197889182058,
+      "implied_prob_raw": 0.7936507936507936,
+      "implied_prob_fair": 0.7358490566037735,
       "source": "match:795969"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "DetonatioN FocusMe",
       "team_tag": "DFM",
-      "decimal_odds": 2.18,
+      "decimal_odds": 3.51,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4587155963302752,
-      "implied_prob_fair": 0.42480211081794195,
+      "implied_prob_raw": 0.2849002849002849,
+      "implied_prob_fair": 0.2641509433962264,
       "source": "match:795969"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 1.6,
+      "decimal_odds": 1.28,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.625,
-      "implied_prob_fair": 0.5778364116094987,
+      "implied_prob_raw": 0.78125,
+      "implied_prob_fair": 0.7247311827956989,
       "source": "match:795969"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "DetonatioN FocusMe",
       "team_tag": "DFM",
-      "decimal_odds": 2.19,
+      "decimal_odds": 3.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4566210045662101,
-      "implied_prob_fair": 0.42216358839050133,
+      "implied_prob_raw": 0.29673590504451036,
+      "implied_prob_fair": 0.275268817204301,
       "source": "match:795969"
     }
   ]
