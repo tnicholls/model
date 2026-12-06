@@ -7,7 +7,7 @@
   "team2": "No Org No Problem",
   "event_name": "VCT 2027: EMEA Kickoff - MENA Qualifier",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-06T21:51:52.197964+00:00",
+  "captured_at": "2026-12-06T22:07:39.823828+00:00",
   "lines": [
     {
       "match_id": 792551,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Mix My Miks",
       "team_tag": "MMM",
-      "decimal_odds": 3.66,
+      "decimal_odds": 3.79,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.27322404371584696,
-      "implied_prob_fair": 0.2530612244897959,
+      "implied_prob_raw": 0.2638522427440633,
+      "implied_prob_fair": 0.2450199203187251,
       "source": "match:792551"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "No Org No Problem",
       "team_tag": "NONP",
-      "decimal_odds": 1.24,
+      "decimal_odds": 1.23,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8064516129032259,
-      "implied_prob_fair": 0.7469387755102042,
+      "implied_prob_raw": 0.8130081300813008,
+      "implied_prob_fair": 0.7549800796812749,
       "source": "match:792551"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Mix My Miks",
       "team_tag": "MMM",
-      "decimal_odds": 3.66,
+      "decimal_odds": 3.28,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.27322404371584696,
-      "implied_prob_fair": 0.2530612244897959,
+      "implied_prob_raw": 0.3048780487804878,
+      "implied_prob_fair": 0.28227571115973743,
       "source": "match:792551"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "No Org No Problem",
       "team_tag": "NONP",
-      "decimal_odds": 1.24,
+      "decimal_odds": 1.29,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8064516129032259,
-      "implied_prob_fair": 0.7469387755102042,
+      "implied_prob_raw": 0.7751937984496123,
+      "implied_prob_fair": 0.7177242888402626,
       "source": "match:792551"
     }
   ]
