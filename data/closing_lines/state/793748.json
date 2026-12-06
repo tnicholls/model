@@ -7,7 +7,7 @@
   "team2": "Shopify Rebellion Black",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Lower Final",
-  "captured_at": "2026-12-06T01:06:58.485487+00:00",
+  "captured_at": "2026-12-06T01:22:38.159683+00:00",
   "lines": [
     {
       "match_id": 793748,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.14,
+      "decimal_odds": 1.51,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8771929824561404,
-      "implied_prob_fair": 0.8143322475570033,
+      "implied_prob_raw": 0.6622516556291391,
+      "implied_prob_fair": 0.6167512690355331,
       "source": "match:793748"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 5.0,
+      "decimal_odds": 2.43,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2,
-      "implied_prob_fair": 0.18566775244299674,
+      "implied_prob_raw": 0.4115226337448559,
+      "implied_prob_fair": 0.383248730964467,
       "source": "match:793748"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.16,
+      "decimal_odds": 1.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8620689655172414,
-      "implied_prob_fair": 0.7999999999999999,
+      "implied_prob_raw": 0.7042253521126761,
+      "implied_prob_fair": 0.6545012165450123,
       "source": "match:793748"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 4.64,
+      "decimal_odds": 2.69,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.21551724137931036,
-      "implied_prob_fair": 0.19999999999999998,
+      "implied_prob_raw": 0.3717472118959108,
+      "implied_prob_fair": 0.34549878345498786,
       "source": "match:793748"
     },
     {
