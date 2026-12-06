@@ -7,7 +7,7 @@
   "team2": "DetonatioN FocusMe",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Round 2",
-  "captured_at": "2026-12-06T04:55:02.889671+00:00",
+  "captured_at": "2026-12-06T05:11:00.445313+00:00",
   "lines": [
     {
       "match_id": 795969,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 1.34,
+      "decimal_odds": 1.61,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7462686567164178,
-      "implied_prob_fair": 0.6926605504587157,
+      "implied_prob_raw": 0.6211180124223602,
+      "implied_prob_fair": 0.575197889182058,
       "source": "match:795969"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "DetonatioN FocusMe",
       "team_tag": "DFM",
-      "decimal_odds": 3.02,
+      "decimal_odds": 2.18,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.33112582781456956,
-      "implied_prob_fair": 0.30733944954128445,
+      "implied_prob_raw": 0.4587155963302752,
+      "implied_prob_fair": 0.42480211081794195,
       "source": "match:795969"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 1.34,
+      "decimal_odds": 1.6,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7462686567164178,
-      "implied_prob_fair": 0.6926605504587157,
+      "implied_prob_raw": 0.625,
+      "implied_prob_fair": 0.5778364116094987,
       "source": "match:795969"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "DetonatioN FocusMe",
       "team_tag": "DFM",
-      "decimal_odds": 3.02,
+      "decimal_odds": 2.19,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.33112582781456956,
-      "implied_prob_fair": 0.30733944954128445,
+      "implied_prob_raw": 0.4566210045662101,
+      "implied_prob_fair": 0.42216358839050133,
       "source": "match:795969"
     }
   ]
