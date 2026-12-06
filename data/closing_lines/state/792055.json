@@ -7,7 +7,7 @@
   "team2": "ELEVATE",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-06T09:39:54.971267+00:00",
+  "captured_at": "2026-12-06T10:18:35.894767+00:00",
   "lines": [
     {
       "match_id": 792055,
@@ -20,7 +20,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7570281124497992,
+      "implied_prob_fair": 0.759920634920635,
       "source": "match:792055"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "pre-match",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 3.77,
+      "decimal_odds": 3.83,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.26525198938992045,
-      "implied_prob_fair": 0.24297188755020083,
+      "implied_prob_raw": 0.2610966057441253,
+      "implied_prob_fair": 0.2400793650793651,
+      "source": "match:792055"
+    },
+    {
+      "match_id": 792055,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53570",
+      "stage": "pre-match",
+      "team": "2Game Esports",
+      "team_tag": "2G",
+      "decimal_odds": 1.2,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8333333333333334,
+      "implied_prob_fair": 0.7595190380761523,
+      "source": "match:792055"
+    },
+    {
+      "match_id": 792055,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53570",
+      "stage": "pre-match",
+      "team": "ELEVATE",
+      "team_tag": "ELV",
+      "decimal_odds": 3.79,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2638522427440633,
+      "implied_prob_fair": 0.24048096192384769,
       "source": "match:792055"
     },
     {
