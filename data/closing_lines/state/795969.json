@@ -7,7 +7,7 @@
   "team2": "DetonatioN FocusMe",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Round 2",
-  "captured_at": "2026-12-06T03:22:56.721273+00:00",
+  "captured_at": "2026-12-06T03:38:51.938636+00:00",
   "lines": [
     {
       "match_id": 795969,
@@ -27,6 +27,34 @@
       "match_id": 795969,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53536",
+      "stage": "pre-match",
+      "team": "DetonatioN FocusMe",
+      "team_tag": "DFM",
+      "decimal_odds": 1.6,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.625,
+      "implied_prob_fair": 0.5811518324607331,
+      "source": "match:795969"
+    },
+    {
+      "match_id": 795969,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53538",
+      "stage": "pre-match",
+      "team": "SCARZ",
+      "team_tag": "SZ",
+      "decimal_odds": 2.22,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4504504504504504,
+      "implied_prob_fair": 0.418848167539267,
+      "source": "match:795969"
+    },
+    {
+      "match_id": 795969,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53538",
       "stage": "pre-match",
       "team": "DetonatioN FocusMe",
       "team_tag": "DFM",
