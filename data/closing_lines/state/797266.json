@@ -7,7 +7,7 @@
   "team2": "Bilibili Gaming",
   "event_name": "Shanghai Esports Masters 2026",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-06T05:27:03.386303+00:00",
+  "captured_at": "2026-12-06T07:51:25.964148+00:00",
   "lines": [
     {
       "match_id": 797266,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.46,
+      "decimal_odds": 1.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.684931506849315,
-      "implied_prob_fair": 0.6359102244389027,
+      "implied_prob_raw": 0.7142857142857143,
+      "implied_prob_fair": 0.6658711217183771,
       "source": "match:797266"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Bilibili Gaming",
       "team_tag": "BLG",
-      "decimal_odds": 2.55,
+      "decimal_odds": 2.79,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3921568627450981,
-      "implied_prob_fair": 0.3640897755610973,
+      "implied_prob_raw": 0.35842293906810035,
+      "implied_prob_fair": 0.3341288782816229,
       "source": "match:797266"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.46,
+      "decimal_odds": 1.38,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.684931506849315,
-      "implied_prob_fair": 0.6368159203980098,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.6729857819905214,
       "source": "match:797266"
     },
     {
@@ -58,11 +58,39 @@
       "stage": "pre-match",
       "team": "Bilibili Gaming",
       "team_tag": "BLG",
-      "decimal_odds": 2.56,
+      "decimal_odds": 2.84,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.390625,
-      "implied_prob_fair": 0.36318407960199,
+      "implied_prob_raw": 0.35211267605633806,
+      "implied_prob_fair": 0.32701421800947866,
+      "source": "match:797266"
+    },
+    {
+      "match_id": 797266,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53580",
+      "stage": "pre-match",
+      "team": "FNATIC",
+      "team_tag": "FNC",
+      "decimal_odds": 1.43,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6993006993006994,
+      "implied_prob_fair": 0.6537530266343825,
+      "source": "match:797266"
+    },
+    {
+      "match_id": 797266,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53580",
+      "stage": "pre-match",
+      "team": "Bilibili Gaming",
+      "team_tag": "BLG",
+      "decimal_odds": 2.7,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.37037037037037035,
+      "implied_prob_fair": 0.3462469733656174,
       "source": "match:797266"
     }
   ]

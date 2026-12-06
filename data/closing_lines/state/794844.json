@@ -1,0 +1,69 @@
+{
+  "match_id": 794844,
+  "match_url": "/794844/9z-globant-vs-el-legado-vct-2027-america-kickoff-latam-south-qualifier-playoffs-gf",
+  "date_display": "Mon, December 7, 2026",
+  "time_display": "12:00 AM",
+  "team1": "9z Globant",
+  "team2": "EL LEGADO",
+  "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
+  "series": "Playoffs\u2013Grand Final",
+  "captured_at": "2026-12-06T07:51:35.180655+00:00",
+  "lines": [
+    {
+      "match_id": 794844,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53571",
+      "stage": "pre-match",
+      "team": "9z Globant",
+      "team_tag": "9ZG",
+      "decimal_odds": 1.47,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6802721088435374,
+      "implied_prob_fair": 0.625,
+      "source": "match:794844"
+    },
+    {
+      "match_id": 794844,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53571",
+      "stage": "pre-match",
+      "team": "EL LEGADO",
+      "team_tag": "EL L",
+      "decimal_odds": 2.45,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4081632653061224,
+      "implied_prob_fair": 0.375,
+      "source": "match:794844"
+    },
+    {
+      "match_id": 794844,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53572",
+      "stage": "pre-match",
+      "team": "9z Globant",
+      "team_tag": "9ZG",
+      "decimal_odds": 1.46,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.684931506849315,
+      "implied_prob_fair": 0.6237113402061855,
+      "source": "match:794844"
+    },
+    {
+      "match_id": 794844,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53572",
+      "stage": "pre-match",
+      "team": "EL LEGADO",
+      "team_tag": "EL L",
+      "decimal_odds": 2.42,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4132231404958678,
+      "implied_prob_fair": 0.37628865979381443,
+      "source": "match:794844"
+    }
+  ]
+}
