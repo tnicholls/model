@@ -7,7 +7,7 @@
   "team2": "EL LEGADO",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-06T21:20:19.389838+00:00",
+  "captured_at": "2026-12-06T21:36:07.243683+00:00",
   "lines": [
     {
       "match_id": 794844,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.9,
+      "decimal_odds": 1.29,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5263157894736842,
-      "implied_prob_fair": 0.4878706199460916,
+      "implied_prob_raw": 0.7751937984496123,
+      "implied_prob_fair": 0.7183406113537117,
       "source": "match:794844"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "EL LEGADO",
       "team_tag": "EL L",
-      "decimal_odds": 1.81,
+      "decimal_odds": 3.29,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5524861878453039,
-      "implied_prob_fair": 0.5121293800539084,
+      "implied_prob_raw": 0.303951367781155,
+      "implied_prob_fair": 0.2816593886462882,
       "source": "match:794844"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.9,
+      "decimal_odds": 1.29,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5263157894736842,
-      "implied_prob_fair": 0.4878706199460916,
+      "implied_prob_raw": 0.7751937984496123,
+      "implied_prob_fair": 0.718954248366013,
       "source": "match:794844"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "EL LEGADO",
       "team_tag": "EL L",
-      "decimal_odds": 1.81,
+      "decimal_odds": 3.3,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5524861878453039,
-      "implied_prob_fair": 0.5121293800539084,
+      "implied_prob_raw": 0.30303030303030304,
+      "implied_prob_fair": 0.28104575163398693,
       "source": "match:794844"
     }
   ]
