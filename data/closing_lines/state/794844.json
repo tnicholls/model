@@ -7,7 +7,7 @@
   "team2": "EL LEGADO",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-06T09:08:11.686409+00:00",
+  "captured_at": "2026-12-06T09:24:06.772564+00:00",
   "lines": [
     {
       "match_id": 794844,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.4081632653061224,
       "implied_prob_fair": 0.375,
+      "source": "match:794844"
+    },
+    {
+      "match_id": 794844,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53572",
+      "stage": "pre-match",
+      "team": "9z Globant",
+      "team_tag": "9ZG",
+      "decimal_odds": 1.46,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.684931506849315,
+      "implied_prob_fair": 0.6237113402061855,
+      "source": "match:794844"
+    },
+    {
+      "match_id": 794844,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53572",
+      "stage": "pre-match",
+      "team": "EL LEGADO",
+      "team_tag": "EL L",
+      "decimal_odds": 2.42,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4132231404958678,
+      "implied_prob_fair": 0.37628865979381443,
       "source": "match:794844"
     }
   ]
