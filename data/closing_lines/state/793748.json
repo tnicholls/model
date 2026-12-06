@@ -7,7 +7,7 @@
   "team2": "Shopify Rebellion Black",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Lower Final",
-  "captured_at": "2026-12-06T00:35:36.717148+00:00",
+  "captured_at": "2026-12-06T00:51:17.773507+00:00",
   "lines": [
     {
       "match_id": 793748,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.75,
+      "decimal_odds": 1.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5714285714285714,
-      "implied_prob_fair": 0.5308310991957105,
+      "implied_prob_raw": 0.8333333333333334,
+      "implied_prob_fair": 0.7761194029850746,
       "source": "match:793748"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 1.98,
+      "decimal_odds": 4.16,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5050505050505051,
-      "implied_prob_fair": 0.46916890080428963,
+      "implied_prob_raw": 0.24038461538461536,
+      "implied_prob_fair": 0.22388059701492535,
       "source": "match:793748"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.59,
+      "decimal_odds": 1.18,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6289308176100629,
-      "implied_prob_fair": 0.5848563968668407,
+      "implied_prob_raw": 0.8474576271186441,
+      "implied_prob_fair": 0.7896613190730837,
       "source": "match:793748"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 2.24,
+      "decimal_odds": 4.43,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4464285714285714,
-      "implied_prob_fair": 0.41514360313315923,
+      "implied_prob_raw": 0.22573363431151244,
+      "implied_prob_fair": 0.2103386809269162,
       "source": "match:793748"
     },
     {

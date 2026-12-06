@@ -7,7 +7,7 @@
   "team2": "Mafiosos",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-06T00:35:35.167894+00:00",
+  "captured_at": "2026-12-06T00:51:16.248505+00:00",
   "lines": [
     {
       "match_id": 792054,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 1.18,
+      "decimal_odds": 1.72,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8474576271186441,
-      "implied_prob_fair": 0.7846715328467153,
+      "implied_prob_raw": 0.5813953488372093,
+      "implied_prob_fair": 0.5388739946380697,
       "source": "match:792054"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 4.3,
+      "decimal_odds": 2.01,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.23255813953488372,
-      "implied_prob_fair": 0.21532846715328463,
+      "implied_prob_raw": 0.49751243781094534,
+      "implied_prob_fair": 0.4611260053619303,
       "source": "match:792054"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 1.09,
+      "decimal_odds": 1.72,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9174311926605504,
-      "implied_prob_fair": 0.850480109739369,
+      "implied_prob_raw": 0.5813953488372093,
+      "implied_prob_fair": 0.5388739946380697,
       "source": "match:792054"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 6.2,
+      "decimal_odds": 2.01,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.16129032258064516,
-      "implied_prob_fair": 0.149519890260631,
+      "implied_prob_raw": 0.49751243781094534,
+      "implied_prob_fair": 0.4611260053619303,
       "source": "match:792054"
     },
     {
