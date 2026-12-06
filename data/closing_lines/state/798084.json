@@ -7,7 +7,7 @@
   "team2": "Oasis Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-06T11:54:00.180729+00:00",
+  "captured_at": "2026-12-06T15:38:23.562535+00:00",
   "lines": [
     {
       "match_id": 798084,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 2.09,
+      "decimal_odds": 2.08,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.47846889952153115,
-      "implied_prob_fair": 0.4396782841823057,
+      "implied_prob_raw": 0.4807692307692307,
+      "implied_prob_fair": 0.4438502673796791,
       "source": "match:798084"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Oasis Gaming",
       "team_tag": "OAS",
-      "decimal_odds": 1.64,
+      "decimal_odds": 1.66,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6097560975609756,
-      "implied_prob_fair": 0.5603217158176944,
+      "implied_prob_raw": 0.6024096385542169,
+      "implied_prob_fair": 0.5561497326203209,
       "source": "match:798084"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 2.1,
+      "decimal_odds": 2.09,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.47619047619047616,
-      "implied_prob_fair": 0.44,
+      "implied_prob_raw": 0.47846889952153115,
+      "implied_prob_fair": 0.44266666666666665,
       "source": "match:798084"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Oasis Gaming",
       "team_tag": "OAS",
-      "decimal_odds": 1.65,
+      "decimal_odds": 1.66,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6060606060606061,
-      "implied_prob_fair": 0.56,
+      "implied_prob_raw": 0.6024096385542169,
+      "implied_prob_fair": 0.5573333333333332,
       "source": "match:798084"
     }
   ]

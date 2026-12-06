@@ -7,7 +7,7 @@
   "team2": "ELEVATE",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-06T11:53:52.326867+00:00",
+  "captured_at": "2026-12-06T15:38:17.159445+00:00",
   "lines": [
     {
       "match_id": 792055,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "2Game Esports",
       "team_tag": "2G",
-      "decimal_odds": 1.21,
+      "decimal_odds": 1.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.759920634920635,
+      "implied_prob_raw": 0.8333333333333334,
+      "implied_prob_fair": 0.7637795275590551,
       "source": "match:792055"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 3.83,
+      "decimal_odds": 3.88,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2610966057441253,
-      "implied_prob_fair": 0.2400793650793651,
+      "implied_prob_raw": 0.2577319587628866,
+      "implied_prob_fair": 0.23622047244094488,
       "source": "match:792055"
     },
     {
@@ -48,7 +48,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.8333333333333334,
-      "implied_prob_fair": 0.7595190380761523,
+      "implied_prob_fair": 0.7637795275590551,
       "source": "match:792055"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 3.79,
+      "decimal_odds": 3.88,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2638522427440633,
-      "implied_prob_fair": 0.24048096192384769,
+      "implied_prob_raw": 0.2577319587628866,
+      "implied_prob_fair": 0.23622047244094488,
       "source": "match:792055"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "2Game Esports",
       "team_tag": "2G",
-      "decimal_odds": 1.21,
+      "decimal_odds": 1.23,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7655038759689923,
+      "implied_prob_raw": 0.8130081300813008,
+      "implied_prob_fair": 0.7578740157480315,
       "source": "match:792055"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 3.95,
+      "decimal_odds": 3.85,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2531645569620253,
-      "implied_prob_fair": 0.23449612403100772,
+      "implied_prob_raw": 0.2597402597402597,
+      "implied_prob_fair": 0.24212598425196846,
       "source": "match:792055"
     }
   ]

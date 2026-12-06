@@ -1,13 +1,13 @@
 {
   "match_id": 794844,
   "match_url": "/794844/9z-globant-vs-el-legado-vct-2027-america-kickoff-latam-south-qualifier-playoffs-gf",
-  "date_display": "Mon, December 7, 2026",
-  "time_display": "12:00 AM",
+  "date_display": "Sun, December 6, 2026",
+  "time_display": "9:00 PM",
   "team1": "9z Globant",
   "team2": "EL LEGADO",
   "event_name": "VCT 2027: America Kickoff - LATAM South Qualifier Playoffs",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-06T11:53:56.923018+00:00",
+  "captured_at": "2026-12-06T15:38:16.182318+00:00",
   "lines": [
     {
       "match_id": 794844,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.46,
+      "decimal_odds": 1.48,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.684931506849315,
-      "implied_prob_fair": 0.6294416243654822,
+      "implied_prob_raw": 0.6756756756756757,
+      "implied_prob_fair": 0.6214833759590793,
       "source": "match:794844"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "EL LEGADO",
       "team_tag": "EL L",
-      "decimal_odds": 2.48,
+      "decimal_odds": 2.43,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.40322580645161293,
-      "implied_prob_fair": 0.3705583756345178,
+      "implied_prob_raw": 0.4115226337448559,
+      "implied_prob_fair": 0.37851662404092073,
       "source": "match:794844"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.45,
+      "decimal_odds": 1.47,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6896551724137931,
-      "implied_prob_fair": 0.6291560102301791,
+      "implied_prob_raw": 0.6802721088435374,
+      "implied_prob_fair": 0.625,
       "source": "match:794844"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "EL LEGADO",
       "team_tag": "EL L",
-      "decimal_odds": 2.46,
+      "decimal_odds": 2.45,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4065040650406504,
-      "implied_prob_fair": 0.37084398976982097,
+      "implied_prob_raw": 0.4081632653061224,
+      "implied_prob_fair": 0.375,
       "source": "match:794844"
     }
   ]
