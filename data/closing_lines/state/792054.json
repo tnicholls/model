@@ -7,7 +7,7 @@
   "team2": "Mafiosos",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-06T01:22:36.678658+00:00",
+  "captured_at": "2026-12-06T01:38:14.986872+00:00",
   "lines": [
     {
       "match_id": 792054,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 1.27,
+      "decimal_odds": 1.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7874015748031495,
-      "implied_prob_fair": 0.7286324786324786,
+      "implied_prob_raw": 0.7042253521126761,
+      "implied_prob_fair": 0.6528117359413204,
       "source": "match:792054"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 3.41,
+      "decimal_odds": 2.67,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.29325513196480935,
-      "implied_prob_fair": 0.27136752136752135,
+      "implied_prob_raw": 0.37453183520599254,
+      "implied_prob_fair": 0.34718826405867975,
       "source": "match:792054"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 1.27,
+      "decimal_odds": 1.14,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7874015748031495,
-      "implied_prob_fair": 0.7297872340425531,
+      "implied_prob_raw": 0.8771929824561404,
+      "implied_prob_fair": 0.8118811881188119,
       "source": "match:792054"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Mafiosos",
       "team_tag": "MAFI",
-      "decimal_odds": 3.43,
+      "decimal_odds": 4.92,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.29154518950437314,
-      "implied_prob_fair": 0.27021276595744675,
+      "implied_prob_raw": 0.2032520325203252,
+      "implied_prob_fair": 0.18811881188118812,
       "source": "match:792054"
     },
     {
