@@ -7,7 +7,7 @@
   "team2": "Bilibili Gaming",
   "event_name": "Shanghai Esports Masters 2026",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-05T23:48:41.000136+00:00",
+  "captured_at": "2026-12-06T00:04:26.173382+00:00",
   "lines": [
     {
       "match_id": 797266,
@@ -27,34 +27,6 @@
       "match_id": 797266,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53542",
-      "stage": "pre-match",
-      "team": "Bilibili Gaming",
-      "team_tag": "BLG",
-      "decimal_odds": 2.38,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.42016806722689076,
-      "implied_prob_fair": 0.391304347826087,
-      "source": "match:797266"
-    },
-    {
-      "match_id": 797266,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53543",
-      "stage": "pre-match",
-      "team": "FNATIC",
-      "team_tag": "FNC",
-      "decimal_odds": 1.53,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.6535947712418301,
-      "implied_prob_fair": 0.6086956521739131,
-      "source": "match:797266"
-    },
-    {
-      "match_id": 797266,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53543",
       "stage": "pre-match",
       "team": "Bilibili Gaming",
       "team_tag": "BLG",

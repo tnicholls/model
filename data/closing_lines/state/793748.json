@@ -7,7 +7,7 @@
   "team2": "Shopify Rebellion Black",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Lower Final",
-  "captured_at": "2026-12-05T23:48:29.867522+00:00",
+  "captured_at": "2026-12-06T00:04:15.501304+00:00",
   "lines": [
     {
       "match_id": 793748,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.32,
+      "decimal_odds": 1.74,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7575757575757576,
-      "implied_prob_fair": 0.7046979865771812,
+      "implied_prob_raw": 0.5747126436781609,
+      "implied_prob_fair": 0.5335120643431636,
       "source": "match:793748"
     },
     {
@@ -30,39 +30,11 @@
       "stage": "live",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 3.15,
+      "decimal_odds": 1.99,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.31746031746031744,
-      "implied_prob_fair": 0.2953020134228188,
-      "source": "match:793748"
-    },
-    {
-      "match_id": 793748,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53518",
-      "stage": "live",
-      "team": "ENVY",
-      "team_tag": "ENVY",
-      "decimal_odds": 1.48,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.6756756756756757,
-      "implied_prob_fair": 0.6281407035175879,
-      "source": "match:793748"
-    },
-    {
-      "match_id": 793748,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53518",
-      "stage": "live",
-      "team": "Shopify Rebellion Black",
-      "team_tag": "SRB",
-      "decimal_odds": 2.5,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.4,
-      "implied_prob_fair": 0.37185929648241206,
+      "implied_prob_raw": 0.5025125628140703,
+      "implied_prob_fair": 0.46648793565683644,
       "source": "match:793748"
     },
     {
