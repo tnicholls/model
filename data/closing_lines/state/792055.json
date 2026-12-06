@@ -7,7 +7,7 @@
   "team2": "ELEVATE",
   "event_name": "VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-06T21:36:08.845479+00:00",
+  "captured_at": "2026-12-06T21:51:55.270744+00:00",
   "lines": [
     {
       "match_id": 792055,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "2Game Esports",
       "team_tag": "2G",
-      "decimal_odds": 1.28,
+      "decimal_odds": 1.27,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.78125,
-      "implied_prob_fair": 0.7217391304347827,
+      "implied_prob_raw": 0.7874015748031495,
+      "implied_prob_fair": 0.7303609341825902,
       "source": "match:792055"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 3.32,
+      "decimal_odds": 3.44,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.30120481927710846,
-      "implied_prob_fair": 0.27826086956521745,
+      "implied_prob_raw": 0.29069767441860467,
+      "implied_prob_fair": 0.26963906581740976,
       "source": "match:792055"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "2Game Esports",
       "team_tag": "2G",
-      "decimal_odds": 1.3,
+      "decimal_odds": 1.27,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7692307692307692,
-      "implied_prob_fair": 0.7111111111111111,
+      "implied_prob_raw": 0.7874015748031495,
+      "implied_prob_fair": 0.7292110874200427,
       "source": "match:792055"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 3.2,
+      "decimal_odds": 3.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3125,
-      "implied_prob_fair": 0.2888888888888889,
+      "implied_prob_raw": 0.29239766081871343,
+      "implied_prob_fair": 0.2707889125799574,
       "source": "match:792055"
     },
     {

@@ -7,7 +7,7 @@
   "team2": "No Org No Problem",
   "event_name": "VCT 2027: EMEA Kickoff - MENA Qualifier",
   "series": "Playoffs\u2013Grand Final",
-  "captured_at": "2026-12-06T21:36:05.755855+00:00",
+  "captured_at": "2026-12-06T21:51:52.197964+00:00",
   "lines": [
     {
       "match_id": 792551,
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Mix My Miks",
       "team_tag": "MMM",
-      "decimal_odds": 3.64,
+      "decimal_odds": 3.66,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2747252747252747,
-      "implied_prob_fair": 0.25409836065573765,
+      "implied_prob_raw": 0.27322404371584696,
+      "implied_prob_fair": 0.2530612244897959,
       "source": "match:792551"
     },
     {
@@ -62,7 +62,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.8064516129032259,
-      "implied_prob_fair": 0.7459016393442623,
+      "implied_prob_fair": 0.7469387755102042,
       "source": "match:792551"
     }
   ]
