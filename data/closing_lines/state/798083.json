@@ -7,7 +7,7 @@
   "team2": "Xipto Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-07T04:54:13.692478+00:00",
+  "captured_at": "2026-12-07T05:21:58.650504+00:00",
   "lines": [
     {
       "match_id": 798083,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Team Secret x BOOM",
       "team_tag": "TSB",
-      "decimal_odds": 1.75,
+      "decimal_odds": 1.95,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5714285714285714,
-      "implied_prob_fair": 0.5283018867924527,
+      "implied_prob_raw": 0.5128205128205129,
+      "implied_prob_fair": 0.47297297297297297,
       "source": "match:798083"
     },
     {
@@ -30,6 +30,20 @@
       "stage": "pre-match",
       "team": "Xipto Esports",
       "team_tag": "XIP",
+      "decimal_odds": 1.75,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5714285714285714,
+      "implied_prob_fair": 0.527027027027027,
+      "source": "match:798083"
+    },
+    {
+      "match_id": 798083,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53564",
+      "stage": "pre-match",
+      "team": "Team Secret x BOOM",
+      "team_tag": "TSB",
       "decimal_odds": 1.96,
       "stake": null,
       "payout": null,
@@ -42,27 +56,13 @@
       "bookmaker": "thunderpick",
       "bet_url": "/rr/bet/53564",
       "stage": "pre-match",
-      "team": "Team Secret x BOOM",
-      "team_tag": "TSB",
-      "decimal_odds": 1.76,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5681818181818182,
-      "implied_prob_fair": 0.5281501340482575,
-      "source": "match:798083"
-    },
-    {
-      "match_id": 798083,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53564",
-      "stage": "pre-match",
       "team": "Xipto Esports",
       "team_tag": "XIP",
-      "decimal_odds": 1.97,
+      "decimal_odds": 1.75,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5076142131979695,
-      "implied_prob_fair": 0.47184986595174266,
+      "implied_prob_raw": 0.5714285714285714,
+      "implied_prob_fair": 0.5283018867924527,
       "source": "match:798083"
     }
   ]
