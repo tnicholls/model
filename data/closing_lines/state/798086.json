@@ -7,7 +7,7 @@
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-07T07:07:18.011847+00:00",
+  "captured_at": "2026-12-07T07:22:56.910850+00:00",
   "lines": [
     {
       "match_id": 798086,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.684931506849315,
       "implied_prob_fair": 0.6303797468354431,
+      "source": "match:798086"
+    },
+    {
+      "match_id": 798086,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53590",
+      "stage": "pre-match",
+      "team": "Jade Lions",
+      "team_tag": "JADE",
+      "decimal_odds": 2.54,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.39370078740157477,
+      "implied_prob_fair": 0.3634085213032581,
+      "source": "match:798086"
+    },
+    {
+      "match_id": 798086,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53590",
+      "stage": "pre-match",
+      "team": "Sharper Esports",
+      "team_tag": "SP",
+      "decimal_odds": 1.45,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6896551724137931,
+      "implied_prob_fair": 0.6365914786967419,
       "source": "match:798086"
     }
   ]
