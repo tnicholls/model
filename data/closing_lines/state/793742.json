@@ -7,7 +7,7 @@
   "team2": "Shopify Rebellion Black",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Grand Final",
-  "captured_at": "2026-12-06T23:47:46.476008+00:00",
+  "captured_at": "2026-12-07T00:04:00.959613+00:00",
   "lines": [
     {
       "match_id": 793742,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 3.73,
+      "decimal_odds": 3.48,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2680965147453083,
-      "implied_prob_fair": 0.24949698189134806,
+      "implied_prob_raw": 0.28735632183908044,
+      "implied_prob_fair": 0.2673684210526316,
       "source": "match:793742"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 1.24,
+      "decimal_odds": 1.27,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8064516129032259,
-      "implied_prob_fair": 0.7505030181086518,
+      "implied_prob_raw": 0.7874015748031495,
+      "implied_prob_fair": 0.7326315789473684,
       "source": "match:793742"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 3.85,
+      "decimal_odds": 3.48,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2597402597402597,
-      "implied_prob_fair": 0.24212598425196846,
+      "implied_prob_raw": 0.28735632183908044,
+      "implied_prob_fair": 0.2673684210526316,
       "source": "match:793742"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 1.23,
+      "decimal_odds": 1.27,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8130081300813008,
-      "implied_prob_fair": 0.7578740157480315,
+      "implied_prob_raw": 0.7874015748031495,
+      "implied_prob_fair": 0.7326315789473684,
       "source": "match:793742"
     },
     {
