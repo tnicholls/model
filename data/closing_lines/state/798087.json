@@ -7,7 +7,7 @@
   "team2": "Oasis Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Semifinals",
-  "captured_at": "2026-12-07T23:17:41.384526+00:00",
+  "captured_at": "2026-12-07T23:33:17.763636+00:00",
   "lines": [
     {
       "match_id": 798087,
@@ -35,34 +35,6 @@
       "payout": null,
       "implied_prob_raw": 0.5128205128205129,
       "implied_prob_fair": 0.47010869565217395,
-      "source": "match:798087"
-    },
-    {
-      "match_id": 798087,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53606",
-      "stage": "pre-match",
-      "team": "Xipto Esports",
-      "team_tag": "XIP",
-      "decimal_odds": 1.75,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5714285714285714,
-      "implied_prob_fair": 0.5295698924731183,
-      "source": "match:798087"
-    },
-    {
-      "match_id": 798087,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53606",
-      "stage": "pre-match",
-      "team": "Oasis Gaming",
-      "team_tag": "OAS",
-      "decimal_odds": 1.97,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5076142131979695,
-      "implied_prob_fair": 0.4704301075268817,
       "source": "match:798087"
     }
   ]
