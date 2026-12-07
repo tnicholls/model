@@ -1,0 +1,41 @@
+{
+  "match_id": 798085,
+  "match_url": "/798085/fancy-united-esports-vs-m-m-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf",
+  "date_display": "Tue, December 8, 2026",
+  "time_display": "8:00 AM",
+  "team1": "Fancy United Esports",
+  "team2": "M&M",
+  "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
+  "series": "Main Event\u2013Upper Quarterfinals",
+  "captured_at": "2026-12-07T06:08:58.997303+00:00",
+  "lines": [
+    {
+      "match_id": 798085,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53588",
+      "stage": "pre-match",
+      "team": "Fancy United Esports",
+      "team_tag": "FCY",
+      "decimal_odds": 1.39,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7194244604316548,
+      "implied_prob_fair": 0.6601466992665037,
+      "source": "match:798085"
+    },
+    {
+      "match_id": 798085,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53588",
+      "stage": "pre-match",
+      "team": "M&M",
+      "team_tag": "MNM",
+      "decimal_odds": 2.7,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.37037037037037035,
+      "implied_prob_fair": 0.3398533007334963,
+      "source": "match:798085"
+    }
+  ]
+}
