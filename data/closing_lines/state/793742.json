@@ -7,7 +7,7 @@
   "team2": "Shopify Rebellion Black",
   "event_name": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
   "series": "Playoffs \u2013Grand Final",
-  "captured_at": "2026-12-07T00:51:19.203913+00:00",
+  "captured_at": "2026-12-07T01:07:06.788757+00:00",
   "lines": [
     {
       "match_id": 793742,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.27,
+      "decimal_odds": 2.05,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7874015748031495,
-      "implied_prob_fair": 0.7309322033898306,
+      "implied_prob_raw": 0.48780487804878053,
+      "implied_prob_fair": 0.4547872340425533,
       "source": "match:793742"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "live",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 3.45,
+      "decimal_odds": 1.71,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2898550724637681,
-      "implied_prob_fair": 0.26906779661016955,
+      "implied_prob_raw": 0.5847953216374269,
+      "implied_prob_fair": 0.5452127659574468,
+      "source": "match:793742"
+    },
+    {
+      "match_id": 793742,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53566",
+      "stage": "live",
+      "team": "YFP",
+      "team_tag": "YFP",
+      "decimal_odds": 1.95,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5128205128205129,
+      "implied_prob_fair": 0.47721179624664883,
+      "source": "match:793742"
+    },
+    {
+      "match_id": 793742,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53566",
+      "stage": "live",
+      "team": "Shopify Rebellion Black",
+      "team_tag": "SRB",
+      "decimal_odds": 1.78,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5617977528089888,
+      "implied_prob_fair": 0.5227882037533512,
       "source": "match:793742"
     },
     {
