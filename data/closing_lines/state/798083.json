@@ -7,7 +7,7 @@
   "team2": "Xipto Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-07T08:33:00.710181+00:00",
+  "captured_at": "2026-12-07T08:48:39.245985+00:00",
   "lines": [
     {
       "match_id": 798083,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Team Secret x BOOM",
       "team_tag": "TSB",
-      "decimal_odds": 3.06,
+      "decimal_odds": 3.19,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.32679738562091504,
-      "implied_prob_fair": 0.3029612756264237,
+      "implied_prob_raw": 0.31347962382445144,
+      "implied_prob_fair": 0.289532293986637,
       "source": "match:798083"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Xipto Esports",
       "team_tag": "XIP",
-      "decimal_odds": 1.33,
+      "decimal_odds": 1.3,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7518796992481203,
-      "implied_prob_fair": 0.6970387243735763,
+      "implied_prob_raw": 0.7692307692307692,
+      "implied_prob_fair": 0.710467706013363,
       "source": "match:798083"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Team Secret x BOOM",
       "team_tag": "TSB",
-      "decimal_odds": 2.86,
+      "decimal_odds": 3.23,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3496503496503497,
-      "implied_prob_fair": 0.32227488151658773,
+      "implied_prob_raw": 0.30959752321981426,
+      "implied_prob_fair": 0.2869757174392936,
       "source": "match:798083"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Xipto Esports",
       "team_tag": "XIP",
-      "decimal_odds": 1.36,
+      "decimal_odds": 1.3,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7352941176470588,
-      "implied_prob_fair": 0.6777251184834123,
+      "implied_prob_raw": 0.7692307692307692,
+      "implied_prob_fair": 0.7130242825607064,
       "source": "match:798083"
     }
   ]
