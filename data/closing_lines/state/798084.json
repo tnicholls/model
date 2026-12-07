@@ -7,7 +7,7 @@
   "team2": "Oasis Gaming",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-07T08:17:21.983418+00:00",
+  "captured_at": "2026-12-07T08:33:02.210755+00:00",
   "lines": [
     {
       "match_id": 798084,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 1.93,
+      "decimal_odds": 1.9,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5181347150259068,
-      "implied_prob_fair": 0.4783783783783784,
+      "implied_prob_raw": 0.5263157894736842,
+      "implied_prob_fair": 0.48509485094850946,
       "source": "match:798084"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Oasis Gaming",
       "team_tag": "OAS",
-      "decimal_odds": 1.77,
+      "decimal_odds": 1.79,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5649717514124294,
-      "implied_prob_fair": 0.5216216216216215,
+      "implied_prob_raw": 0.5586592178770949,
+      "implied_prob_fair": 0.5149051490514905,
       "source": "match:798084"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 1.94,
+      "decimal_odds": 1.86,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5154639175257733,
-      "implied_prob_fair": 0.47708894878706204,
+      "implied_prob_raw": 0.5376344086021505,
+      "implied_prob_fair": 0.4986522911051214,
       "source": "match:798084"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Oasis Gaming",
       "team_tag": "OAS",
-      "decimal_odds": 1.77,
+      "decimal_odds": 1.85,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5649717514124294,
-      "implied_prob_fair": 0.522911051212938,
+      "implied_prob_raw": 0.5405405405405405,
+      "implied_prob_fair": 0.5013477088948788,
       "source": "match:798084"
     }
   ]
