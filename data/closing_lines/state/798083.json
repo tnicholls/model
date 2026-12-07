@@ -7,7 +7,7 @@
   "team2": "Xipto Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-07T06:40:13.902657+00:00",
+  "captured_at": "2026-12-07T07:07:13.431233+00:00",
   "lines": [
     {
       "match_id": 798083,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Team Secret x BOOM",
       "team_tag": "TSB",
-      "decimal_odds": 1.94,
+      "decimal_odds": 1.93,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5154639175257733,
-      "implied_prob_fair": 0.4756756756756757,
+      "implied_prob_raw": 0.5181347150259068,
+      "implied_prob_fair": 0.4783783783783784,
       "source": "match:798083"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Xipto Esports",
       "team_tag": "XIP",
-      "decimal_odds": 1.76,
+      "decimal_odds": 1.77,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5681818181818182,
-      "implied_prob_fair": 0.5243243243243243,
+      "implied_prob_raw": 0.5649717514124294,
+      "implied_prob_fair": 0.5216216216216215,
       "source": "match:798083"
     },
     {
