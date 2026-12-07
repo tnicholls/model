@@ -7,7 +7,7 @@
   "team2": "Xipto Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-07T02:25:44.659876+00:00",
+  "captured_at": "2026-12-07T02:41:23.988017+00:00",
   "lines": [
     {
       "match_id": 798083,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Team Secret x BOOM",
       "team_tag": "TSB",
-      "decimal_odds": 1.61,
+      "decimal_odds": 1.62,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6211180124223602,
-      "implied_prob_fair": 0.5785340314136125,
+      "implied_prob_raw": 0.6172839506172839,
+      "implied_prob_fair": 0.5748031496062992,
       "source": "match:798083"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Xipto Esports",
       "team_tag": "XIP",
-      "decimal_odds": 2.21,
+      "decimal_odds": 2.19,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.45248868778280543,
-      "implied_prob_fair": 0.4214659685863874,
+      "implied_prob_raw": 0.4566210045662101,
+      "implied_prob_fair": 0.4251968503937008,
       "source": "match:798083"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Team Secret x BOOM",
       "team_tag": "TSB",
-      "decimal_odds": 1.56,
+      "decimal_odds": 1.6,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.641025641025641,
-      "implied_prob_fair": 0.5979381443298969,
+      "implied_prob_raw": 0.625,
+      "implied_prob_fair": 0.5833333333333334,
       "source": "match:798083"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Xipto Esports",
       "team_tag": "XIP",
-      "decimal_odds": 2.32,
+      "decimal_odds": 2.24,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4310344827586207,
-      "implied_prob_fair": 0.4020618556701031,
+      "implied_prob_raw": 0.4464285714285714,
+      "implied_prob_fair": 0.41666666666666663,
       "source": "match:798083"
     }
   ]
