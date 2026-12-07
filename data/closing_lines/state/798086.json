@@ -7,7 +7,7 @@
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-07T10:15:24.968040+00:00",
+  "captured_at": "2026-12-07T20:32:25.082839+00:00",
   "lines": [
     {
       "match_id": 798086,
@@ -20,7 +20,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.40322580645161293,
-      "implied_prob_fair": 0.37215189873417726,
+      "implied_prob_fair": 0.37373737373737376,
       "source": "match:798086"
     },
     {
@@ -30,11 +30,67 @@
       "stage": "pre-match",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 1.47,
+      "decimal_odds": 1.48,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6802721088435374,
-      "implied_prob_fair": 0.6278481012658228,
+      "implied_prob_raw": 0.6756756756756757,
+      "implied_prob_fair": 0.6262626262626262,
+      "source": "match:798086"
+    },
+    {
+      "match_id": 798086,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53590",
+      "stage": "pre-match",
+      "team": "Jade Lions",
+      "team_tag": "JADE",
+      "decimal_odds": 2.69,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3717472118959108,
+      "implied_prob_fair": 0.3422982885085575,
+      "source": "match:798086"
+    },
+    {
+      "match_id": 798086,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53590",
+      "stage": "pre-match",
+      "team": "Sharper Esports",
+      "team_tag": "SP",
+      "decimal_odds": 1.4,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7142857142857143,
+      "implied_prob_fair": 0.6577017114914425,
+      "source": "match:798086"
+    },
+    {
+      "match_id": 798086,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53602",
+      "stage": "pre-match",
+      "team": "Jade Lions",
+      "team_tag": "JADE",
+      "decimal_odds": 2.68,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3731343283582089,
+      "implied_prob_fair": 0.34951456310679613,
+      "source": "match:798086"
+    },
+    {
+      "match_id": 798086,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53602",
+      "stage": "pre-match",
+      "team": "Sharper Esports",
+      "team_tag": "SP",
+      "decimal_odds": 1.44,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6944444444444444,
+      "implied_prob_fair": 0.6504854368932039,
       "source": "match:798086"
     }
   ]
