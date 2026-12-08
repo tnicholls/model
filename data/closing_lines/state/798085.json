@@ -7,7 +7,7 @@
   "team2": "M&M",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-08T06:08:08.049847+00:00",
+  "captured_at": "2026-12-08T06:29:32.625819+00:00",
   "lines": [
     {
       "match_id": 798085,
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Fancy United Esports",
       "team_tag": "FCY",
-      "decimal_odds": 1.17,
+      "decimal_odds": 1.06,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8547008547008548,
-      "implied_prob_fair": 0.7825278810408923,
+      "implied_prob_raw": 0.9433962264150942,
+      "implied_prob_fair": 0.8634020618556701,
       "source": "match:798085"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "M&M",
       "team_tag": "MNM",
-      "decimal_odds": 4.21,
+      "decimal_odds": 6.7,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.23752969121140144,
-      "implied_prob_fair": 0.2174721189591078,
+      "implied_prob_raw": 0.14925373134328357,
+      "implied_prob_fair": 0.1365979381443299,
       "source": "match:798085"
     },
     {
