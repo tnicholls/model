@@ -7,7 +7,7 @@
   "team2": "M&M",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-08T04:46:15.973119+00:00",
+  "captured_at": "2026-12-08T06:08:08.049847+00:00",
   "lines": [
     {
       "match_id": 798085,
@@ -41,28 +41,28 @@
       "match_id": 798085,
       "bookmaker": "thunderpick",
       "bet_url": "/rr/bet/53589",
-      "stage": "pre-match",
+      "stage": "live",
       "team": "Fancy United Esports",
       "team_tag": "FCY",
-      "decimal_odds": 1.32,
+      "decimal_odds": 1.17,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7575757575757576,
-      "implied_prob_fair": 0.7006802721088435,
+      "implied_prob_raw": 0.8547008547008548,
+      "implied_prob_fair": 0.7825278810408923,
       "source": "match:798085"
     },
     {
       "match_id": 798085,
       "bookmaker": "thunderpick",
       "bet_url": "/rr/bet/53589",
-      "stage": "pre-match",
+      "stage": "live",
       "team": "M&M",
       "team_tag": "MNM",
-      "decimal_odds": 3.09,
+      "decimal_odds": 4.21,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3236245954692557,
-      "implied_prob_fair": 0.2993197278911565,
+      "implied_prob_raw": 0.23752969121140144,
+      "implied_prob_fair": 0.2174721189591078,
       "source": "match:798085"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "Fancy United Esports",
       "team_tag": "FCY",
-      "decimal_odds": 1.33,
+      "decimal_odds": 1.3,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7518796992481203,
-      "implied_prob_fair": 0.703125,
+      "implied_prob_raw": 0.7692307692307692,
+      "implied_prob_fair": 0.7204301075268817,
       "source": "match:798085"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "M&M",
       "team_tag": "MNM",
-      "decimal_odds": 3.15,
+      "decimal_odds": 3.35,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.31746031746031744,
-      "implied_prob_fair": 0.296875,
+      "implied_prob_raw": 0.29850746268656714,
+      "implied_prob_fair": 0.27956989247311825,
       "source": "match:798085"
     }
   ]
