@@ -1,0 +1,41 @@
+{
+  "match_id": 797973,
+  "match_url": "/797973/all-gamers-vs-team-vitality-radiant-international-invitational-2026-main-event-sf",
+  "date_display": "Fri, December 11, 2026",
+  "time_display": "11:00 AM",
+  "team1": "All Gamers",
+  "team2": "Team Vitality",
+  "event_name": "Radiant International Invitational 2026",
+  "series": "Main Event\u2013Semifinals",
+  "captured_at": "2026-12-08T23:21:58.228206+00:00",
+  "lines": [
+    {
+      "match_id": 797973,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53632",
+      "stage": "pre-match",
+      "team": "All Gamers",
+      "team_tag": "AG",
+      "decimal_odds": 3.58,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.27932960893854747,
+      "implied_prob_fair": 0.2572614107883817,
+      "source": "match:797973"
+    },
+    {
+      "match_id": 797973,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53632",
+      "stage": "pre-match",
+      "team": "Team Vitality",
+      "team_tag": "VIT",
+      "decimal_odds": 1.24,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8064516129032259,
+      "implied_prob_fair": 0.7427385892116183,
+      "source": "match:797973"
+    }
+  ]
+}
