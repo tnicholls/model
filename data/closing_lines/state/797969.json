@@ -2,12 +2,12 @@
   "match_id": 797969,
   "match_url": "/797969/trace-esports-vs-jd-gaming-radiant-international-invitational-2026-main-event-r3",
   "date_display": "Tue, December 8, 2026",
-  "time_display": "12:00 PM",
+  "time_display": "1:00 PM",
   "team1": "Trace Esports",
   "team2": "JD Gaming",
   "event_name": "Radiant International Invitational 2026",
   "series": "Main Event\u2013Round 3",
-  "captured_at": "2026-12-08T09:13:57.432284+00:00",
+  "captured_at": "2026-12-08T09:29:44.945688+00:00",
   "lines": [
     {
       "match_id": 797969,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Trace Esports",
       "team_tag": "TE",
-      "decimal_odds": 1.66,
+      "decimal_odds": 1.65,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6024096385542169,
-      "implied_prob_fair": 0.5561497326203209,
+      "implied_prob_raw": 0.6060606060606061,
+      "implied_prob_fair": 0.5611702127659575,
       "source": "match:797969"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "JD Gaming",
       "team_tag": "JDG",
-      "decimal_odds": 2.08,
+      "decimal_odds": 2.11,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4807692307692307,
-      "implied_prob_fair": 0.4438502673796791,
+      "implied_prob_raw": 0.47393364928909953,
+      "implied_prob_fair": 0.4388297872340426,
       "source": "match:797969"
     },
     {
