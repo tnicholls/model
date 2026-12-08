@@ -7,7 +7,7 @@
   "team2": "JD Gaming",
   "event_name": "Radiant International Invitational 2026",
   "series": "Main Event\u2013Round 3",
-  "captured_at": "2026-12-08T10:01:23.597452+00:00",
+  "captured_at": "2026-12-08T10:17:09.314666+00:00",
   "lines": [
     {
       "match_id": 797971,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Team Vitality",
       "team_tag": "VIT",
-      "decimal_odds": 1.25,
+      "decimal_odds": 1.19,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8,
-      "implied_prob_fair": 0.7390396659707724,
+      "implied_prob_raw": 0.8403361344537815,
+      "implied_prob_fair": 0.775047258979206,
       "source": "match:797971"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "JD Gaming",
       "team_tag": "JDG",
-      "decimal_odds": 3.54,
+      "decimal_odds": 4.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2824858757062147,
-      "implied_prob_fair": 0.2609603340292275,
+      "implied_prob_raw": 0.24390243902439027,
+      "implied_prob_fair": 0.22495274102079393,
       "source": "match:797971"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Team Vitality",
       "team_tag": "VIT",
-      "decimal_odds": 1.27,
+      "decimal_odds": 1.19,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7874015748031495,
-      "implied_prob_fair": 0.7365145228215767,
+      "implied_prob_raw": 0.8403361344537815,
+      "implied_prob_fair": 0.7871198568872988,
       "source": "match:797971"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "JD Gaming",
       "team_tag": "JDG",
-      "decimal_odds": 3.55,
+      "decimal_odds": 4.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.28169014084507044,
-      "implied_prob_fair": 0.26348547717842324,
+      "implied_prob_raw": 0.22727272727272727,
+      "implied_prob_fair": 0.21288014311270126,
       "source": "match:797971"
     }
   ]

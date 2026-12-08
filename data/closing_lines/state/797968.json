@@ -7,7 +7,7 @@
   "team2": "Gen.G",
   "event_name": "Radiant International Invitational 2026",
   "series": "Main Event\u2013Round 3",
-  "captured_at": "2026-12-08T10:01:17.391805+00:00",
+  "captured_at": "2026-12-08T10:17:03.183530+00:00",
   "lines": [
     {
       "match_id": 797968,
@@ -20,7 +20,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.06666666666666667,
-      "implied_prob_fair": 0.06308557151780138,
+      "implied_prob_fair": 0.0625,
       "source": "match:797968"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Gen.G",
       "team_tag": "GEN",
-      "decimal_odds": 1.01,
+      "decimal_odds": 1.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9900990099009901,
-      "implied_prob_fair": 0.9369144284821986,
+      "implied_prob_raw": 1.0,
+      "implied_prob_fair": 0.9375,
       "source": "match:797968"
     },
     {
