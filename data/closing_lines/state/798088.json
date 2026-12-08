@@ -1,0 +1,41 @@
+{
+  "match_id": 798088,
+  "match_url": "/798088/fancy-united-esports-vs-jade-lions-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubsf",
+  "date_display": "Wed, December 9, 2026",
+  "time_display": "8:00 AM",
+  "team1": "Fancy United Esports",
+  "team2": "Jade Lions",
+  "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
+  "series": "Main Event\u2013Upper Semifinals",
+  "captured_at": "2026-12-08T18:26:03.877697+00:00",
+  "lines": [
+    {
+      "match_id": 798088,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53628",
+      "stage": "pre-match",
+      "team": "Fancy United Esports",
+      "team_tag": "FCY",
+      "decimal_odds": 1.64,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6097560975609756,
+      "implied_prob_fair": 0.5706806282722513,
+      "source": "match:798088"
+    },
+    {
+      "match_id": 798088,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53628",
+      "stage": "pre-match",
+      "team": "Jade Lions",
+      "team_tag": "JADE",
+      "decimal_odds": 2.18,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4587155963302752,
+      "implied_prob_fair": 0.42931937172774864,
+      "source": "match:798088"
+    }
+  ]
+}
