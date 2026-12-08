@@ -7,7 +7,7 @@
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-07T23:48:52.398511+00:00",
+  "captured_at": "2026-12-08T03:22:51.181547+00:00",
   "lines": [
     {
       "match_id": 798086,
@@ -39,8 +39,8 @@
     },
     {
       "match_id": 798086,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53590",
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53602",
       "stage": "pre-match",
       "team": "Jade Lions",
       "team_tag": "JADE",
@@ -48,35 +48,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.37037037037037035,
-      "implied_prob_fair": 0.3414634146341463,
-      "source": "match:798086"
-    },
-    {
-      "match_id": 798086,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53590",
-      "stage": "pre-match",
-      "team": "Sharper Esports",
-      "team_tag": "SP",
-      "decimal_odds": 1.4,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6585365853658537,
-      "source": "match:798086"
-    },
-    {
-      "match_id": 798086,
-      "bookmaker": "rainbet",
-      "bet_url": "/rr/bet/53602",
-      "stage": "pre-match",
-      "team": "Jade Lions",
-      "team_tag": "JADE",
-      "decimal_odds": 2.68,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.3731343283582089,
-      "implied_prob_fair": 0.34951456310679613,
+      "implied_prob_fair": 0.3462469733656174,
       "source": "match:798086"
     },
     {
@@ -86,11 +58,11 @@
       "stage": "pre-match",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 1.44,
+      "decimal_odds": 1.43,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6944444444444444,
-      "implied_prob_fair": 0.6504854368932039,
+      "implied_prob_raw": 0.6993006993006994,
+      "implied_prob_fair": 0.6537530266343825,
       "source": "match:798086"
     }
   ]
