@@ -1,0 +1,41 @@
+{
+  "match_id": 797970,
+  "match_url": "/797970/team-vitality-vs-jd-gaming-radiant-international-invitational-2026-main-event-r3",
+  "date_display": "Tue, December 8, 2026",
+  "time_display": "1:00 PM",
+  "team1": "Team Vitality",
+  "team2": "JD Gaming",
+  "event_name": "Radiant International Invitational 2026",
+  "series": "Main Event\u2013Round 3",
+  "captured_at": "2026-12-08T08:42:26.101754+00:00",
+  "lines": [
+    {
+      "match_id": 797970,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53615",
+      "stage": "pre-match",
+      "team": "Team Vitality",
+      "team_tag": "VIT",
+      "decimal_odds": 1.15,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8695652173913044,
+      "implied_prob_fair": 0.7975352112676056,
+      "source": "match:797970"
+    },
+    {
+      "match_id": 797970,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53615",
+      "stage": "pre-match",
+      "team": "JD Gaming",
+      "team_tag": "JDG",
+      "decimal_odds": 4.53,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.22075055187637968,
+      "implied_prob_fair": 0.20246478873239435,
+      "source": "match:797970"
+    }
+  ]
+}

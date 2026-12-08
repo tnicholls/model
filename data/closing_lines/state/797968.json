@@ -1,0 +1,41 @@
+{
+  "match_id": 797968,
+  "match_url": "/797968/trace-esports-vs-gen-g-radiant-international-invitational-2026-main-event-r3",
+  "date_display": "Tue, December 8, 2026",
+  "time_display": "11:00 AM",
+  "team1": "Trace Esports",
+  "team2": "Gen.G",
+  "event_name": "Radiant International Invitational 2026",
+  "series": "Main Event\u2013Round 3",
+  "captured_at": "2026-12-08T08:42:21.479676+00:00",
+  "lines": [
+    {
+      "match_id": 797968,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53613",
+      "stage": "pre-match",
+      "team": "Trace Esports",
+      "team_tag": "TE",
+      "decimal_odds": 3.01,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.33222591362126247,
+      "implied_prob_fair": 0.30645161290322587,
+      "source": "match:797968"
+    },
+    {
+      "match_id": 797968,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53613",
+      "stage": "pre-match",
+      "team": "Gen.G",
+      "team_tag": "GEN",
+      "decimal_odds": 1.33,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7518796992481203,
+      "implied_prob_fair": 0.6935483870967742,
+      "source": "match:797968"
+    }
+  ]
+}

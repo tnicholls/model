@@ -2,12 +2,12 @@
   "match_id": 798086,
   "match_url": "/798086/jade-lions-vs-sharper-esports-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf",
   "date_display": "Tue, December 8, 2026",
-  "time_display": "11:00 AM",
+  "time_display": "11:10 AM",
   "team1": "Jade Lions",
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Quarterfinals",
-  "captured_at": "2026-12-08T08:26:34.435438+00:00",
+  "captured_at": "2026-12-08T08:42:23.067097+00:00",
   "lines": [
     {
       "match_id": 798086,
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Jade Lions",
       "team_tag": "JADE",
-      "decimal_odds": 2.89,
+      "decimal_odds": 2.82,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3460207612456747,
-      "implied_prob_fair": 0.31839622641509435,
+      "implied_prob_raw": 0.3546099290780142,
+      "implied_prob_fair": 0.3269689737470167,
       "source": "match:798086"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 1.35,
+      "decimal_odds": 1.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7407407407407407,
-      "implied_prob_fair": 0.6816037735849056,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6730310262529833,
       "source": "match:798086"
     },
     {
