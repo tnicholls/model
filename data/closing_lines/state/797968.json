@@ -7,7 +7,7 @@
   "team2": "Gen.G",
   "event_name": "Radiant International Invitational 2026",
   "series": "Main Event\u2013Round 3",
-  "captured_at": "2026-12-08T09:45:28.423692+00:00",
+  "captured_at": "2026-12-08T10:01:17.391805+00:00",
   "lines": [
     {
       "match_id": 797968,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Trace Esports",
       "team_tag": "TE",
-      "decimal_odds": 4.76,
+      "decimal_odds": 15.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.21008403361344538,
-      "implied_prob_fair": 0.19322033898305085,
+      "implied_prob_raw": 0.06666666666666667,
+      "implied_prob_fair": 0.06308557151780138,
       "source": "match:797968"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Gen.G",
       "team_tag": "GEN",
-      "decimal_odds": 1.14,
+      "decimal_odds": 1.01,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8771929824561404,
-      "implied_prob_fair": 0.8067796610169492,
+      "implied_prob_raw": 0.9900990099009901,
+      "implied_prob_fair": 0.9369144284821986,
       "source": "match:797968"
     },
     {
