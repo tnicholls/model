@@ -7,7 +7,7 @@
   "team2": "Jade Lions",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Semifinals",
-  "captured_at": "2026-12-09T08:10:22.625206+00:00",
+  "captured_at": "2026-12-09T08:26:00.105858+00:00",
   "lines": [
     {
       "match_id": 798088,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Fancy United Esports",
       "team_tag": "FCY",
-      "decimal_odds": 3.67,
+      "decimal_odds": 1.61,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2724795640326976,
-      "implied_prob_fair": 0.25254582484725047,
+      "implied_prob_raw": 0.6211180124223602,
+      "implied_prob_fair": 0.575197889182058,
       "source": "match:798088"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Jade Lions",
       "team_tag": "JADE",
-      "decimal_odds": 1.24,
+      "decimal_odds": 2.18,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8064516129032259,
-      "implied_prob_fair": 0.7474541751527494,
+      "implied_prob_raw": 0.4587155963302752,
+      "implied_prob_fair": 0.42480211081794195,
       "source": "match:798088"
     },
     {
