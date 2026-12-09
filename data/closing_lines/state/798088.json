@@ -7,7 +7,7 @@
   "team2": "Jade Lions",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Semifinals",
-  "captured_at": "2026-12-09T05:18:27.900771+00:00",
+  "captured_at": "2026-12-09T05:34:03.812495+00:00",
   "lines": [
     {
       "match_id": 798088,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Fancy United Esports",
       "team_tag": "FCY",
-      "decimal_odds": 1.79,
+      "decimal_odds": 1.8,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5586592178770949,
-      "implied_prob_fair": 0.5175202156334231,
+      "implied_prob_raw": 0.5555555555555556,
+      "implied_prob_fair": 0.5148247978436657,
       "source": "match:798088"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Jade Lions",
       "team_tag": "JADE",
-      "decimal_odds": 1.92,
+      "decimal_odds": 1.91,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5208333333333334,
-      "implied_prob_fair": 0.48247978436657685,
+      "implied_prob_raw": 0.5235602094240838,
+      "implied_prob_fair": 0.4851752021563342,
       "source": "match:798088"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Fancy United Esports",
       "team_tag": "FCY",
-      "decimal_odds": 1.64,
+      "decimal_odds": 1.67,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6097560975609756,
-      "implied_prob_fair": 0.5706806282722513,
+      "implied_prob_raw": 0.5988023952095809,
+      "implied_prob_fair": 0.5593667546174144,
       "source": "match:798088"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Jade Lions",
       "team_tag": "JADE",
-      "decimal_odds": 2.18,
+      "decimal_odds": 2.12,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4587155963302752,
-      "implied_prob_fair": 0.42931937172774864,
+      "implied_prob_raw": 0.4716981132075471,
+      "implied_prob_fair": 0.44063324538258575,
       "source": "match:798088"
     }
   ]

@@ -7,7 +7,7 @@
   "team2": "GODX",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Lower Round 1",
-  "captured_at": "2026-12-09T05:18:29.477819+00:00",
+  "captured_at": "2026-12-09T05:34:05.390034+00:00",
   "lines": [
     {
       "match_id": 798091,
@@ -39,44 +39,16 @@
     },
     {
       "match_id": 798091,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53610",
-      "stage": "pre-match",
-      "team": "Team Secret x BOOM",
-      "team_tag": "TSB",
-      "decimal_odds": 1.58,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.6329113924050632,
-      "implied_prob_fair": 0.5831134564643798,
-      "source": "match:798091"
-    },
-    {
-      "match_id": 798091,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53610",
-      "stage": "pre-match",
-      "team": "GODX",
-      "team_tag": "GODX",
-      "decimal_odds": 2.21,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.45248868778280543,
-      "implied_prob_fair": 0.41688654353562005,
-      "source": "match:798091"
-    },
-    {
-      "match_id": 798091,
       "bookmaker": "rainbet",
       "bet_url": "/rr/bet/53638",
       "stage": "pre-match",
       "team": "Team Secret x BOOM",
       "team_tag": "TSB",
-      "decimal_odds": 1.66,
+      "decimal_odds": 1.63,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6024096385542169,
-      "implied_prob_fair": 0.5631578947368422,
+      "implied_prob_raw": 0.6134969325153374,
+      "implied_prob_fair": 0.5744125326370757,
       "source": "match:798091"
     },
     {
@@ -86,11 +58,11 @@
       "stage": "pre-match",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 2.14,
+      "decimal_odds": 2.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4672897196261682,
-      "implied_prob_fair": 0.4368421052631579,
+      "implied_prob_raw": 0.45454545454545453,
+      "implied_prob_fair": 0.42558746736292424,
       "source": "match:798091"
     }
   ]
