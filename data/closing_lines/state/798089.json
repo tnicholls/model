@@ -1,0 +1,41 @@
+{
+  "match_id": 798089,
+  "match_url": "/798089/xipto-esports-vs-fancy-united-esports-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubf",
+  "date_display": "Fri, December 11, 2026",
+  "time_display": "10:00 AM",
+  "team1": "Xipto Esports",
+  "team2": "Fancy United Esports",
+  "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
+  "series": "Main Event\u2013Upper Final",
+  "captured_at": "2026-12-09T11:16:38.667791+00:00",
+  "lines": [
+    {
+      "match_id": 798089,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53640",
+      "stage": "pre-match",
+      "team": "Xipto Esports",
+      "team_tag": "XIP",
+      "decimal_odds": 2.29,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4366812227074236,
+      "implied_prob_fair": 0.4005235602094241,
+      "source": "match:798089"
+    },
+    {
+      "match_id": 798089,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53640",
+      "stage": "pre-match",
+      "team": "Fancy United Esports",
+      "team_tag": "FCY",
+      "decimal_odds": 1.53,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6535947712418301,
+      "implied_prob_fair": 0.5994764397905759,
+      "source": "match:798089"
+    }
+  ]
+}
