@@ -7,7 +7,7 @@
   "team2": "QT DIG\u221e",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Final",
-  "captured_at": "2026-12-09T15:06:30.807727+00:00",
+  "captured_at": "2026-12-09T15:57:25.503671+00:00",
   "lines": [
     {
       "match_id": 795965,
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "Murash Gaming",
       "team_tag": "MRG",
-      "decimal_odds": 1.85,
+      "decimal_odds": 1.84,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5405405405405405,
-      "implied_prob_fair": 0.5053475935828876,
+      "implied_prob_raw": 0.5434782608695652,
+      "implied_prob_fair": 0.5080213903743315,
       "source": "match:795965"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "QT DIG\u221e",
       "team_tag": "QTD",
-      "decimal_odds": 1.89,
+      "decimal_odds": 1.9,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5291005291005292,
-      "implied_prob_fair": 0.4946524064171124,
+      "implied_prob_raw": 0.5263157894736842,
+      "implied_prob_fair": 0.4919786096256684,
       "source": "match:795965"
     }
   ]

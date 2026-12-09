@@ -7,7 +7,7 @@
   "team2": "Trace Esports",
   "event_name": "Radiant International Invitational 2026",
   "series": "Main Event\u2013Semifinals",
-  "captured_at": "2026-12-09T15:06:27.559488+00:00",
+  "captured_at": "2026-12-09T15:57:22.254695+00:00",
   "lines": [
     {
       "match_id": 797972,
@@ -20,7 +20,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.9615384615384615,
-      "implied_prob_fair": 0.883668903803132,
+      "implied_prob_fair": 0.886214442013129,
       "source": "match:797972"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Trace Esports",
       "team_tag": "TE",
-      "decimal_odds": 7.9,
+      "decimal_odds": 8.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.12658227848101264,
-      "implied_prob_fair": 0.116331096196868,
+      "implied_prob_raw": 0.1234567901234568,
+      "implied_prob_fair": 0.1137855579868709,
       "source": "match:797972"
     },
     {
