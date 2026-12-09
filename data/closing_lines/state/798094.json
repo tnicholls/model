@@ -1,0 +1,41 @@
+{
+  "match_id": 798094,
+  "match_url": "/798094/oasis-gaming-vs-sharper-esports-vct-2027-pacific-kickoff-sea-qualifier-playoffs-lr2",
+  "date_display": "Thu, December 10, 2026",
+  "time_display": "12:00 PM",
+  "team1": "Oasis Gaming",
+  "team2": "Sharper Esports",
+  "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
+  "series": "Main Event\u2013Lower Round 2",
+  "captured_at": "2026-12-09T14:35:07.120254+00:00",
+  "lines": [
+    {
+      "match_id": 798094,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53644",
+      "stage": "pre-match",
+      "team": "Oasis Gaming",
+      "team_tag": "OAS",
+      "decimal_odds": 2.67,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.37453183520599254,
+      "implied_prob_fair": 0.34398034398034394,
+      "source": "match:798094"
+    },
+    {
+      "match_id": 798094,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53644",
+      "stage": "pre-match",
+      "team": "Sharper Esports",
+      "team_tag": "SP",
+      "decimal_odds": 1.4,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7142857142857143,
+      "implied_prob_fair": 0.656019656019656,
+      "source": "match:798094"
+    }
+  ]
+}
