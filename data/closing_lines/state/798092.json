@@ -7,7 +7,7 @@
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Lower Round 1",
-  "captured_at": "2026-12-09T12:28:17.798814+00:00",
+  "captured_at": "2026-12-09T12:44:00.527218+00:00",
   "lines": [
     {
       "match_id": 798092,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "M&M",
       "team_tag": "MNM",
-      "decimal_odds": 9.4,
+      "decimal_odds": 6.5,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.10638297872340426,
-      "implied_prob_fair": 0.0978886756238004,
+      "implied_prob_raw": 0.15384615384615385,
+      "implied_prob_fair": 0.14134742404227213,
       "source": "match:798092"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 1.02,
+      "decimal_odds": 1.07,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9803921568627451,
-      "implied_prob_fair": 0.9021113243761997,
+      "implied_prob_raw": 0.9345794392523364,
+      "implied_prob_fair": 0.8586525759577278,
       "source": "match:798092"
     },
     {
