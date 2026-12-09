@@ -7,7 +7,7 @@
   "team2": "Trace Esports",
   "event_name": "Radiant International Invitational 2026",
   "series": "Main Event\u2013Semifinals",
-  "captured_at": "2026-12-09T05:02:48.909228+00:00",
+  "captured_at": "2026-12-09T05:18:34.261657+00:00",
   "lines": [
     {
       "match_id": 797972,
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "LEVIAT\u00c1N",
       "team_tag": "LEV",
-      "decimal_odds": 1.07,
+      "decimal_odds": 1.06,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9345794392523364,
-      "implied_prob_fair": 0.8640406607369758,
+      "implied_prob_raw": 0.9433962264150942,
+      "implied_prob_fair": 0.8803611738148983,
       "source": "match:797972"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Trace Esports",
       "team_tag": "TE",
-      "decimal_odds": 6.8,
+      "decimal_odds": 7.8,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.14705882352941177,
-      "implied_prob_fair": 0.13595933926302414,
+      "implied_prob_raw": 0.12820512820512822,
+      "implied_prob_fair": 0.11963882618510159,
       "source": "match:797972"
     }
   ]
