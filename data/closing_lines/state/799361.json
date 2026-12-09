@@ -1,0 +1,41 @@
+{
+  "match_id": 799361,
+  "match_url": "/799361/loud-vs-100-thieves-red-bull-home-ground-2026-d1",
+  "date_display": "Fri, December 11, 2026",
+  "time_display": "2:00 AM",
+  "team1": "LOUD",
+  "team2": "100 Thieves",
+  "event_name": "Red Bull Home Ground 2026",
+  "series": "Main Event\u2013Day 1",
+  "captured_at": "2026-12-09T23:02:18.106445+00:00",
+  "lines": [
+    {
+      "match_id": 799361,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53652",
+      "stage": "pre-match",
+      "team": "LOUD",
+      "team_tag": "LOUD",
+      "decimal_odds": 2.77,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.36101083032490977,
+      "implied_prob_fair": 0.33573141486810554,
+      "source": "match:799361"
+    },
+    {
+      "match_id": 799361,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53652",
+      "stage": "pre-match",
+      "team": "100 Thieves",
+      "team_tag": "100T",
+      "decimal_odds": 1.4,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7142857142857143,
+      "implied_prob_fair": 0.6642685851318946,
+      "source": "match:799361"
+    }
+  ]
+}

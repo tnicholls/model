@@ -1,0 +1,41 @@
+{
+  "match_id": 799353,
+  "match_url": "/799353/yfp-vs-g2-esports-red-bull-home-ground-2026-d1",
+  "date_display": "Thu, December 10, 2026",
+  "time_display": "8:00 PM",
+  "team1": "YFP",
+  "team2": "G2 Esports",
+  "event_name": "Red Bull Home Ground 2026",
+  "series": "Main Event\u2013Day 1",
+  "captured_at": "2026-12-09T23:02:06.738827+00:00",
+  "lines": [
+    {
+      "match_id": 799353,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53649",
+      "stage": "pre-match",
+      "team": "YFP",
+      "team_tag": "YFP",
+      "decimal_odds": 3.32,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.30120481927710846,
+      "implied_prob_fair": 0.279826464208243,
+      "source": "match:799353"
+    },
+    {
+      "match_id": 799353,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53649",
+      "stage": "pre-match",
+      "team": "G2 Esports",
+      "team_tag": "G2",
+      "decimal_odds": 1.29,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7751937984496123,
+      "implied_prob_fair": 0.720173535791757,
+      "source": "match:799353"
+    }
+  ]
+}

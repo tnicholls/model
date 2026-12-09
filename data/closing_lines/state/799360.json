@@ -1,0 +1,41 @@
+{
+  "match_id": 799360,
+  "match_url": "/799360/zeta-division-vs-sentinels-red-bull-home-ground-2026-d1",
+  "date_display": "Thu, December 10, 2026",
+  "time_display": "11:00 PM",
+  "team1": "ZETA DIVISION",
+  "team2": "Sentinels",
+  "event_name": "Red Bull Home Ground 2026",
+  "series": "Main Event\u2013Day 1",
+  "captured_at": "2026-12-09T23:02:13.128905+00:00",
+  "lines": [
+    {
+      "match_id": 799360,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53651",
+      "stage": "pre-match",
+      "team": "ZETA DIVISION",
+      "team_tag": "ZETA",
+      "decimal_odds": 2.6,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3846153846153846,
+      "implied_prob_fair": 0.3564356435643564,
+      "source": "match:799360"
+    },
+    {
+      "match_id": 799360,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53651",
+      "stage": "pre-match",
+      "team": "Sentinels",
+      "team_tag": "SEN",
+      "decimal_odds": 1.44,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6944444444444444,
+      "implied_prob_fair": 0.6435643564356436,
+      "source": "match:799360"
+    }
+  ]
+}
