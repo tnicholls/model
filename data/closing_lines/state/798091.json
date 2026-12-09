@@ -7,7 +7,7 @@
   "team2": "GODX",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Lower Round 1",
-  "captured_at": "2026-12-09T08:57:16.648667+00:00",
+  "captured_at": "2026-12-09T09:12:51.586906+00:00",
   "lines": [
     {
       "match_id": 798091,
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Team Secret x BOOM",
       "team_tag": "TSB",
-      "decimal_odds": 1.61,
+      "decimal_odds": 1.58,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6211180124223602,
-      "implied_prob_fair": 0.574074074074074,
+      "implied_prob_raw": 0.6329113924050632,
+      "implied_prob_fair": 0.5853018372703411,
       "source": "match:798091"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 2.17,
+      "decimal_odds": 2.23,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4608294930875576,
-      "implied_prob_fair": 0.42592592592592593,
+      "implied_prob_raw": 0.4484304932735426,
+      "implied_prob_fair": 0.4146981627296588,
       "source": "match:798091"
     },
     {
