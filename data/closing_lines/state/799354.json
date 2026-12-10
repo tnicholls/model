@@ -7,7 +7,7 @@
   "team2": "FNATIC",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-10T21:34:36.023149+00:00",
+  "captured_at": "2026-12-10T21:50:44.844584+00:00",
   "lines": [
     {
       "match_id": 799354,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 3.25,
+      "decimal_odds": 2.01,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3076923076923077,
-      "implied_prob_fair": 0.28728070175438597,
+      "implied_prob_raw": 0.49751243781094534,
+      "implied_prob_fair": 0.4654255319148936,
       "source": "match:799354"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "live",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.31,
+      "decimal_odds": 1.75,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7633587786259541,
-      "implied_prob_fair": 0.712719298245614,
+      "implied_prob_raw": 0.5714285714285714,
+      "implied_prob_fair": 0.5345744680851062,
+      "source": "match:799354"
+    },
+    {
+      "match_id": 799354,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53650",
+      "stage": "live",
+      "team": "ENVY",
+      "team_tag": "ENVY",
+      "decimal_odds": 1.85,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5405405405405405,
+      "implied_prob_fair": 0.5053475935828876,
+      "source": "match:799354"
+    },
+    {
+      "match_id": 799354,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53650",
+      "stage": "live",
+      "team": "FNATIC",
+      "team_tag": "FNC",
+      "decimal_odds": 1.89,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5291005291005292,
+      "implied_prob_fair": 0.4946524064171124,
       "source": "match:799354"
     },
     {
