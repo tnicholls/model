@@ -7,7 +7,7 @@
   "team2": "ZETA DIVISION",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-10T04:07:23.214720+00:00",
+  "captured_at": "2026-12-10T09:39:15.346556+00:00",
   "lines": [
     {
       "match_id": 799362,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 1.73,
+      "decimal_odds": 1.75,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5780346820809249,
-      "implied_prob_fair": 0.5361930294906166,
+      "implied_prob_raw": 0.5714285714285714,
+      "implied_prob_fair": 0.5320855614973262,
       "source": "match:799362"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "pre-match",
       "team": "ZETA DIVISION",
       "team_tag": "ZETA",
-      "decimal_odds": 2.0,
+      "decimal_odds": 1.99,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5,
-      "implied_prob_fair": 0.4638069705093834,
+      "implied_prob_raw": 0.5025125628140703,
+      "implied_prob_fair": 0.4679144385026738,
+      "source": "match:799362"
+    },
+    {
+      "match_id": 799362,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53677",
+      "stage": "pre-match",
+      "team": "Shopify Rebellion Black",
+      "team_tag": "SRB",
+      "decimal_odds": 1.87,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.53475935828877,
+      "implied_prob_fair": 0.5,
+      "source": "match:799362"
+    },
+    {
+      "match_id": 799362,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53677",
+      "stage": "pre-match",
+      "team": "ZETA DIVISION",
+      "team_tag": "ZETA",
+      "decimal_odds": 1.87,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.53475935828877,
+      "implied_prob_fair": 0.5,
       "source": "match:799362"
     }
   ]
