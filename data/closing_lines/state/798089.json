@@ -7,7 +7,7 @@
   "team2": "Fancy United Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Final",
-  "captured_at": "2026-12-10T17:48:33.932026+00:00",
+  "captured_at": "2026-12-10T18:04:46.524856+00:00",
   "lines": [
     {
       "match_id": 798089,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.5714285714285714,
       "implied_prob_fair": 0.527027027027027,
+      "source": "match:798089"
+    },
+    {
+      "match_id": 798089,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53640",
+      "stage": "pre-match",
+      "team": "Xipto Esports",
+      "team_tag": "XIP",
+      "decimal_odds": 1.82,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5494505494505494,
+      "implied_prob_fair": 0.5094339622641508,
+      "source": "match:798089"
+    },
+    {
+      "match_id": 798089,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53640",
+      "stage": "pre-match",
+      "team": "Fancy United Esports",
+      "team_tag": "FCY",
+      "decimal_odds": 1.89,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5291005291005292,
+      "implied_prob_fair": 0.4905660377358491,
       "source": "match:798089"
     }
   ]

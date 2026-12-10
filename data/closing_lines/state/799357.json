@@ -7,7 +7,7 @@
   "team2": "T1",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-10T17:48:27.115256+00:00",
+  "captured_at": "2026-12-10T18:04:40.402744+00:00",
   "lines": [
     {
       "match_id": 799357,
@@ -35,34 +35,6 @@
       "payout": null,
       "implied_prob_raw": 0.7092198581560284,
       "implied_prob_fair": 0.6618705035971223,
-      "source": "match:799357"
-    },
-    {
-      "match_id": 799357,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53655",
-      "stage": "pre-match",
-      "team": "ENVY",
-      "team_tag": "ENVY",
-      "decimal_odds": 2.75,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.36363636363636365,
-      "implied_prob_fair": 0.3405275779376499,
-      "source": "match:799357"
-    },
-    {
-      "match_id": 799357,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53655",
-      "stage": "pre-match",
-      "team": "T1",
-      "team_tag": "T1",
-      "decimal_odds": 1.42,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.7042253521126761,
-      "implied_prob_fair": 0.6594724220623501,
       "source": "match:799357"
     },
     {

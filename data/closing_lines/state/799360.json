@@ -7,7 +7,7 @@
   "team2": "Sentinels",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-10T17:48:20.822620+00:00",
+  "captured_at": "2026-12-10T18:04:34.242034+00:00",
   "lines": [
     {
       "match_id": 799360,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "ZETA DIVISION",
       "team_tag": "ZETA",
-      "decimal_odds": 2.76,
+      "decimal_odds": 3.27,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3623188405797102,
-      "implied_prob_fair": 0.33812949640287776,
+      "implied_prob_raw": 0.3058103975535168,
+      "implied_prob_fair": 0.28602620087336245,
       "source": "match:799360"
     },
     {
@@ -30,39 +30,11 @@
       "stage": "pre-match",
       "team": "Sentinels",
       "team_tag": "SEN",
-      "decimal_odds": 1.41,
+      "decimal_odds": 1.31,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7092198581560284,
-      "implied_prob_fair": 0.6618705035971223,
-      "source": "match:799360"
-    },
-    {
-      "match_id": 799360,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53651",
-      "stage": "pre-match",
-      "team": "ZETA DIVISION",
-      "team_tag": "ZETA",
-      "decimal_odds": 2.81,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.35587188612099646,
-      "implied_prob_fair": 0.33095238095238094,
-      "source": "match:799360"
-    },
-    {
-      "match_id": 799360,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53651",
-      "stage": "pre-match",
-      "team": "Sentinels",
-      "team_tag": "SEN",
-      "decimal_odds": 1.39,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.7194244604316548,
-      "implied_prob_fair": 0.669047619047619,
+      "implied_prob_raw": 0.7633587786259541,
+      "implied_prob_fair": 0.7139737991266375,
       "source": "match:799360"
     },
     {
