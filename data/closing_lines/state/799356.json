@@ -7,7 +7,7 @@
   "team2": "FNATIC",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-10T17:14:14.967972+00:00",
+  "captured_at": "2026-12-10T17:31:35.801329+00:00",
   "lines": [
     {
       "match_id": 799356,
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 3.39,
+      "decimal_odds": 3.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2949852507374631,
-      "implied_prob_fair": 0.2740899357601713,
+      "implied_prob_raw": 0.29673590504451036,
+      "implied_prob_fair": 0.276824034334764,
       "source": "match:799356"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.28,
+      "decimal_odds": 1.29,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.78125,
-      "implied_prob_fair": 0.7259100642398287,
+      "implied_prob_raw": 0.7751937984496123,
+      "implied_prob_fair": 0.7231759656652361,
       "source": "match:799356"
     },
     {
