@@ -7,34 +7,34 @@
   "team2": "G2 Esports",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-10T18:04:28.023810+00:00",
+  "captured_at": "2026-12-10T18:20:41.987197+00:00",
   "lines": [
     {
       "match_id": 799353,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53692",
-      "stage": "pre-match",
+      "stage": "live",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 3.8,
+      "decimal_odds": 3.68,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2631578947368421,
-      "implied_prob_fair": 0.246031746031746,
+      "implied_prob_raw": 0.2717391304347826,
+      "implied_prob_fair": 0.2535496957403651,
       "source": "match:799353"
     },
     {
       "match_id": 799353,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53692",
-      "stage": "pre-match",
+      "stage": "live",
       "team": "G2 Esports",
       "team_tag": "G2",
-      "decimal_odds": 1.24,
+      "decimal_odds": 1.25,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8064516129032259,
-      "implied_prob_fair": 0.753968253968254,
+      "implied_prob_raw": 0.8,
+      "implied_prob_fair": 0.746450304259635,
       "source": "match:799353"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 3.89,
+      "decimal_odds": 3.97,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2570694087403599,
-      "implied_prob_fair": 0.23874755381604698,
+      "implied_prob_raw": 0.2518891687657431,
+      "implied_prob_fair": 0.23506743737957614,
       "source": "match:799353"
     },
     {
@@ -62,7 +62,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.819672131147541,
-      "implied_prob_fair": 0.7612524461839532,
+      "implied_prob_fair": 0.764932562620424,
       "source": "match:799353"
     },
     {
