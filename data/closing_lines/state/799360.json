@@ -7,7 +7,7 @@
   "team2": "Sentinels",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-10T18:37:01.835678+00:00",
+  "captured_at": "2026-12-10T19:57:26.020808+00:00",
   "lines": [
     {
       "match_id": 799360,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "ZETA DIVISION",
       "team_tag": "ZETA",
-      "decimal_odds": 3.27,
+      "decimal_odds": 3.7,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3058103975535168,
-      "implied_prob_fair": 0.28602620087336245,
+      "implied_prob_raw": 0.27027027027027023,
+      "implied_prob_fair": 0.2525252525252525,
       "source": "match:799360"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Sentinels",
       "team_tag": "SEN",
-      "decimal_odds": 1.31,
+      "decimal_odds": 1.25,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7633587786259541,
-      "implied_prob_fair": 0.7139737991266375,
+      "implied_prob_raw": 0.8,
+      "implied_prob_fair": 0.7474747474747475,
       "source": "match:799360"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "ZETA DIVISION",
       "team_tag": "ZETA",
-      "decimal_odds": 3.35,
+      "decimal_odds": 3.79,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.29850746268656714,
-      "implied_prob_fair": 0.27801724137931033,
+      "implied_prob_raw": 0.2638522427440633,
+      "implied_prob_fair": 0.2450199203187251,
       "source": "match:799360"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Sentinels",
       "team_tag": "SEN",
-      "decimal_odds": 1.29,
+      "decimal_odds": 1.23,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7751937984496123,
-      "implied_prob_fair": 0.7219827586206896,
+      "implied_prob_raw": 0.8130081300813008,
+      "implied_prob_fair": 0.7549800796812749,
       "source": "match:799360"
     },
     {
