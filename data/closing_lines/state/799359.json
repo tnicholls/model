@@ -7,7 +7,7 @@
   "team2": "100 Thieves",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-10T01:28:23.669669+00:00",
+  "captured_at": "2026-12-10T04:07:11.745470+00:00",
   "lines": [
     {
       "match_id": 799359,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 3.75,
+      "decimal_odds": 3.73,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.26666666666666666,
-      "implied_prob_fair": 0.24698795180722893,
+      "implied_prob_raw": 0.2680965147453083,
+      "implied_prob_fair": 0.24949698189134806,
       "source": "match:799359"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "100 Thieves",
       "team_tag": "100T",
-      "decimal_odds": 1.23,
+      "decimal_odds": 1.24,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8130081300813008,
-      "implied_prob_fair": 0.7530120481927711,
+      "implied_prob_raw": 0.8064516129032259,
+      "implied_prob_fair": 0.7505030181086518,
       "source": "match:799359"
     }
   ]

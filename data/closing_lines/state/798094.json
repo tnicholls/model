@@ -7,7 +7,7 @@
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Lower Round 2",
-  "captured_at": "2026-12-10T01:28:19.092154+00:00",
+  "captured_at": "2026-12-10T04:07:06.794323+00:00",
   "lines": [
     {
       "match_id": 798094,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Oasis Gaming",
       "team_tag": "OAS",
-      "decimal_odds": 2.15,
+      "decimal_odds": 2.13,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.46511627906976744,
-      "implied_prob_fair": 0.43271767810026385,
+      "implied_prob_raw": 0.4694835680751174,
+      "implied_prob_fair": 0.4365079365079365,
       "source": "match:798094"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 1.64,
+      "decimal_odds": 1.65,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6097560975609756,
-      "implied_prob_fair": 0.5672823218997362,
+      "implied_prob_raw": 0.6060606060606061,
+      "implied_prob_fair": 0.5634920634920635,
       "source": "match:798094"
     }
   ]

@@ -7,7 +7,7 @@
   "team2": "100 Thieves",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-10T01:28:31.276873+00:00",
+  "captured_at": "2026-12-10T04:07:20.003783+00:00",
   "lines": [
     {
       "match_id": 799361,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "LOUD",
       "team_tag": "LOUD",
-      "decimal_odds": 2.77,
+      "decimal_odds": 2.86,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.36101083032490977,
-      "implied_prob_fair": 0.33573141486810554,
+      "implied_prob_raw": 0.3496503496503497,
+      "implied_prob_fair": 0.3238770685579197,
       "source": "match:799361"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "100 Thieves",
       "team_tag": "100T",
-      "decimal_odds": 1.4,
+      "decimal_odds": 1.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6642685851318946,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6761229314420805,
       "source": "match:799361"
     }
   ]
