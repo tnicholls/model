@@ -7,7 +7,7 @@
   "team2": "Sentinels",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-10T14:31:17.394755+00:00",
+  "captured_at": "2026-12-10T14:47:29.721100+00:00",
   "lines": [
     {
       "match_id": 799358,
@@ -39,16 +39,44 @@
     },
     {
       "match_id": 799358,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53647",
+      "stage": "pre-match",
+      "team": "LOUD",
+      "team_tag": "LOUD",
+      "decimal_odds": 2.24,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4464285714285714,
+      "implied_prob_fair": 0.41666666666666663,
+      "source": "match:799358"
+    },
+    {
+      "match_id": 799358,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53647",
+      "stage": "pre-match",
+      "team": "Sentinels",
+      "team_tag": "SEN",
+      "decimal_odds": 1.6,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.625,
+      "implied_prob_fair": 0.5833333333333334,
+      "source": "match:799358"
+    },
+    {
+      "match_id": 799358,
       "bookmaker": "rainbet",
       "bet_url": "/rr/bet/53669",
       "stage": "pre-match",
       "team": "LOUD",
       "team_tag": "LOUD",
-      "decimal_odds": 2.54,
+      "decimal_odds": 2.48,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.39370078740157477,
-      "implied_prob_fair": 0.3681592039800995,
+      "implied_prob_raw": 0.40322580645161293,
+      "implied_prob_fair": 0.37688442211055284,
       "source": "match:799358"
     },
     {
@@ -58,11 +86,11 @@
       "stage": "pre-match",
       "team": "Sentinels",
       "team_tag": "SEN",
-      "decimal_odds": 1.48,
+      "decimal_odds": 1.5,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6756756756756757,
-      "implied_prob_fair": 0.6318407960199005,
+      "implied_prob_raw": 0.6666666666666666,
+      "implied_prob_fair": 0.6231155778894473,
       "source": "match:799358"
     }
   ]
