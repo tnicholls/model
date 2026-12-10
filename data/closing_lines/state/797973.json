@@ -7,7 +7,7 @@
   "team2": "Team Vitality",
   "event_name": "Radiant International Invitational 2026",
   "series": "Main Event\u2013Semifinals",
-  "captured_at": "2026-12-10T16:25:09.709026+00:00",
+  "captured_at": "2026-12-10T16:41:49.683166+00:00",
   "lines": [
     {
       "match_id": 797973,
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "All Gamers",
       "team_tag": "AG",
-      "decimal_odds": 3.65,
+      "decimal_odds": 3.75,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.273972602739726,
-      "implied_prob_fair": 0.2566191446028513,
+      "implied_prob_raw": 0.26666666666666666,
+      "implied_prob_fair": 0.24849699398797592,
       "source": "match:797973"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "Team Vitality",
       "team_tag": "VIT",
-      "decimal_odds": 1.26,
+      "decimal_odds": 1.24,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7936507936507936,
-      "implied_prob_fair": 0.7433808553971486,
+      "implied_prob_raw": 0.8064516129032259,
+      "implied_prob_fair": 0.751503006012024,
       "source": "match:797973"
     }
   ]
