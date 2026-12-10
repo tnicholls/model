@@ -7,20 +7,48 @@
   "team2": "Sentinels",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-10T09:39:07.087074+00:00",
+  "captured_at": "2026-12-10T14:15:06.451526+00:00",
   "lines": [
     {
       "match_id": 799360,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53693",
+      "stage": "pre-match",
+      "team": "ZETA DIVISION",
+      "team_tag": "ZETA",
+      "decimal_odds": 2.73,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3663003663003663,
+      "implied_prob_fair": 0.34216867469879514,
+      "source": "match:799360"
+    },
+    {
+      "match_id": 799360,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53693",
+      "stage": "pre-match",
+      "team": "Sentinels",
+      "team_tag": "SEN",
+      "decimal_odds": 1.42,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7042253521126761,
+      "implied_prob_fair": 0.6578313253012049,
+      "source": "match:799360"
+    },
+    {
+      "match_id": 799360,
       "bookmaker": "thunderpick",
       "bet_url": "/rr/bet/53651",
       "stage": "pre-match",
       "team": "ZETA DIVISION",
       "team_tag": "ZETA",
-      "decimal_odds": 2.66,
+      "decimal_odds": 2.76,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.37593984962406013,
-      "implied_prob_fair": 0.351219512195122,
+      "implied_prob_raw": 0.3623188405797102,
+      "implied_prob_fair": 0.33812949640287776,
       "source": "match:799360"
     },
     {
@@ -30,11 +58,11 @@
       "stage": "pre-match",
       "team": "Sentinels",
       "team_tag": "SEN",
-      "decimal_odds": 1.44,
+      "decimal_odds": 1.41,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6944444444444444,
-      "implied_prob_fair": 0.6487804878048781,
+      "implied_prob_raw": 0.7092198581560284,
+      "implied_prob_fair": 0.6618705035971223,
       "source": "match:799360"
     },
     {
@@ -44,11 +72,11 @@
       "stage": "pre-match",
       "team": "ZETA DIVISION",
       "team_tag": "ZETA",
-      "decimal_odds": 2.84,
+      "decimal_odds": 2.94,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.35211267605633806,
-      "implied_prob_fair": 0.330188679245283,
+      "implied_prob_raw": 0.3401360544217687,
+      "implied_prob_fair": 0.31786542923433875,
       "source": "match:799360"
     },
     {
@@ -58,11 +86,11 @@
       "stage": "pre-match",
       "team": "Sentinels",
       "team_tag": "SEN",
-      "decimal_odds": 1.4,
+      "decimal_odds": 1.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6698113207547169,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6821345707656613,
       "source": "match:799360"
     }
   ]

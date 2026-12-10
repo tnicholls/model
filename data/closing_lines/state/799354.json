@@ -7,20 +7,48 @@
   "team2": "FNATIC",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-10T09:39:05.450262+00:00",
+  "captured_at": "2026-12-10T14:15:04.908135+00:00",
   "lines": [
     {
       "match_id": 799354,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53694",
+      "stage": "pre-match",
+      "team": "ENVY",
+      "team_tag": "ENVY",
+      "decimal_odds": 2.54,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.39370078740157477,
+      "implied_prob_fair": 0.3681592039800995,
+      "source": "match:799354"
+    },
+    {
+      "match_id": 799354,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53694",
+      "stage": "pre-match",
+      "team": "FNATIC",
+      "team_tag": "FNC",
+      "decimal_odds": 1.48,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6756756756756757,
+      "implied_prob_fair": 0.6318407960199005,
+      "source": "match:799354"
+    },
+    {
+      "match_id": 799354,
       "bookmaker": "thunderpick",
       "bet_url": "/rr/bet/53650",
       "stage": "pre-match",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 2.48,
+      "decimal_odds": 2.59,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.40322580645161293,
-      "implied_prob_fair": 0.37688442211055284,
+      "implied_prob_raw": 0.3861003861003861,
+      "implied_prob_fair": 0.35891089108910884,
       "source": "match:799354"
     },
     {
@@ -30,11 +58,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.5,
+      "decimal_odds": 1.45,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6666666666666666,
-      "implied_prob_fair": 0.6231155778894473,
+      "implied_prob_raw": 0.6896551724137931,
+      "implied_prob_fair": 0.641089108910891,
       "source": "match:799354"
     },
     {
@@ -44,11 +72,11 @@
       "stage": "pre-match",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 2.34,
+      "decimal_odds": 2.44,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4273504273504274,
-      "implied_prob_fair": 0.4,
+      "implied_prob_raw": 0.4098360655737705,
+      "implied_prob_fair": 0.3838383838383838,
       "source": "match:799354"
     },
     {
@@ -58,11 +86,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.56,
+      "decimal_odds": 1.52,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.641025641025641,
-      "implied_prob_fair": 0.6,
+      "implied_prob_raw": 0.6578947368421053,
+      "implied_prob_fair": 0.6161616161616161,
       "source": "match:799354"
     }
   ]
