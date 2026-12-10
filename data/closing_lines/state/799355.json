@@ -7,7 +7,7 @@
   "team2": "G2 Esports",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-10T18:20:49.795877+00:00",
+  "captured_at": "2026-12-10T18:37:03.406091+00:00",
   "lines": [
     {
       "match_id": 799355,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.6097560975609756,
       "implied_prob_fair": 0.5706806282722513,
+      "source": "match:799355"
+    },
+    {
+      "match_id": 799355,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53654",
+      "stage": "pre-match",
+      "team": "T1",
+      "team_tag": "T1",
+      "decimal_odds": 2.27,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.44052863436123346,
+      "implied_prob_fair": 0.4103896103896104,
+      "source": "match:799355"
+    },
+    {
+      "match_id": 799355,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53654",
+      "stage": "pre-match",
+      "team": "G2 Esports",
+      "team_tag": "G2",
+      "decimal_odds": 1.58,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6329113924050632,
+      "implied_prob_fair": 0.5896103896103896,
       "source": "match:799355"
     },
     {
