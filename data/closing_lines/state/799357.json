@@ -2,12 +2,12 @@
   "match_id": 799357,
   "match_url": "/799357/envy-vs-t1-red-bull-home-ground-2026-d1",
   "date_display": "Fri, December 11, 2026",
-  "time_display": "5:00 AM",
+  "time_display": "5:30 AM",
   "team1": "ENVY",
   "team2": "T1",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-11T02:08:55.405174+00:00",
+  "captured_at": "2026-12-11T02:25:00.206566+00:00",
   "lines": [
     {
       "match_id": 799357,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 2.94,
+      "decimal_odds": 2.98,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3401360544217687,
-      "implied_prob_fair": 0.31786542923433875,
+      "implied_prob_raw": 0.33557046979865773,
+      "implied_prob_fair": 0.3133640552995392,
       "source": "match:799357"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "T1",
       "team_tag": "T1",
-      "decimal_odds": 1.37,
+      "decimal_odds": 1.36,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7299270072992701,
-      "implied_prob_fair": 0.6821345707656613,
+      "implied_prob_raw": 0.7352941176470588,
+      "implied_prob_fair": 0.6866359447004607,
       "source": "match:799357"
     },
     {
