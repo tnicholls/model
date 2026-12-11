@@ -7,7 +7,7 @@
   "team2": "G2 Esports",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 2",
-  "captured_at": "2026-12-11T10:30:57.083363+00:00",
+  "captured_at": "2026-12-11T10:47:01.514825+00:00",
   "lines": [
     {
       "match_id": 799367,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.7352941176470588,
       "implied_prob_fair": 0.6859122401847575,
+      "source": "match:799367"
+    },
+    {
+      "match_id": 799367,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53740",
+      "stage": "pre-match",
+      "team": "ENVY",
+      "team_tag": "ENVY",
+      "decimal_odds": 2.95,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3389830508474576,
+      "implied_prob_fair": 0.31554524361948955,
+      "source": "match:799367"
+    },
+    {
+      "match_id": 799367,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53740",
+      "stage": "pre-match",
+      "team": "G2 Esports",
+      "team_tag": "G2",
+      "decimal_odds": 1.36,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7352941176470588,
+      "implied_prob_fair": 0.6844547563805103,
       "source": "match:799367"
     },
     {

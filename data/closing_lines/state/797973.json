@@ -7,7 +7,7 @@
   "team2": "Team Vitality",
   "event_name": "Radiant International Invitational 2026",
   "series": "Main Event\u2013Semifinals",
-  "captured_at": "2026-12-11T10:30:46.478600+00:00",
+  "captured_at": "2026-12-11T10:46:50.900551+00:00",
   "lines": [
     {
       "match_id": 797973,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "All Gamers",
       "team_tag": "AG",
-      "decimal_odds": 3.85,
+      "decimal_odds": 3.03,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2597402597402597,
-      "implied_prob_fair": 0.24212598425196846,
+      "implied_prob_raw": 0.33003300330033003,
+      "implied_prob_fair": 0.30663615560640733,
       "source": "match:797973"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Team Vitality",
       "team_tag": "VIT",
-      "decimal_odds": 1.23,
+      "decimal_odds": 1.34,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8130081300813008,
-      "implied_prob_fair": 0.7578740157480315,
+      "implied_prob_raw": 0.7462686567164178,
+      "implied_prob_fair": 0.6933638443935927,
       "source": "match:797973"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "All Gamers",
       "team_tag": "AG",
-      "decimal_odds": 3.86,
+      "decimal_odds": 3.03,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2590673575129534,
-      "implied_prob_fair": 0.24165029469548135,
+      "implied_prob_raw": 0.33003300330033003,
+      "implied_prob_fair": 0.30663615560640733,
       "source": "match:797973"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Team Vitality",
       "team_tag": "VIT",
-      "decimal_odds": 1.23,
+      "decimal_odds": 1.34,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8130081300813008,
-      "implied_prob_fair": 0.7583497053045186,
+      "implied_prob_raw": 0.7462686567164178,
+      "implied_prob_fair": 0.6933638443935927,
       "source": "match:797973"
     },
     {
