@@ -7,7 +7,7 @@
   "team2": "QT DIG\u221e",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Upper Final",
-  "captured_at": "2026-12-11T05:10:09.491391+00:00",
+  "captured_at": "2026-12-11T05:26:17.867775+00:00",
   "lines": [
     {
       "match_id": 795965,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Murash Gaming",
       "team_tag": "MRG",
-      "decimal_odds": 4.27,
+      "decimal_odds": 5.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.234192037470726,
-      "implied_prob_fair": 0.21651376146788992,
+      "implied_prob_raw": 0.1923076923076923,
+      "implied_prob_fair": 0.17851500789889413,
       "source": "match:795965"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "QT DIG\u221e",
       "team_tag": "QTD",
-      "decimal_odds": 1.18,
+      "decimal_odds": 1.13,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8474576271186441,
-      "implied_prob_fair": 0.7834862385321102,
+      "implied_prob_raw": 0.8849557522123894,
+      "implied_prob_fair": 0.8214849921011058,
       "source": "match:795965"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Murash Gaming",
       "team_tag": "MRG",
-      "decimal_odds": 4.26,
+      "decimal_odds": 5.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2347417840375587,
-      "implied_prob_fair": 0.21691176470588236,
+      "implied_prob_raw": 0.19607843137254904,
+      "implied_prob_fair": 0.1826923076923077,
       "source": "match:795965"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "QT DIG\u221e",
       "team_tag": "QTD",
-      "decimal_odds": 1.18,
+      "decimal_odds": 1.14,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8474576271186441,
-      "implied_prob_fair": 0.7830882352941178,
+      "implied_prob_raw": 0.8771929824561404,
+      "implied_prob_fair": 0.8173076923076923,
       "source": "match:795965"
     },
     {
