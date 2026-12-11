@@ -7,7 +7,7 @@
   "team2": "SCARZ",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-11T08:38:41.552309+00:00",
+  "captured_at": "2026-12-11T09:10:10.287912+00:00",
   "lines": [
     {
       "match_id": 795972,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Murash Gaming",
       "team_tag": "MRG",
-      "decimal_odds": 1.37,
+      "decimal_odds": 1.08,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7299270072992701,
-      "implied_prob_fair": 0.6761229314420805,
+      "implied_prob_raw": 0.9259259259259258,
+      "implied_prob_fair": 0.8536585365853657,
       "source": "match:795972"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 2.86,
+      "decimal_odds": 6.3,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3496503496503497,
-      "implied_prob_fair": 0.3238770685579197,
+      "implied_prob_raw": 0.15873015873015872,
+      "implied_prob_fair": 0.14634146341463414,
       "source": "match:795972"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Murash Gaming",
       "team_tag": "MRG",
-      "decimal_odds": 1.41,
+      "decimal_odds": 1.08,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7092198581560284,
-      "implied_prob_fair": 0.6577669902912622,
+      "implied_prob_raw": 0.9259259259259258,
+      "implied_prob_fair": 0.8536585365853657,
       "source": "match:795972"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 2.71,
+      "decimal_odds": 6.3,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.36900369003690037,
-      "implied_prob_fair": 0.3422330097087379,
+      "implied_prob_raw": 0.15873015873015872,
+      "implied_prob_fair": 0.14634146341463414,
       "source": "match:795972"
     }
   ]
