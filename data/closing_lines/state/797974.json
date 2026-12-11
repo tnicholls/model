@@ -7,7 +7,7 @@
   "team2": "All Gamers",
   "event_name": "Radiant International Invitational 2026",
   "series": "Main Event\u2013Grand Final",
-  "captured_at": "2026-12-11T15:04:26.310250+00:00",
+  "captured_at": "2026-12-11T16:26:35.196030+00:00",
   "lines": [
     {
       "match_id": 797974,
@@ -20,7 +20,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.819672131147541,
-      "implied_prob_fair": 0.76171875,
+      "implied_prob_fair": 0.7635658914728681,
       "source": "match:797974"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "All Gamers",
       "team_tag": "AG",
-      "decimal_odds": 3.9,
+      "decimal_odds": 3.94,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.25641025641025644,
-      "implied_prob_fair": 0.23828125000000003,
+      "implied_prob_raw": 0.25380710659898476,
+      "implied_prob_fair": 0.23643410852713173,
       "source": "match:797974"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "LEVIAT\u00c1N",
       "team_tag": "LEV",
-      "decimal_odds": 1.22,
+      "decimal_odds": 1.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.819672131147541,
-      "implied_prob_fair": 0.758893280632411,
+      "implied_prob_raw": 0.8333333333333334,
+      "implied_prob_fair": 0.7660818713450293,
       "source": "match:797974"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "All Gamers",
       "team_tag": "AG",
-      "decimal_odds": 3.84,
+      "decimal_odds": 3.93,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2604166666666667,
-      "implied_prob_fair": 0.24110671936758893,
+      "implied_prob_raw": 0.2544529262086514,
+      "implied_prob_fair": 0.23391812865497078,
       "source": "match:797974"
     },
     {
