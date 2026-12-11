@@ -7,7 +7,7 @@
   "team2": "YFP",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 2",
-  "captured_at": "2026-12-11T11:02:59.408076+00:00",
+  "captured_at": "2026-12-11T11:19:02.726575+00:00",
   "lines": [
     {
       "match_id": 799365,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.56,
+      "decimal_odds": 1.52,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.641025641025641,
-      "implied_prob_fair": 0.6,
+      "implied_prob_raw": 0.6578947368421053,
+      "implied_prob_fair": 0.6142131979695432,
       "source": "match:799365"
     },
     {
@@ -30,39 +30,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 2.34,
+      "decimal_odds": 2.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4273504273504274,
-      "implied_prob_fair": 0.4,
-      "source": "match:799365"
-    },
-    {
-      "match_id": 799365,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53733",
-      "stage": "pre-match",
-      "team": "ENVY",
-      "team_tag": "ENVY",
-      "decimal_odds": 1.57,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.6369426751592356,
-      "implied_prob_fair": 0.5953608247422681,
-      "source": "match:799365"
-    },
-    {
-      "match_id": 799365,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53733",
-      "stage": "pre-match",
-      "team": "YFP",
-      "team_tag": "YFP",
-      "decimal_odds": 2.31,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.4329004329004329,
-      "implied_prob_fair": 0.404639175257732,
+      "implied_prob_raw": 0.4132231404958678,
+      "implied_prob_fair": 0.38578680203045684,
       "source": "match:799365"
     },
     {

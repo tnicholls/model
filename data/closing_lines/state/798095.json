@@ -7,7 +7,7 @@
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Lower Round 3",
-  "captured_at": "2026-12-11T11:02:56.200740+00:00",
+  "captured_at": "2026-12-11T11:18:59.639835+00:00",
   "lines": [
     {
       "match_id": 798095,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 3.43,
+      "decimal_odds": 5.9,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.29154518950437314,
-      "implied_prob_fair": 0.27021276595744675,
+      "implied_prob_raw": 0.1694915254237288,
+      "implied_prob_fair": 0.1571428571428571,
       "source": "match:798095"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 1.27,
+      "decimal_odds": 1.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7874015748031495,
-      "implied_prob_fair": 0.7297872340425531,
+      "implied_prob_raw": 0.9090909090909091,
+      "implied_prob_fair": 0.8428571428571427,
       "source": "match:798095"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 3.43,
+      "decimal_odds": 5.9,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.29154518950437314,
-      "implied_prob_fair": 0.27021276595744675,
+      "implied_prob_raw": 0.1694915254237288,
+      "implied_prob_fair": 0.1571428571428571,
       "source": "match:798095"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 1.27,
+      "decimal_odds": 1.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7874015748031495,
-      "implied_prob_fair": 0.7297872340425531,
+      "implied_prob_raw": 0.9090909090909091,
+      "implied_prob_fair": 0.8428571428571427,
       "source": "match:798095"
     }
   ]

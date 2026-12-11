@@ -7,7 +7,7 @@
   "team2": "Team Vitality",
   "event_name": "Radiant International Invitational 2026",
   "series": "Main Event\u2013Semifinals",
-  "captured_at": "2026-12-11T11:02:54.689694+00:00",
+  "captured_at": "2026-12-11T11:18:58.201824+00:00",
   "lines": [
     {
       "match_id": 797973,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "All Gamers",
       "team_tag": "AG",
-      "decimal_odds": 4.62,
+      "decimal_odds": 5.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.21645021645021645,
-      "implied_prob_fair": 0.20069204152249132,
+      "implied_prob_raw": 0.1923076923076923,
+      "implied_prob_fair": 0.17851500789889413,
       "source": "match:797973"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Team Vitality",
       "team_tag": "VIT",
-      "decimal_odds": 1.16,
+      "decimal_odds": 1.13,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8620689655172414,
-      "implied_prob_fair": 0.7993079584775086,
+      "implied_prob_raw": 0.8849557522123894,
+      "implied_prob_fair": 0.8214849921011058,
       "source": "match:797973"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "All Gamers",
       "team_tag": "AG",
-      "decimal_odds": 4.62,
+      "decimal_odds": 5.8,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.21645021645021645,
-      "implied_prob_fair": 0.20069204152249132,
+      "implied_prob_raw": 0.1724137931034483,
+      "implied_prob_fair": 0.16063675832127355,
       "source": "match:797973"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Team Vitality",
       "team_tag": "VIT",
-      "decimal_odds": 1.16,
+      "decimal_odds": 1.11,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8620689655172414,
-      "implied_prob_fair": 0.7993079584775086,
+      "implied_prob_raw": 0.9009009009009008,
+      "implied_prob_fair": 0.8393632416787266,
       "source": "match:797973"
     },
     {
