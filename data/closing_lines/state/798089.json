@@ -7,7 +7,7 @@
   "team2": "Fancy United Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Final",
-  "captured_at": "2026-12-11T07:18:07.113161+00:00",
+  "captured_at": "2026-12-11T07:34:16.945640+00:00",
   "lines": [
     {
       "match_id": 798089,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Xipto Esports",
       "team_tag": "XIP",
-      "decimal_odds": 1.59,
+      "decimal_odds": 1.61,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6289308176100629,
-      "implied_prob_fair": 0.5793650793650793,
+      "implied_prob_raw": 0.6211180124223602,
+      "implied_prob_fair": 0.5729442970822282,
       "source": "match:798089"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Fancy United Esports",
       "team_tag": "FCY",
-      "decimal_odds": 2.19,
+      "decimal_odds": 2.16,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4566210045662101,
-      "implied_prob_fair": 0.42063492063492064,
+      "implied_prob_raw": 0.4629629629629629,
+      "implied_prob_fair": 0.4270557029177719,
       "source": "match:798089"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Xipto Esports",
       "team_tag": "XIP",
-      "decimal_odds": 1.56,
+      "decimal_odds": 1.57,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.641025641025641,
-      "implied_prob_fair": 0.5916230366492147,
+      "implied_prob_raw": 0.6369426751592356,
+      "implied_prob_fair": 0.5879265091863517,
       "source": "match:798089"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Fancy United Esports",
       "team_tag": "FCY",
-      "decimal_odds": 2.26,
+      "decimal_odds": 2.24,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4424778761061947,
-      "implied_prob_fair": 0.4083769633507854,
+      "implied_prob_raw": 0.4464285714285714,
+      "implied_prob_fair": 0.41207349081364825,
       "source": "match:798089"
     }
   ]
