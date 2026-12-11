@@ -7,7 +7,7 @@
   "team2": "SCARZ",
   "event_name": "VCT 2027: Pacific Kickoff - Japan Qualifier",
   "series": "Playoffs\u2013Lower Final",
-  "captured_at": "2026-12-11T07:50:21.012181+00:00",
+  "captured_at": "2026-12-11T08:06:28.418706+00:00",
   "lines": [
     {
       "match_id": 795972,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Murash Gaming",
       "team_tag": "MRG",
-      "decimal_odds": 2.4,
+      "decimal_odds": 1.72,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4166666666666667,
-      "implied_prob_fair": 0.38618925831202044,
+      "implied_prob_raw": 0.5813953488372093,
+      "implied_prob_fair": 0.5376344086021505,
       "source": "match:795972"
     },
     {
@@ -30,39 +30,11 @@
       "stage": "live",
       "team": "SCARZ",
       "team_tag": "SZ",
-      "decimal_odds": 1.51,
+      "decimal_odds": 2.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6622516556291391,
-      "implied_prob_fair": 0.6138107416879796,
-      "source": "match:795972"
-    },
-    {
-      "match_id": 795972,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53754",
-      "stage": "live",
-      "team": "Murash Gaming",
-      "team_tag": "MRG",
-      "decimal_odds": 2.41,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.41493775933609955,
-      "implied_prob_fair": 0.3836317135549872,
-      "source": "match:795972"
-    },
-    {
-      "match_id": 795972,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53754",
-      "stage": "live",
-      "team": "SCARZ",
-      "team_tag": "SZ",
-      "decimal_odds": 1.5,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.6666666666666666,
-      "implied_prob_fair": 0.6163682864450128,
+      "implied_prob_raw": 0.5,
+      "implied_prob_fair": 0.4623655913978494,
       "source": "match:795972"
     }
   ]

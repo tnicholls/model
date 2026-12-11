@@ -7,7 +7,7 @@
   "team2": "Sentinels",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 2",
-  "captured_at": "2026-12-11T07:50:38.280977+00:00",
+  "captured_at": "2026-12-11T08:06:45.942424+00:00",
   "lines": [
     {
       "match_id": 799372,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 2.45,
+      "decimal_odds": 2.41,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4081632653061224,
-      "implied_prob_fair": 0.38131313131313127,
+      "implied_prob_raw": 0.41493775933609955,
+      "implied_prob_fair": 0.38676844783715014,
       "source": "match:799372"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Sentinels",
       "team_tag": "SEN",
-      "decimal_odds": 1.51,
+      "decimal_odds": 1.52,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6622516556291391,
-      "implied_prob_fair": 0.6186868686868687,
+      "implied_prob_raw": 0.6578947368421053,
+      "implied_prob_fair": 0.61323155216285,
       "source": "match:799372"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Shopify Rebellion Black",
       "team_tag": "SRB",
-      "decimal_odds": 2.43,
+      "decimal_odds": 2.39,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4115226337448559,
-      "implied_prob_fair": 0.38167938931297707,
+      "implied_prob_raw": 0.41841004184100417,
+      "implied_prob_fair": 0.3887468030690537,
       "source": "match:799372"
     },
     {
@@ -58,11 +58,39 @@
       "stage": "pre-match",
       "team": "Sentinels",
       "team_tag": "SEN",
-      "decimal_odds": 1.5,
+      "decimal_odds": 1.52,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6666666666666666,
-      "implied_prob_fair": 0.6183206106870229,
+      "implied_prob_raw": 0.6578947368421053,
+      "implied_prob_fair": 0.6112531969309464,
+      "source": "match:799372"
+    },
+    {
+      "match_id": 799372,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53771",
+      "stage": "pre-match",
+      "team": "Shopify Rebellion Black",
+      "team_tag": "SRB",
+      "decimal_odds": 2.6,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3846153846153846,
+      "implied_prob_fair": 0.3596059113300492,
+      "source": "match:799372"
+    },
+    {
+      "match_id": 799372,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53771",
+      "stage": "pre-match",
+      "team": "Sentinels",
+      "team_tag": "SEN",
+      "decimal_odds": 1.46,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.684931506849315,
+      "implied_prob_fair": 0.6403940886699507,
       "source": "match:799372"
     }
   ]

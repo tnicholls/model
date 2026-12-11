@@ -7,7 +7,7 @@
   "team2": "G2 Esports",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 2",
-  "captured_at": "2026-12-11T07:50:27.302103+00:00",
+  "captured_at": "2026-12-11T08:06:34.690912+00:00",
   "lines": [
     {
       "match_id": 799364,
@@ -35,34 +35,6 @@
       "payout": null,
       "implied_prob_raw": 0.641025641025641,
       "implied_prob_fair": 0.5989717223650385,
-      "source": "match:799364"
-    },
-    {
-      "match_id": 799364,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53731",
-      "stage": "pre-match",
-      "team": "FNATIC",
-      "team_tag": "FNC",
-      "decimal_odds": 2.3,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.4347826086956522,
-      "implied_prob_fair": 0.40414507772020725,
-      "source": "match:799364"
-    },
-    {
-      "match_id": 799364,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53731",
-      "stage": "pre-match",
-      "team": "G2 Esports",
-      "team_tag": "G2",
-      "decimal_odds": 1.56,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.641025641025641,
-      "implied_prob_fair": 0.5958549222797926,
       "source": "match:799364"
     },
     {
