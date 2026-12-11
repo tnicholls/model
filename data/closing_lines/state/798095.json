@@ -7,7 +7,7 @@
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Lower Round 3",
-  "captured_at": "2026-12-11T13:11:33.568468+00:00",
+  "captured_at": "2026-12-11T13:27:37.197785+00:00",
   "lines": [
     {
       "match_id": 798095,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 1.1,
+      "decimal_odds": 1.46,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9090909090909091,
-      "implied_prob_fair": 0.8428571428571427,
+      "implied_prob_raw": 0.684931506849315,
+      "implied_prob_fair": 0.6331658291457286,
       "source": "match:798095"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 5.9,
+      "decimal_odds": 2.52,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.1694915254237288,
-      "implied_prob_fair": 0.1571428571428571,
+      "implied_prob_raw": 0.3968253968253968,
+      "implied_prob_fair": 0.36683417085427134,
       "source": "match:798095"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 1.11,
+      "decimal_odds": 1.47,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9009009009009008,
-      "implied_prob_fair": 0.8393632416787266,
+      "implied_prob_raw": 0.6802721088435374,
+      "implied_prob_fair": 0.6297229219143576,
       "source": "match:798095"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 5.8,
+      "decimal_odds": 2.5,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.1724137931034483,
-      "implied_prob_fair": 0.16063675832127355,
+      "implied_prob_raw": 0.4,
+      "implied_prob_fair": 0.37027707808564236,
       "source": "match:798095"
     }
   ]
