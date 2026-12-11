@@ -7,7 +7,7 @@
   "team2": "Fancy United Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Upper Final",
-  "captured_at": "2026-12-11T09:10:11.979691+00:00",
+  "captured_at": "2026-12-11T09:26:21.608725+00:00",
   "lines": [
     {
       "match_id": 798089,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Xipto Esports",
       "team_tag": "XIP",
-      "decimal_odds": 1.15,
+      "decimal_odds": 1.36,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8695652173913044,
-      "implied_prob_fair": 0.8050847457627119,
+      "implied_prob_raw": 0.7352941176470588,
+      "implied_prob_fair": 0.6814988290398126,
       "source": "match:798089"
     },
     {
@@ -30,39 +30,11 @@
       "stage": "live",
       "team": "Fancy United Esports",
       "team_tag": "FCY",
-      "decimal_odds": 4.75,
+      "decimal_odds": 2.91,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.21052631578947367,
-      "implied_prob_fair": 0.19491525423728812,
-      "source": "match:798089"
-    },
-    {
-      "match_id": 798089,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53640",
-      "stage": "live",
-      "team": "Xipto Esports",
-      "team_tag": "XIP",
-      "decimal_odds": 1.13,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.8849557522123894,
-      "implied_prob_fair": 0.813838550247117,
-      "source": "match:798089"
-    },
-    {
-      "match_id": 798089,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53640",
-      "stage": "live",
-      "team": "Fancy United Esports",
-      "team_tag": "FCY",
-      "decimal_odds": 4.94,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.20242914979757085,
-      "implied_prob_fair": 0.18616144975288304,
+      "implied_prob_raw": 0.3436426116838488,
+      "implied_prob_fair": 0.3185011709601874,
       "source": "match:798089"
     }
   ]
