@@ -7,7 +7,7 @@
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Lower Round 3",
-  "captured_at": "2026-12-11T10:14:45.176567+00:00",
+  "captured_at": "2026-12-11T10:30:47.926244+00:00",
   "lines": [
     {
       "match_id": 798095,
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 2.8,
+      "decimal_odds": 2.79,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.35714285714285715,
-      "implied_prob_fair": 0.328537170263789,
+      "implied_prob_raw": 0.35842293906810035,
+      "implied_prob_fair": 0.3293269230769231,
       "source": "match:798095"
     },
     {
@@ -62,7 +62,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.7299270072992701,
-      "implied_prob_fair": 0.671462829736211,
+      "implied_prob_fair": 0.6706730769230769,
       "source": "match:798095"
     }
   ]
