@@ -7,7 +7,7 @@
   "team2": "FNATIC",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-11T01:20:38.003421+00:00",
+  "captured_at": "2026-12-11T01:36:43.484735+00:00",
   "lines": [
     {
       "match_id": 799356,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.65,
+      "decimal_odds": 1.79,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6060606060606061,
-      "implied_prob_fair": 0.5657894736842105,
+      "implied_prob_raw": 0.5586592178770949,
+      "implied_prob_fair": 0.5226666666666666,
       "source": "match:799356"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "live",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 2.15,
+      "decimal_odds": 1.96,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.46511627906976744,
-      "implied_prob_fair": 0.43421052631578944,
+      "implied_prob_raw": 0.5102040816326531,
+      "implied_prob_fair": 0.47733333333333333,
+      "source": "match:799356"
+    },
+    {
+      "match_id": 799356,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53653",
+      "stage": "live",
+      "team": "YFP",
+      "team_tag": "YFP",
+      "decimal_odds": 1.91,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5235602094240838,
+      "implied_prob_fair": 0.48930481283422456,
+      "source": "match:799356"
+    },
+    {
+      "match_id": 799356,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53653",
+      "stage": "live",
+      "team": "FNATIC",
+      "team_tag": "FNC",
+      "decimal_odds": 1.83,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5464480874316939,
+      "implied_prob_fair": 0.5106951871657753,
       "source": "match:799356"
     },
     {

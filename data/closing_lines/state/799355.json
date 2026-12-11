@@ -7,7 +7,7 @@
   "team2": "G2 Esports",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-11T01:20:36.490546+00:00",
+  "captured_at": "2026-12-11T01:36:41.983596+00:00",
   "lines": [
     {
       "match_id": 799355,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "T1",
       "team_tag": "T1",
-      "decimal_odds": 1.63,
+      "decimal_odds": 2.27,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6134969325153374,
-      "implied_prob_fair": 0.5744125326370757,
+      "implied_prob_raw": 0.44052863436123346,
+      "implied_prob_fair": 0.4119170984455959,
       "source": "match:799355"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "G2 Esports",
       "team_tag": "G2",
-      "decimal_odds": 2.2,
+      "decimal_odds": 1.59,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.45454545454545453,
-      "implied_prob_fair": 0.42558746736292424,
+      "implied_prob_raw": 0.6289308176100629,
+      "implied_prob_fair": 0.5880829015544041,
       "source": "match:799355"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "T1",
       "team_tag": "T1",
-      "decimal_odds": 1.63,
+      "decimal_odds": 1.71,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6134969325153374,
-      "implied_prob_fair": 0.5732984293193717,
+      "implied_prob_raw": 0.5847953216374269,
+      "implied_prob_fair": 0.5464190981432361,
       "source": "match:799355"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "G2 Esports",
       "team_tag": "G2",
-      "decimal_odds": 2.19,
+      "decimal_odds": 2.06,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4566210045662101,
-      "implied_prob_fair": 0.4267015706806283,
+      "implied_prob_raw": 0.4854368932038835,
+      "implied_prob_fair": 0.4535809018567639,
       "source": "match:799355"
     },
     {
