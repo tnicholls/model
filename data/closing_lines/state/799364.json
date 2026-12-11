@@ -7,7 +7,7 @@
   "team2": "G2 Esports",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 2",
-  "captured_at": "2026-12-11T09:42:36.100017+00:00",
+  "captured_at": "2026-12-11T09:58:42.228526+00:00",
   "lines": [
     {
       "match_id": 799364,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 2.33,
+      "decimal_odds": 2.36,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4291845493562232,
-      "implied_prob_fair": 0.40102827763496146,
+      "implied_prob_raw": 0.42372881355932207,
+      "implied_prob_fair": 0.39641943734015345,
       "source": "match:799364"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "G2 Esports",
       "team_tag": "G2",
-      "decimal_odds": 1.56,
+      "decimal_odds": 1.55,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.641025641025641,
-      "implied_prob_fair": 0.5989717223650385,
+      "implied_prob_raw": 0.6451612903225806,
+      "implied_prob_fair": 0.6035805626598465,
       "source": "match:799364"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 2.31,
+      "decimal_odds": 2.33,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4329004329004329,
-      "implied_prob_fair": 0.40310077519379844,
+      "implied_prob_raw": 0.4291845493562232,
+      "implied_prob_fair": 0.3994845360824742,
       "source": "match:799364"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "G2 Esports",
       "team_tag": "G2",
-      "decimal_odds": 1.56,
+      "decimal_odds": 1.55,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.641025641025641,
-      "implied_prob_fair": 0.5968992248062015,
+      "implied_prob_raw": 0.6451612903225806,
+      "implied_prob_fair": 0.6005154639175257,
       "source": "match:799364"
     },
     {

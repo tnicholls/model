@@ -7,7 +7,7 @@
   "team2": "Team Vitality",
   "event_name": "Radiant International Invitational 2026",
   "series": "Main Event\u2013Semifinals",
-  "captured_at": "2026-12-11T09:42:32.971753+00:00",
+  "captured_at": "2026-12-11T09:58:39.545202+00:00",
   "lines": [
     {
       "match_id": 797973,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "All Gamers",
       "team_tag": "AG",
-      "decimal_odds": 7.4,
+      "decimal_odds": 6.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.13513513513513511,
-      "implied_prob_fair": 0.12529550827423167,
+      "implied_prob_raw": 0.1639344262295082,
+      "implied_prob_fair": 0.1527777777777778,
       "source": "match:797973"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Team Vitality",
       "team_tag": "VIT",
-      "decimal_odds": 1.06,
+      "decimal_odds": 1.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9433962264150942,
-      "implied_prob_fair": 0.8747044917257683,
+      "implied_prob_raw": 0.9090909090909091,
+      "implied_prob_fair": 0.8472222222222222,
       "source": "match:797973"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "All Gamers",
       "team_tag": "AG",
-      "decimal_odds": 7.4,
+      "decimal_odds": 6.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.13513513513513511,
-      "implied_prob_fair": 0.12529550827423167,
+      "implied_prob_raw": 0.1639344262295082,
+      "implied_prob_fair": 0.1527777777777778,
       "source": "match:797973"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Team Vitality",
       "team_tag": "VIT",
-      "decimal_odds": 1.06,
+      "decimal_odds": 1.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9433962264150942,
-      "implied_prob_fair": 0.8747044917257683,
+      "implied_prob_raw": 0.9090909090909091,
+      "implied_prob_fair": 0.8472222222222222,
       "source": "match:797973"
     },
     {
