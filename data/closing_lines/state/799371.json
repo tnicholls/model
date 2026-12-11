@@ -7,7 +7,7 @@
   "team2": "LOUD",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 2",
-  "captured_at": "2026-12-11T07:34:30.687280+00:00",
+  "captured_at": "2026-12-11T07:50:36.698594+00:00",
   "lines": [
     {
       "match_id": 799371,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.6578947368421053,
       "implied_prob_fair": 0.6142131979695432,
+      "source": "match:799371"
+    },
+    {
+      "match_id": 799371,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53743",
+      "stage": "pre-match",
+      "team": "ZETA DIVISION",
+      "team_tag": "ZETA",
+      "decimal_odds": 2.4,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4166666666666667,
+      "implied_prob_fair": 0.38618925831202044,
+      "source": "match:799371"
+    },
+    {
+      "match_id": 799371,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53743",
+      "stage": "pre-match",
+      "team": "LOUD",
+      "team_tag": "LOUD",
+      "decimal_odds": 1.51,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6622516556291391,
+      "implied_prob_fair": 0.6138107416879796,
       "source": "match:799371"
     }
   ]
