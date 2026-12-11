@@ -7,7 +7,7 @@
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Lower Round 3",
-  "captured_at": "2026-12-11T11:18:59.639835+00:00",
+  "captured_at": "2026-12-11T11:35:02.905763+00:00",
   "lines": [
     {
       "match_id": 798095,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 5.9,
+      "decimal_odds": 4.88,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.1694915254237288,
-      "implied_prob_fair": 0.1571428571428571,
+      "implied_prob_raw": 0.20491803278688525,
+      "implied_prob_fair": 0.18936877076411956,
       "source": "match:798095"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 1.1,
+      "decimal_odds": 1.14,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9090909090909091,
-      "implied_prob_fair": 0.8428571428571427,
+      "implied_prob_raw": 0.8771929824561404,
+      "implied_prob_fair": 0.8106312292358803,
       "source": "match:798095"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 5.9,
+      "decimal_odds": 6.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.1694915254237288,
-      "implied_prob_fair": 0.1571428571428571,
+      "implied_prob_raw": 0.1639344262295082,
+      "implied_prob_fair": 0.15159944367176637,
       "source": "match:798095"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 1.1,
+      "decimal_odds": 1.09,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9090909090909091,
-      "implied_prob_fair": 0.8428571428571427,
+      "implied_prob_raw": 0.9174311926605504,
+      "implied_prob_fair": 0.8484005563282336,
       "source": "match:798095"
     }
   ]
