@@ -1,0 +1,69 @@
+{
+  "match_id": 799368,
+  "match_url": "/799368/t1-vs-yfp-red-bull-home-ground-2026-d2",
+  "date_display": "Sat, December 12, 2026",
+  "time_display": "5:00 AM",
+  "team1": "T1",
+  "team2": "YFP",
+  "event_name": "Red Bull Home Ground 2026",
+  "series": "Main Event\u2013Day 2",
+  "captured_at": "2026-12-11T04:05:42.463508+00:00",
+  "lines": [
+    {
+      "match_id": 799368,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53742",
+      "stage": "pre-match",
+      "team": "T1",
+      "team_tag": "T1",
+      "decimal_odds": 1.38,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.677570093457944,
+      "source": "match:799368"
+    },
+    {
+      "match_id": 799368,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53742",
+      "stage": "pre-match",
+      "team": "YFP",
+      "team_tag": "YFP",
+      "decimal_odds": 2.9,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3448275862068966,
+      "implied_prob_fair": 0.32242990654205606,
+      "source": "match:799368"
+    },
+    {
+      "match_id": 799368,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53745",
+      "stage": "pre-match",
+      "team": "T1",
+      "team_tag": "T1",
+      "decimal_odds": 1.37,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6768867924528301,
+      "source": "match:799368"
+    },
+    {
+      "match_id": 799368,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53745",
+      "stage": "pre-match",
+      "team": "YFP",
+      "team_tag": "YFP",
+      "decimal_odds": 2.87,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3484320557491289,
+      "implied_prob_fair": 0.32311320754716977,
+      "source": "match:799368"
+    }
+  ]
+}

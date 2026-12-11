@@ -1,0 +1,69 @@
+{
+  "match_id": 799371,
+  "match_url": "/799371/zeta-division-vs-loud-red-bull-home-ground-2026-d2",
+  "date_display": "Sat, December 12, 2026",
+  "time_display": "2:00 AM",
+  "team1": "ZETA DIVISION",
+  "team2": "LOUD",
+  "event_name": "Red Bull Home Ground 2026",
+  "series": "Main Event\u2013Day 2",
+  "captured_at": "2026-12-11T04:05:39.398613+00:00",
+  "lines": [
+    {
+      "match_id": 799371,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53741",
+      "stage": "pre-match",
+      "team": "ZETA DIVISION",
+      "team_tag": "ZETA",
+      "decimal_odds": 2.02,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.49504950495049505,
+      "implied_prob_fair": 0.46276595744680854,
+      "source": "match:799371"
+    },
+    {
+      "match_id": 799371,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53741",
+      "stage": "pre-match",
+      "team": "LOUD",
+      "team_tag": "LOUD",
+      "decimal_odds": 1.74,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5747126436781609,
+      "implied_prob_fair": 0.5372340425531915,
+      "source": "match:799371"
+    },
+    {
+      "match_id": 799371,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53743",
+      "stage": "pre-match",
+      "team": "ZETA DIVISION",
+      "team_tag": "ZETA",
+      "decimal_odds": 2.0,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5,
+      "implied_prob_fair": 0.4638069705093834,
+      "source": "match:799371"
+    },
+    {
+      "match_id": 799371,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53743",
+      "stage": "pre-match",
+      "team": "LOUD",
+      "team_tag": "LOUD",
+      "decimal_odds": 1.73,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5780346820809249,
+      "implied_prob_fair": 0.5361930294906166,
+      "source": "match:799371"
+    }
+  ]
+}

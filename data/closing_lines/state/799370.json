@@ -1,0 +1,69 @@
+{
+  "match_id": 799370,
+  "match_url": "/799370/100-thieves-vs-sentinels-red-bull-home-ground-2026-d2",
+  "date_display": "Fri, December 11, 2026",
+  "time_display": "11:00 PM",
+  "team1": "100 Thieves",
+  "team2": "Sentinels",
+  "event_name": "Red Bull Home Ground 2026",
+  "series": "Main Event\u2013Day 2",
+  "captured_at": "2026-12-11T04:05:36.259743+00:00",
+  "lines": [
+    {
+      "match_id": 799370,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53735",
+      "stage": "pre-match",
+      "team": "100 Thieves",
+      "team_tag": "100T",
+      "decimal_odds": 1.62,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6172839506172839,
+      "implied_prob_fair": 0.577023498694517,
+      "source": "match:799370"
+    },
+    {
+      "match_id": 799370,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53735",
+      "stage": "pre-match",
+      "team": "Sentinels",
+      "team_tag": "SEN",
+      "decimal_odds": 2.21,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.45248868778280543,
+      "implied_prob_fair": 0.42297650130548303,
+      "source": "match:799370"
+    },
+    {
+      "match_id": 799370,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53737",
+      "stage": "pre-match",
+      "team": "100 Thieves",
+      "team_tag": "100T",
+      "decimal_odds": 1.61,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6211180124223602,
+      "implied_prob_fair": 0.5774278215223098,
+      "source": "match:799370"
+    },
+    {
+      "match_id": 799370,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53737",
+      "stage": "pre-match",
+      "team": "Sentinels",
+      "team_tag": "SEN",
+      "decimal_odds": 2.2,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.45454545454545453,
+      "implied_prob_fair": 0.4225721784776903,
+      "source": "match:799370"
+    }
+  ]
+}

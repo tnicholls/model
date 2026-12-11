@@ -1,0 +1,69 @@
+{
+  "match_id": 799365,
+  "match_url": "/799365/envy-vs-yfp-red-bull-home-ground-2026-d2",
+  "date_display": "Fri, December 11, 2026",
+  "time_display": "8:00 PM",
+  "team1": "ENVY",
+  "team2": "YFP",
+  "event_name": "Red Bull Home Ground 2026",
+  "series": "Main Event\u2013Day 2",
+  "captured_at": "2026-12-11T04:05:31.580885+00:00",
+  "lines": [
+    {
+      "match_id": 799365,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53730",
+      "stage": "pre-match",
+      "team": "ENVY",
+      "team_tag": "ENVY",
+      "decimal_odds": 1.8,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5555555555555556,
+      "implied_prob_fair": 0.5187165775401069,
+      "source": "match:799365"
+    },
+    {
+      "match_id": 799365,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53730",
+      "stage": "pre-match",
+      "team": "YFP",
+      "team_tag": "YFP",
+      "decimal_odds": 1.94,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5154639175257733,
+      "implied_prob_fair": 0.48128342245989303,
+      "source": "match:799365"
+    },
+    {
+      "match_id": 799365,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53733",
+      "stage": "pre-match",
+      "team": "ENVY",
+      "team_tag": "ENVY",
+      "decimal_odds": 1.79,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5586592178770949,
+      "implied_prob_fair": 0.5188172043010751,
+      "source": "match:799365"
+    },
+    {
+      "match_id": 799365,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53733",
+      "stage": "pre-match",
+      "team": "YFP",
+      "team_tag": "YFP",
+      "decimal_odds": 1.93,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5181347150259068,
+      "implied_prob_fair": 0.48118279569892475,
+      "source": "match:799365"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "match_id": 799373,
+  "match_url": "/799373/zeta-division-vs-100-thieves-red-bull-home-ground-2026-d2",
+  "date_display": "Sat, December 12, 2026",
+  "time_display": "5:00 AM",
+  "team1": "ZETA DIVISION",
+  "team2": "100 Thieves",
+  "event_name": "Red Bull Home Ground 2026",
+  "series": "Main Event\u2013Day 2",
+  "captured_at": "2026-12-11T04:05:44.030995+00:00",
+  "lines": [
+    {
+      "match_id": 799373,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53744",
+      "stage": "pre-match",
+      "team": "ZETA DIVISION",
+      "team_tag": "ZETA",
+      "decimal_odds": 2.31,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4329004329004329,
+      "implied_prob_fair": 0.404639175257732,
+      "source": "match:799373"
+    },
+    {
+      "match_id": 799373,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53744",
+      "stage": "pre-match",
+      "team": "100 Thieves",
+      "team_tag": "100T",
+      "decimal_odds": 1.57,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6369426751592356,
+      "implied_prob_fair": 0.5953608247422681,
+      "source": "match:799373"
+    },
+    {
+      "match_id": 799373,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53746",
+      "stage": "pre-match",
+      "team": "ZETA DIVISION",
+      "team_tag": "ZETA",
+      "decimal_odds": 2.29,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4366812227074236,
+      "implied_prob_fair": 0.40519480519480516,
+      "source": "match:799373"
+    },
+    {
+      "match_id": 799373,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53746",
+      "stage": "pre-match",
+      "team": "100 Thieves",
+      "team_tag": "100T",
+      "decimal_odds": 1.56,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.641025641025641,
+      "implied_prob_fair": 0.5948051948051947,
+      "source": "match:799373"
+    }
+  ]
+}
