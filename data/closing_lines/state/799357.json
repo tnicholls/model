@@ -7,7 +7,7 @@
   "team2": "T1",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-11T04:21:32.539837+00:00",
+  "captured_at": "2026-12-11T04:37:48.780724+00:00",
   "lines": [
     {
       "match_id": 799357,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.44,
+      "decimal_odds": 1.27,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6944444444444444,
-      "implied_prob_fair": 0.647921760391198,
+      "implied_prob_raw": 0.7874015748031495,
+      "implied_prob_fair": 0.7359667359667359,
       "source": "match:799357"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "T1",
       "team_tag": "T1",
-      "decimal_odds": 2.65,
+      "decimal_odds": 3.54,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.37735849056603776,
-      "implied_prob_fair": 0.35207823960880197,
+      "implied_prob_raw": 0.2824858757062147,
+      "implied_prob_fair": 0.26403326403326405,
       "source": "match:799357"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 1.44,
+      "decimal_odds": 1.27,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6944444444444444,
-      "implied_prob_fair": 0.647921760391198,
+      "implied_prob_raw": 0.7874015748031495,
+      "implied_prob_fair": 0.7343096234309624,
       "source": "match:799357"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "T1",
       "team_tag": "T1",
-      "decimal_odds": 2.65,
+      "decimal_odds": 3.51,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.37735849056603776,
-      "implied_prob_fair": 0.35207823960880197,
+      "implied_prob_raw": 0.2849002849002849,
+      "implied_prob_fair": 0.2656903765690377,
       "source": "match:799357"
     },
     {
