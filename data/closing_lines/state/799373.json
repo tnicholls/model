@@ -7,7 +7,7 @@
   "team2": "100 Thieves",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 2",
-  "captured_at": "2026-12-11T16:42:32.210297+00:00",
+  "captured_at": "2026-12-11T16:58:35.994587+00:00",
   "lines": [
     {
       "match_id": 799373,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.7194244604316548,
       "implied_prob_fair": 0.6737089201877935,
+      "source": "match:799373"
+    },
+    {
+      "match_id": 799373,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53746",
+      "stage": "pre-match",
+      "team": "ZETA DIVISION",
+      "team_tag": "ZETA",
+      "decimal_odds": 2.9,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3448275862068966,
+      "implied_prob_fair": 0.32242990654205606,
+      "source": "match:799373"
+    },
+    {
+      "match_id": 799373,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53746",
+      "stage": "pre-match",
+      "team": "100 Thieves",
+      "team_tag": "100T",
+      "decimal_odds": 1.38,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.677570093457944,
       "source": "match:799373"
     },
     {
