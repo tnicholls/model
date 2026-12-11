@@ -7,7 +7,7 @@
   "team2": "YFP",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 2",
-  "captured_at": "2026-12-11T12:39:39.339336+00:00",
+  "captured_at": "2026-12-11T12:55:43.567732+00:00",
   "lines": [
     {
       "match_id": 799368,
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "T1",
       "team_tag": "T1",
-      "decimal_odds": 1.38,
+      "decimal_odds": 1.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7246376811594204,
-      "implied_prob_fair": 0.676056338028169,
+      "implied_prob_raw": 0.7042253521126761,
+      "implied_prob_fair": 0.6586538461538461,
       "source": "match:799368"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 2.88,
+      "decimal_odds": 2.74,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3472222222222222,
-      "implied_prob_fair": 0.3239436619718309,
+      "implied_prob_raw": 0.36496350364963503,
+      "implied_prob_fair": 0.3413461538461538,
       "source": "match:799368"
     }
   ]
