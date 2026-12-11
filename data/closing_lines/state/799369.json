@@ -7,7 +7,7 @@
   "team2": "LOUD",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 2",
-  "captured_at": "2026-12-11T08:06:38.133391+00:00",
+  "captured_at": "2026-12-11T08:22:44.895938+00:00",
   "lines": [
     {
       "match_id": 799369,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.6666666666666666,
       "implied_prob_fair": 0.6221662468513854,
+      "source": "match:799369"
+    },
+    {
+      "match_id": 799369,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53728",
+      "stage": "pre-match",
+      "team": "Shopify Rebellion Black",
+      "team_tag": "SRB",
+      "decimal_odds": 2.46,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4065040650406504,
+      "implied_prob_fair": 0.37878787878787873,
+      "source": "match:799369"
+    },
+    {
+      "match_id": 799369,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53728",
+      "stage": "pre-match",
+      "team": "LOUD",
+      "team_tag": "LOUD",
+      "decimal_odds": 1.5,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6666666666666666,
+      "implied_prob_fair": 0.6212121212121211,
       "source": "match:799369"
     },
     {
