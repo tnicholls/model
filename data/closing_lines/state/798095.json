@@ -7,7 +7,7 @@
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Lower Round 3",
-  "captured_at": "2026-12-11T12:55:29.553142+00:00",
+  "captured_at": "2026-12-11T13:11:33.568468+00:00",
   "lines": [
     {
       "match_id": 798095,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 1.58,
+      "decimal_odds": 1.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6329113924050632,
-      "implied_prob_fair": 0.5874673629242819,
+      "implied_prob_raw": 0.9090909090909091,
+      "implied_prob_fair": 0.8428571428571427,
       "source": "match:798095"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "live",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 2.25,
+      "decimal_odds": 5.9,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4444444444444444,
-      "implied_prob_fair": 0.41253263707571797,
+      "implied_prob_raw": 0.1694915254237288,
+      "implied_prob_fair": 0.1571428571428571,
+      "source": "match:798095"
+    },
+    {
+      "match_id": 798095,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53706",
+      "stage": "live",
+      "team": "GODX",
+      "team_tag": "GODX",
+      "decimal_odds": 1.11,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.9009009009009008,
+      "implied_prob_fair": 0.8393632416787266,
+      "source": "match:798095"
+    },
+    {
+      "match_id": 798095,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53706",
+      "stage": "live",
+      "team": "Sharper Esports",
+      "team_tag": "SP",
+      "decimal_odds": 5.8,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.1724137931034483,
+      "implied_prob_fair": 0.16063675832127355,
       "source": "match:798095"
     }
   ]
