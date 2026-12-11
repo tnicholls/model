@@ -7,7 +7,7 @@
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Lower Round 3",
-  "captured_at": "2026-12-11T12:23:19.256648+00:00",
+  "captured_at": "2026-12-11T12:39:25.494311+00:00",
   "lines": [
     {
       "match_id": 798095,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 2.51,
+      "decimal_odds": 2.52,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.39840637450199207,
-      "implied_prob_fair": 0.36934673366834175,
+      "implied_prob_raw": 0.3968253968253968,
+      "implied_prob_fair": 0.36683417085427134,
       "source": "match:798095"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 1.47,
+      "decimal_odds": 1.46,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6802721088435374,
-      "implied_prob_fair": 0.6306532663316583,
+      "implied_prob_raw": 0.684931506849315,
+      "implied_prob_fair": 0.6331658291457286,
       "source": "match:798095"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "GODX",
       "team_tag": "GODX",
-      "decimal_odds": 2.55,
+      "decimal_odds": 2.53,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3921568627450981,
-      "implied_prob_fair": 0.36250000000000004,
+      "implied_prob_raw": 0.3952569169960475,
+      "implied_prob_fair": 0.3659147869674186,
       "source": "match:798095"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 1.45,
+      "decimal_odds": 1.46,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6896551724137931,
-      "implied_prob_fair": 0.6375000000000001,
+      "implied_prob_raw": 0.684931506849315,
+      "implied_prob_fair": 0.6340852130325814,
       "source": "match:798095"
     }
   ]
