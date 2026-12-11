@@ -7,7 +7,7 @@
   "team2": "FNATIC",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Day 2",
-  "captured_at": "2026-12-11T05:26:30.207765+00:00",
+  "captured_at": "2026-12-11T06:45:54.646599+00:00",
   "lines": [
     {
       "match_id": 799366,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "T1",
       "team_tag": "T1",
-      "decimal_odds": 1.99,
+      "decimal_odds": 2.09,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5025125628140703,
-      "implied_prob_fair": 0.4693333333333332,
+      "implied_prob_raw": 0.47846889952153115,
+      "implied_prob_fair": 0.44708994708994704,
       "source": "match:799366"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.76,
+      "decimal_odds": 1.69,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5681818181818182,
-      "implied_prob_fair": 0.5306666666666666,
+      "implied_prob_raw": 0.591715976331361,
+      "implied_prob_fair": 0.5529100529100528,
       "source": "match:799366"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "T1",
       "team_tag": "T1",
-      "decimal_odds": 2.03,
+      "decimal_odds": 2.13,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4926108374384237,
-      "implied_prob_fair": 0.45721925133689845,
+      "implied_prob_raw": 0.4694835680751174,
+      "implied_prob_fair": 0.4350132625994695,
       "source": "match:799366"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.71,
+      "decimal_odds": 1.64,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5847953216374269,
-      "implied_prob_fair": 0.5427807486631016,
+      "implied_prob_raw": 0.6097560975609756,
+      "implied_prob_fair": 0.5649867374005305,
       "source": "match:799366"
     }
   ]
