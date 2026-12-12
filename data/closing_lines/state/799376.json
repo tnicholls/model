@@ -1,0 +1,69 @@
+{
+  "match_id": 799376,
+  "match_url": "/799376/g2-esports-vs-zeta-division-red-bull-home-ground-2026-qf",
+  "date_display": "Sun, December 13, 2026",
+  "time_display": "1:00 AM",
+  "team1": "G2 Esports",
+  "team2": "ZETA DIVISION",
+  "event_name": "Red Bull Home Ground 2026",
+  "series": "Main Event\u2013Quarterfinals",
+  "captured_at": "2026-12-12T09:16:59.941076+00:00",
+  "lines": [
+    {
+      "match_id": 799376,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53790",
+      "stage": "pre-match",
+      "team": "G2 Esports",
+      "team_tag": "G2",
+      "decimal_odds": 1.49,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6711409395973155,
+      "implied_prob_fair": 0.6275000000000001,
+      "source": "match:799376"
+    },
+    {
+      "match_id": 799376,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53790",
+      "stage": "pre-match",
+      "team": "ZETA DIVISION",
+      "team_tag": "ZETA",
+      "decimal_odds": 2.51,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.39840637450199207,
+      "implied_prob_fair": 0.37250000000000005,
+      "source": "match:799376"
+    },
+    {
+      "match_id": 799376,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53797",
+      "stage": "pre-match",
+      "team": "G2 Esports",
+      "team_tag": "G2",
+      "decimal_odds": 1.54,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6493506493506493,
+      "implied_prob_fair": 0.6071428571428571,
+      "source": "match:799376"
+    },
+    {
+      "match_id": 799376,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53797",
+      "stage": "pre-match",
+      "team": "ZETA DIVISION",
+      "team_tag": "ZETA",
+      "decimal_odds": 2.38,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.42016806722689076,
+      "implied_prob_fair": 0.39285714285714285,
+      "source": "match:799376"
+    }
+  ]
+}

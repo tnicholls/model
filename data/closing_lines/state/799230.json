@@ -7,7 +7,7 @@
   "team2": "QT DIG\u221e",
   "event_name": "Gwangju Esports Series Asia 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-11T16:59:02.086137+00:00",
+  "captured_at": "2026-12-12T09:17:37.428594+00:00",
   "lines": [
     {
       "match_id": 799230,
@@ -39,30 +39,30 @@
     },
     {
       "match_id": 799230,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53764",
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53786",
       "stage": "pre-match",
       "team": "Gen.G",
       "team_tag": "GEN",
-      "decimal_odds": 1.3,
+      "decimal_odds": 1.31,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7692307692307692,
-      "implied_prob_fair": 0.7091722595078299,
+      "implied_prob_raw": 0.7633587786259541,
+      "implied_prob_fair": 0.712719298245614,
       "source": "match:799230"
     },
     {
       "match_id": 799230,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53764",
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53786",
       "stage": "pre-match",
       "team": "QT DIG\u221e",
       "team_tag": "QTD",
-      "decimal_odds": 3.17,
+      "decimal_odds": 3.25,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.31545741324921134,
-      "implied_prob_fair": 0.29082774049217003,
+      "implied_prob_raw": 0.3076923076923077,
+      "implied_prob_fair": 0.28728070175438597,
       "source": "match:799230"
     }
   ]
