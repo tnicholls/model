@@ -7,7 +7,7 @@
   "team2": "ZETA DIVISION",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Quarterfinals",
-  "captured_at": "2026-12-12T20:53:16.080040+00:00",
+  "captured_at": "2026-12-12T22:14:39.423739+00:00",
   "lines": [
     {
       "match_id": 799376,
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "G2 Esports",
       "team_tag": "G2",
-      "decimal_odds": 1.48,
+      "decimal_odds": 1.47,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6756756756756757,
-      "implied_prob_fair": 0.6318407960199005,
+      "implied_prob_raw": 0.6802721088435374,
+      "implied_prob_fair": 0.6352357320099257,
       "source": "match:799376"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "ZETA DIVISION",
       "team_tag": "ZETA",
-      "decimal_odds": 2.54,
+      "decimal_odds": 2.56,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.39370078740157477,
-      "implied_prob_fair": 0.3681592039800995,
+      "implied_prob_raw": 0.390625,
+      "implied_prob_fair": 0.3647642679900745,
       "source": "match:799376"
     }
   ]

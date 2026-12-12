@@ -7,40 +7,12 @@
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Grand Final",
-  "captured_at": "2026-12-12T20:53:20.506388+00:00",
+  "captured_at": "2026-12-12T22:14:44.068846+00:00",
   "lines": [
     {
       "match_id": 798090,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53798",
-      "stage": "pre-match",
-      "team": "Xipto Esports",
-      "team_tag": "XIP",
-      "decimal_odds": 1.84,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5434782608695652,
-      "implied_prob_fair": 0.49863760217983655,
-      "source": "match:798090"
-    },
-    {
-      "match_id": 798090,
-      "bookmaker": "ggbet",
-      "bet_url": "/rr/bet/53798",
-      "stage": "pre-match",
-      "team": "Sharper Esports",
-      "team_tag": "SP",
-      "decimal_odds": 1.83,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5464480874316939,
-      "implied_prob_fair": 0.5013623978201635,
-      "source": "match:798090"
-    },
-    {
-      "match_id": 798090,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53799",
       "stage": "pre-match",
       "team": "Xipto Esports",
       "team_tag": "XIP",
@@ -53,6 +25,34 @@
     },
     {
       "match_id": 798090,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53798",
+      "stage": "pre-match",
+      "team": "Sharper Esports",
+      "team_tag": "SP",
+      "decimal_odds": 1.84,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5434782608695652,
+      "implied_prob_fair": 0.5013550135501355,
+      "source": "match:798090"
+    },
+    {
+      "match_id": 798090,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53799",
+      "stage": "pre-match",
+      "team": "Xipto Esports",
+      "team_tag": "XIP",
+      "decimal_odds": 1.86,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5376344086021505,
+      "implied_prob_fair": 0.49729729729729727,
+      "source": "match:798090"
+    },
+    {
+      "match_id": 798090,
       "bookmaker": "thunderpick",
       "bet_url": "/rr/bet/53799",
       "stage": "pre-match",
@@ -62,7 +62,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.5434782608695652,
-      "implied_prob_fair": 0.5013550135501355,
+      "implied_prob_fair": 0.5027027027027027,
       "source": "match:798090"
     }
   ]
