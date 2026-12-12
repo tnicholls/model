@@ -7,7 +7,7 @@
   "team2": "ENVY",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Quarterfinals",
-  "captured_at": "2026-12-12T20:36:49.817338+00:00",
+  "captured_at": "2026-12-12T20:53:14.566136+00:00",
   "lines": [
     {
       "match_id": 799375,
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "LOUD",
       "team_tag": "LOUD",
-      "decimal_odds": 1.53,
+      "decimal_odds": 1.51,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6535947712418301,
-      "implied_prob_fair": 0.6106870229007634,
+      "implied_prob_raw": 0.6622516556291391,
+      "implied_prob_fair": 0.6177215189873417,
       "source": "match:799375"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "ENVY",
       "team_tag": "ENVY",
-      "decimal_odds": 2.4,
+      "decimal_odds": 2.44,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4166666666666667,
-      "implied_prob_fair": 0.3893129770992367,
+      "implied_prob_raw": 0.4098360655737705,
+      "implied_prob_fair": 0.3822784810126582,
       "source": "match:799375"
     }
   ]
