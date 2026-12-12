@@ -2,12 +2,12 @@
   "match_id": 799377,
   "match_url": "/799377/fnatic-vs-loud-red-bull-home-ground-2026-sf",
   "date_display": "Sun, December 13, 2026",
-  "time_display": "2:00 AM",
+  "time_display": "3:00 AM",
   "team1": "FNATIC",
   "team2": "LOUD",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Semifinals",
-  "captured_at": "2026-12-12T23:36:42.726022+00:00",
+  "captured_at": "2026-12-12T23:53:07.300234+00:00",
   "lines": [
     {
       "match_id": 799377,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.85,
+      "decimal_odds": 1.84,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5405405405405405,
-      "implied_prob_fair": 0.5053475935828876,
+      "implied_prob_raw": 0.5434782608695652,
+      "implied_prob_fair": 0.5080213903743315,
       "source": "match:799377"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "LOUD",
       "team_tag": "LOUD",
-      "decimal_odds": 1.89,
+      "decimal_odds": 1.9,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5291005291005292,
-      "implied_prob_fair": 0.4946524064171124,
+      "implied_prob_raw": 0.5263157894736842,
+      "implied_prob_fair": 0.4919786096256684,
       "source": "match:799377"
     },
     {
@@ -63,6 +63,34 @@
       "payout": null,
       "implied_prob_raw": 0.5235602094240838,
       "implied_prob_fair": 0.4879356568364612,
+      "source": "match:799377"
+    },
+    {
+      "match_id": 799377,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53805",
+      "stage": "pre-match",
+      "team": "FNATIC",
+      "team_tag": "FNC",
+      "decimal_odds": 1.87,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.53475935828877,
+      "implied_prob_fair": 0.5,
+      "source": "match:799377"
+    },
+    {
+      "match_id": 799377,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53805",
+      "stage": "pre-match",
+      "team": "LOUD",
+      "team_tag": "LOUD",
+      "decimal_odds": 1.87,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.53475935828877,
+      "implied_prob_fair": 0.5,
       "source": "match:799377"
     }
   ]
