@@ -2,12 +2,12 @@
   "match_id": 799376,
   "match_url": "/799376/g2-esports-vs-zeta-division-red-bull-home-ground-2026-qf",
   "date_display": "Sun, December 13, 2026",
-  "time_display": "1:10 AM",
+  "time_display": "1:25 AM",
   "team1": "G2 Esports",
   "team2": "ZETA DIVISION",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Quarterfinals",
-  "captured_at": "2026-12-12T23:03:53.149338+00:00",
+  "captured_at": "2026-12-12T23:20:16.354400+00:00",
   "lines": [
     {
       "match_id": 799376,
@@ -48,7 +48,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6650717703349281,
+      "implied_prob_fair": 0.6658711217183771,
       "source": "match:799376"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "ZETA DIVISION",
       "team_tag": "ZETA",
-      "decimal_odds": 2.78,
+      "decimal_odds": 2.79,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3597122302158274,
-      "implied_prob_fair": 0.3349282296650718,
+      "implied_prob_raw": 0.35842293906810035,
+      "implied_prob_fair": 0.3341288782816229,
       "source": "match:799376"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "G2 Esports",
       "team_tag": "G2",
-      "decimal_odds": 1.45,
+      "decimal_odds": 1.48,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6896551724137931,
-      "implied_prob_fair": 0.6454767726161369,
+      "implied_prob_raw": 0.6756756756756757,
+      "implied_prob_fair": 0.6318407960199005,
       "source": "match:799376"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "ZETA DIVISION",
       "team_tag": "ZETA",
-      "decimal_odds": 2.64,
+      "decimal_odds": 2.54,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3787878787878788,
-      "implied_prob_fair": 0.35452322738386305,
+      "implied_prob_raw": 0.39370078740157477,
+      "implied_prob_fair": 0.3681592039800995,
       "source": "match:799376"
     }
   ]
