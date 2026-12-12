@@ -7,7 +7,7 @@
   "team2": "ZETA DIVISION",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Quarterfinals",
-  "captured_at": "2026-12-12T09:16:59.941076+00:00",
+  "captured_at": "2026-12-12T20:36:51.481347+00:00",
   "lines": [
     {
       "match_id": 799376,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "G2 Esports",
       "team_tag": "G2",
-      "decimal_odds": 1.49,
+      "decimal_odds": 1.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6711409395973155,
-      "implied_prob_fair": 0.6275000000000001,
+      "implied_prob_raw": 0.7042253521126761,
+      "implied_prob_fair": 0.6578313253012049,
       "source": "match:799376"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "pre-match",
       "team": "ZETA DIVISION",
       "team_tag": "ZETA",
-      "decimal_odds": 2.51,
+      "decimal_odds": 2.73,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.39840637450199207,
-      "implied_prob_fair": 0.37250000000000005,
+      "implied_prob_raw": 0.3663003663003663,
+      "implied_prob_fair": 0.34216867469879514,
+      "source": "match:799376"
+    },
+    {
+      "match_id": 799376,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53791",
+      "stage": "pre-match",
+      "team": "G2 Esports",
+      "team_tag": "G2",
+      "decimal_odds": 1.4,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7142857142857143,
+      "implied_prob_fair": 0.6650717703349281,
+      "source": "match:799376"
+    },
+    {
+      "match_id": 799376,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53791",
+      "stage": "pre-match",
+      "team": "ZETA DIVISION",
+      "team_tag": "ZETA",
+      "decimal_odds": 2.78,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3597122302158274,
+      "implied_prob_fair": 0.3349282296650718,
       "source": "match:799376"
     },
     {
@@ -44,11 +72,11 @@
       "stage": "pre-match",
       "team": "G2 Esports",
       "team_tag": "G2",
-      "decimal_odds": 1.54,
+      "decimal_odds": 1.5,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6493506493506493,
-      "implied_prob_fair": 0.6071428571428571,
+      "implied_prob_raw": 0.6666666666666666,
+      "implied_prob_fair": 0.6231155778894473,
       "source": "match:799376"
     },
     {
@@ -58,11 +86,11 @@
       "stage": "pre-match",
       "team": "ZETA DIVISION",
       "team_tag": "ZETA",
-      "decimal_odds": 2.38,
+      "decimal_odds": 2.48,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.42016806722689076,
-      "implied_prob_fair": 0.39285714285714285,
+      "implied_prob_raw": 0.40322580645161293,
+      "implied_prob_fair": 0.37688442211055284,
       "source": "match:799376"
     }
   ]
