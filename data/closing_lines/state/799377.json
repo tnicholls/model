@@ -7,7 +7,7 @@
   "team2": "LOUD",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Semifinals",
-  "captured_at": "2026-12-12T23:53:07.300234+00:00",
+  "captured_at": "2026-12-13T00:39:34.755860+00:00",
   "lines": [
     {
       "match_id": 799377,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.84,
+      "decimal_odds": 1.83,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5434782608695652,
-      "implied_prob_fair": 0.5080213903743315,
+      "implied_prob_raw": 0.5464480874316939,
+      "implied_prob_fair": 0.5106951871657753,
       "source": "match:799377"
     },
     {
@@ -30,17 +30,17 @@
       "stage": "pre-match",
       "team": "LOUD",
       "team_tag": "LOUD",
-      "decimal_odds": 1.9,
+      "decimal_odds": 1.91,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5263157894736842,
-      "implied_prob_fair": 0.4919786096256684,
+      "implied_prob_raw": 0.5235602094240838,
+      "implied_prob_fair": 0.48930481283422456,
       "source": "match:799377"
     },
     {
       "match_id": 799377,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53804",
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53805",
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
@@ -48,35 +48,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.5494505494505494,
-      "implied_prob_fair": 0.5120643431635389,
-      "source": "match:799377"
-    },
-    {
-      "match_id": 799377,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53804",
-      "stage": "pre-match",
-      "team": "LOUD",
-      "team_tag": "LOUD",
-      "decimal_odds": 1.91,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5235602094240838,
-      "implied_prob_fair": 0.4879356568364612,
-      "source": "match:799377"
-    },
-    {
-      "match_id": 799377,
-      "bookmaker": "rainbet",
-      "bet_url": "/rr/bet/53805",
-      "stage": "pre-match",
-      "team": "FNATIC",
-      "team_tag": "FNC",
-      "decimal_odds": 1.87,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.53475935828877,
-      "implied_prob_fair": 0.5,
+      "implied_prob_fair": 0.5133689839572192,
       "source": "match:799377"
     },
     {
@@ -86,11 +58,11 @@
       "stage": "pre-match",
       "team": "LOUD",
       "team_tag": "LOUD",
-      "decimal_odds": 1.87,
+      "decimal_odds": 1.92,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.53475935828877,
-      "implied_prob_fair": 0.5,
+      "implied_prob_raw": 0.5208333333333334,
+      "implied_prob_fair": 0.4866310160427808,
       "source": "match:799377"
     }
   ]

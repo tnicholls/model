@@ -1,0 +1,69 @@
+{
+  "match_id": 799378,
+  "match_url": "/799378/sentinels-vs-g2-esports-red-bull-home-ground-2026-sf",
+  "date_display": "Sun, December 13, 2026",
+  "time_display": "5:00 AM",
+  "team1": "Sentinels",
+  "team2": "G2 Esports",
+  "event_name": "Red Bull Home Ground 2026",
+  "series": "Main Event\u2013Semifinals",
+  "captured_at": "2026-12-13T00:39:36.162159+00:00",
+  "lines": [
+    {
+      "match_id": 799378,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53808",
+      "stage": "pre-match",
+      "team": "Sentinels",
+      "team_tag": "SEN",
+      "decimal_odds": 2.29,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4366812227074236,
+      "implied_prob_fair": 0.40826873385012924,
+      "source": "match:799378"
+    },
+    {
+      "match_id": 799378,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53808",
+      "stage": "pre-match",
+      "team": "G2 Esports",
+      "team_tag": "G2",
+      "decimal_odds": 1.58,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6329113924050632,
+      "implied_prob_fair": 0.5917312661498708,
+      "source": "match:799378"
+    },
+    {
+      "match_id": 799378,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53809",
+      "stage": "pre-match",
+      "team": "Sentinels",
+      "team_tag": "SEN",
+      "decimal_odds": 2.22,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4504504504504504,
+      "implied_prob_fair": 0.418848167539267,
+      "source": "match:799378"
+    },
+    {
+      "match_id": 799378,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53809",
+      "stage": "pre-match",
+      "team": "G2 Esports",
+      "team_tag": "G2",
+      "decimal_odds": 1.6,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.625,
+      "implied_prob_fair": 0.5811518324607331,
+      "source": "match:799378"
+    }
+  ]
+}
