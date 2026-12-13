@@ -7,7 +7,7 @@
   "team2": "LEONES",
   "event_name": "VCT 2027: America Kickoff - LATAM Final",
   "series": "Final\u2013Grand Final",
-  "captured_at": "2026-12-13T22:39:58.353692+00:00",
+  "captured_at": "2026-12-13T23:16:07.292201+00:00",
   "lines": [
     {
       "match_id": 798650,
@@ -35,34 +35,6 @@
       "payout": null,
       "implied_prob_raw": 0.3921568627450981,
       "implied_prob_fair": 0.3609022556390977,
-      "source": "match:798650"
-    },
-    {
-      "match_id": 798650,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53704",
-      "stage": "pre-match",
-      "team": "9z Globant",
-      "team_tag": "9ZG",
-      "decimal_odds": 1.45,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.6896551724137931,
-      "implied_prob_fair": 0.6393034825870647,
-      "source": "match:798650"
-    },
-    {
-      "match_id": 798650,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53704",
-      "stage": "pre-match",
-      "team": "LEONES",
-      "team_tag": "LEO",
-      "decimal_odds": 2.57,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.38910505836575876,
-      "implied_prob_fair": 0.36069651741293535,
       "source": "match:798650"
     },
     {
