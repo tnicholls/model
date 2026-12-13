@@ -7,7 +7,7 @@
   "team2": "Rex Regum Qeon",
   "event_name": "Gwangju Esports Series Asia 2026",
   "series": "Main Event\u2013Day 2",
-  "captured_at": "2026-12-13T08:36:24.912607+00:00",
+  "captured_at": "2026-12-13T08:52:46.873288+00:00",
   "lines": [
     {
       "match_id": 799231,
@@ -39,30 +39,30 @@
     },
     {
       "match_id": 799231,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53824",
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53830",
       "stage": "pre-match",
       "team": "Gen.G",
       "team_tag": "GEN",
-      "decimal_odds": 2.16,
+      "decimal_odds": 2.24,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4629629629629629,
-      "implied_prob_fair": 0.42857142857142855,
+      "implied_prob_raw": 0.4464285714285714,
+      "implied_prob_fair": 0.41666666666666663,
       "source": "match:799231"
     },
     {
       "match_id": 799231,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53824",
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53830",
       "stage": "pre-match",
       "team": "Rex Regum Qeon",
       "team_tag": "RRQ",
-      "decimal_odds": 1.62,
+      "decimal_odds": 1.6,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6172839506172839,
-      "implied_prob_fair": 0.5714285714285714,
+      "implied_prob_raw": 0.625,
+      "implied_prob_fair": 0.5833333333333334,
       "source": "match:799231"
     }
   ]
