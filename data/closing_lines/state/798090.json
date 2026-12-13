@@ -7,7 +7,7 @@
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Grand Final",
-  "captured_at": "2026-12-13T07:12:02.358541+00:00",
+  "captured_at": "2026-12-13T07:28:24.477085+00:00",
   "lines": [
     {
       "match_id": 798090,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Xipto Esports",
       "team_tag": "XIP",
-      "decimal_odds": 1.81,
+      "decimal_odds": 1.76,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5524861878453039,
-      "implied_prob_fair": 0.5094850948509486,
+      "implied_prob_raw": 0.5681818181818182,
+      "implied_prob_fair": 0.5230352303523035,
       "source": "match:798090"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 1.88,
+      "decimal_odds": 1.93,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5319148936170213,
-      "implied_prob_fair": 0.4905149051490515,
+      "implied_prob_raw": 0.5181347150259068,
+      "implied_prob_fair": 0.47696476964769646,
       "source": "match:798090"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Xipto Esports",
       "team_tag": "XIP",
-      "decimal_odds": 1.78,
+      "decimal_odds": 1.74,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5617977528089888,
-      "implied_prob_fair": 0.5189189189189188,
+      "implied_prob_raw": 0.5747126436781609,
+      "implied_prob_fair": 0.5322580645161289,
       "source": "match:798090"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 1.92,
+      "decimal_odds": 1.98,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5208333333333334,
-      "implied_prob_fair": 0.48108108108108105,
+      "implied_prob_raw": 0.5050505050505051,
+      "implied_prob_fair": 0.46774193548387094,
       "source": "match:798090"
     }
   ]
