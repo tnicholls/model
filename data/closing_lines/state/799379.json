@@ -7,7 +7,7 @@
   "team2": "G2 Esports",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Grand Final",
-  "captured_at": "2026-12-13T11:53:43.145962+00:00",
+  "captured_at": "2026-12-13T17:16:27.447505+00:00",
   "lines": [
     {
       "match_id": 799379,
@@ -20,7 +20,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.5524861878453039,
-      "implied_prob_fair": 0.5173333333333333,
+      "implied_prob_fair": 0.5160427807486632,
       "source": "match:799379"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "pre-match",
       "team": "G2 Esports",
       "team_tag": "G2",
+      "decimal_odds": 1.93,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5181347150259068,
+      "implied_prob_fair": 0.48395721925133695,
+      "source": "match:799379"
+    },
+    {
+      "match_id": 799379,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53816",
+      "stage": "pre-match",
+      "team": "FNATIC",
+      "team_tag": "FNC",
+      "decimal_odds": 1.8,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5555555555555556,
+      "implied_prob_fair": 0.5187165775401069,
+      "source": "match:799379"
+    },
+    {
+      "match_id": 799379,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53816",
+      "stage": "pre-match",
+      "team": "G2 Esports",
+      "team_tag": "G2",
       "decimal_odds": 1.94,
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.5154639175257733,
-      "implied_prob_fair": 0.4826666666666667,
+      "implied_prob_fair": 0.48128342245989303,
       "source": "match:799379"
     },
     {
@@ -44,11 +72,11 @@
       "stage": "pre-match",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.91,
+      "decimal_odds": 1.85,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5235602094240838,
-      "implied_prob_fair": 0.48930481283422456,
+      "implied_prob_raw": 0.5405405405405405,
+      "implied_prob_fair": 0.5053475935828876,
       "source": "match:799379"
     },
     {
@@ -58,11 +86,11 @@
       "stage": "pre-match",
       "team": "G2 Esports",
       "team_tag": "G2",
-      "decimal_odds": 1.83,
+      "decimal_odds": 1.89,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5464480874316939,
-      "implied_prob_fair": 0.5106951871657753,
+      "implied_prob_raw": 0.5291005291005292,
+      "implied_prob_fair": 0.4946524064171124,
       "source": "match:799379"
     }
   ]
