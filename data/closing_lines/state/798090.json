@@ -7,7 +7,7 @@
   "team2": "Sharper Esports",
   "event_name": "VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs",
   "series": "Main Event\u2013Grand Final",
-  "captured_at": "2026-12-13T08:52:29.965120+00:00",
+  "captured_at": "2026-12-13T09:08:51.100756+00:00",
   "lines": [
     {
       "match_id": 798090,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Xipto Esports",
       "team_tag": "XIP",
-      "decimal_odds": 1.27,
+      "decimal_odds": 1.24,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7874015748031495,
-      "implied_prob_fair": 0.7309322033898306,
+      "implied_prob_raw": 0.8064516129032259,
+      "implied_prob_fair": 0.7469387755102042,
       "source": "match:798090"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Sharper Esports",
       "team_tag": "SP",
-      "decimal_odds": 3.45,
+      "decimal_odds": 3.66,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2898550724637681,
-      "implied_prob_fair": 0.26906779661016955,
+      "implied_prob_raw": 0.27322404371584696,
+      "implied_prob_fair": 0.2530612244897959,
       "source": "match:798090"
     }
   ]
