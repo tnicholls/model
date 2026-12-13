@@ -7,7 +7,7 @@
   "team2": "G2 Esports",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Semifinals",
-  "captured_at": "2026-12-13T01:12:28.023550+00:00",
+  "captured_at": "2026-12-13T01:28:52.521868+00:00",
   "lines": [
     {
       "match_id": 799378,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Sentinels",
       "team_tag": "SEN",
-      "decimal_odds": 2.3,
+      "decimal_odds": 2.26,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4347826086956522,
-      "implied_prob_fair": 0.40568475452196384,
+      "implied_prob_raw": 0.4424778761061947,
+      "implied_prob_fair": 0.4145077720207254,
       "source": "match:799378"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "G2 Esports",
       "team_tag": "G2",
-      "decimal_odds": 1.57,
+      "decimal_odds": 1.6,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6369426751592356,
-      "implied_prob_fair": 0.5943152454780362,
+      "implied_prob_raw": 0.625,
+      "implied_prob_fair": 0.5854922279792746,
       "source": "match:799378"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Sentinels",
       "team_tag": "SEN",
-      "decimal_odds": 2.11,
+      "decimal_odds": 2.16,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.47393364928909953,
-      "implied_prob_fair": 0.4417989417989418,
+      "implied_prob_raw": 0.4629629629629629,
+      "implied_prob_fair": 0.43307086614173224,
       "source": "match:799378"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "G2 Esports",
       "team_tag": "G2",
-      "decimal_odds": 1.67,
+      "decimal_odds": 1.65,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5988023952095809,
-      "implied_prob_fair": 0.5582010582010583,
+      "implied_prob_raw": 0.6060606060606061,
+      "implied_prob_fair": 0.5669291338582677,
       "source": "match:799378"
     }
   ]
