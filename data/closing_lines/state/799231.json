@@ -7,7 +7,7 @@
   "team2": "Rex Regum Qeon",
   "event_name": "Gwangju Esports Series Asia 2026",
   "series": "Main Event\u2013Day 2",
-  "captured_at": "2026-12-13T09:25:30.289011+00:00",
+  "captured_at": "2026-12-13T11:54:07.499364+00:00",
   "lines": [
     {
       "match_id": 799231,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Gen.G",
       "team_tag": "GEN",
-      "decimal_odds": 2.17,
+      "decimal_odds": 2.14,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4608294930875576,
-      "implied_prob_fair": 0.42894736842105263,
+      "implied_prob_raw": 0.4672897196261682,
+      "implied_prob_fair": 0.4338624338624339,
       "source": "match:799231"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Rex Regum Qeon",
       "team_tag": "RRQ",
-      "decimal_odds": 1.63,
+      "decimal_odds": 1.64,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6134969325153374,
-      "implied_prob_fair": 0.5710526315789474,
+      "implied_prob_raw": 0.6097560975609756,
+      "implied_prob_fair": 0.5661375661375662,
       "source": "match:799231"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Gen.G",
       "team_tag": "GEN",
-      "decimal_odds": 2.16,
+      "decimal_odds": 2.14,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4629629629629629,
-      "implied_prob_fair": 0.42857142857142855,
+      "implied_prob_raw": 0.4672897196261682,
+      "implied_prob_fair": 0.4323607427055703,
       "source": "match:799231"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Rex Regum Qeon",
       "team_tag": "RRQ",
-      "decimal_odds": 1.62,
+      "decimal_odds": 1.63,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6172839506172839,
-      "implied_prob_fair": 0.5714285714285714,
+      "implied_prob_raw": 0.6134969325153374,
+      "implied_prob_fair": 0.5676392572944297,
       "source": "match:799231"
     },
     {
