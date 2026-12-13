@@ -7,7 +7,7 @@
   "team2": "LOUD",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Semifinals",
-  "captured_at": "2026-12-13T01:45:36.279934+00:00",
+  "captured_at": "2026-12-13T02:04:22.897076+00:00",
   "lines": [
     {
       "match_id": 799377,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.21,
+      "decimal_odds": 1.15,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7716981132075472,
+      "implied_prob_raw": 0.8695652173913044,
+      "implied_prob_fair": 0.8108552631578947,
       "source": "match:799377"
     },
     {
@@ -30,39 +30,11 @@
       "stage": "live",
       "team": "LOUD",
       "team_tag": "LOUD",
-      "decimal_odds": 4.09,
+      "decimal_odds": 4.93,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.24449877750611249,
-      "implied_prob_fair": 0.22830188679245286,
-      "source": "match:799377"
-    },
-    {
-      "match_id": 799377,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53804",
-      "stage": "live",
-      "team": "FNATIC",
-      "team_tag": "FNC",
-      "decimal_odds": 1.19,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.8403361344537815,
-      "implied_prob_fair": 0.7804428044280443,
-      "source": "match:799377"
-    },
-    {
-      "match_id": 799377,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53804",
-      "stage": "live",
-      "team": "LOUD",
-      "team_tag": "LOUD",
-      "decimal_odds": 4.23,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.23640661938534277,
-      "implied_prob_fair": 0.2195571955719557,
+      "implied_prob_raw": 0.20283975659229211,
+      "implied_prob_fair": 0.18914473684210525,
       "source": "match:799377"
     },
     {
