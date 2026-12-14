@@ -7,7 +7,7 @@
   "team2": "LEONES",
   "event_name": "VCT 2027: America Kickoff - LATAM Final",
   "series": "Final\u2013Grand Final",
-  "captured_at": "2026-12-14T19:48:16.883970+00:00",
+  "captured_at": "2026-12-14T21:42:14.874280+00:00",
   "lines": [
     {
       "match_id": 798650,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.43,
+      "decimal_odds": 1.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6993006993006994,
-      "implied_prob_fair": 0.6433915211970075,
+      "implied_prob_raw": 0.7042253521126761,
+      "implied_prob_fair": 0.6476426799007444,
       "source": "match:798650"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "LEONES",
       "team_tag": "LEO",
-      "decimal_odds": 2.58,
+      "decimal_odds": 2.61,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.38759689922480617,
-      "implied_prob_fair": 0.35660847880299246,
+      "implied_prob_raw": 0.3831417624521073,
+      "implied_prob_fair": 0.3523573200992556,
       "source": "match:798650"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.49,
+      "decimal_odds": 1.47,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6711409395973155,
-      "implied_prob_fair": 0.6256281407035176,
+      "implied_prob_raw": 0.6802721088435374,
+      "implied_prob_fair": 0.6334164588528678,
       "source": "match:798650"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "LEONES",
       "team_tag": "LEO",
-      "decimal_odds": 2.49,
+      "decimal_odds": 2.54,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4016064257028112,
-      "implied_prob_fair": 0.37437185929648237,
+      "implied_prob_raw": 0.39370078740157477,
+      "implied_prob_fair": 0.3665835411471321,
       "source": "match:798650"
     },
     {
