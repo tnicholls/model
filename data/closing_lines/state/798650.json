@@ -7,7 +7,7 @@
   "team2": "LEONES",
   "event_name": "VCT 2027: America Kickoff - LATAM Final",
   "series": "Final\u2013Grand Final",
-  "captured_at": "2026-12-14T21:42:14.874280+00:00",
+  "captured_at": "2026-12-14T23:29:17.112905+00:00",
   "lines": [
     {
       "match_id": 798650,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.42,
+      "decimal_odds": 1.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7042253521126761,
-      "implied_prob_fair": 0.6476426799007444,
+      "implied_prob_raw": 0.7142857142857143,
+      "implied_prob_fair": 0.6593673965936739,
       "source": "match:798650"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "LEONES",
       "team_tag": "LEO",
-      "decimal_odds": 2.61,
+      "decimal_odds": 2.71,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3831417624521073,
-      "implied_prob_fair": 0.3523573200992556,
+      "implied_prob_raw": 0.36900369003690037,
+      "implied_prob_fair": 0.340632603406326,
       "source": "match:798650"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.47,
+      "decimal_odds": 1.41,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6802721088435374,
-      "implied_prob_fair": 0.6334164588528678,
+      "implied_prob_raw": 0.7092198581560284,
+      "implied_prob_fair": 0.6585956416464892,
       "source": "match:798650"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "LEONES",
       "team_tag": "LEO",
-      "decimal_odds": 2.54,
+      "decimal_odds": 2.72,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.39370078740157477,
-      "implied_prob_fair": 0.3665835411471321,
+      "implied_prob_raw": 0.3676470588235294,
+      "implied_prob_fair": 0.3414043583535109,
       "source": "match:798650"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "9z Globant",
       "team_tag": "9ZG",
-      "decimal_odds": 1.42,
+      "decimal_odds": 1.38,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7042253521126761,
-      "implied_prob_fair": 0.6586538461538461,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.677570093457944,
       "source": "match:798650"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "LEONES",
       "team_tag": "LEO",
-      "decimal_odds": 2.74,
+      "decimal_odds": 2.9,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.36496350364963503,
-      "implied_prob_fair": 0.3413461538461538,
+      "implied_prob_raw": 0.3448275862068966,
+      "implied_prob_fair": 0.32242990654205606,
       "source": "match:798650"
     }
   ]
