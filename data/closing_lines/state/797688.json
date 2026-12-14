@@ -1,0 +1,69 @@
+{
+  "match_id": 797688,
+  "match_url": "/797688/any-questions-gaming-vs-unsettled-resentment-china-national-tournament-season-7-finals-sf",
+  "date_display": "Sat, December 19, 2026",
+  "time_display": "6:00 AM",
+  "team1": "Any Questions Gaming",
+  "team2": "Unsettled Resentment",
+  "event_name": "China National Tournament Season 7: Finals",
+  "series": "Playoffs\u2013Semifinals",
+  "captured_at": "2026-12-14T09:36:22.272308+00:00",
+  "lines": [
+    {
+      "match_id": 797688,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53546",
+      "stage": "pre-match",
+      "team": "Any Questions Gaming",
+      "team_tag": "AQ",
+      "decimal_odds": 1.37,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6745843230403801,
+      "source": "match:797688"
+    },
+    {
+      "match_id": 797688,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53546",
+      "stage": "pre-match",
+      "team": "Unsettled Resentment",
+      "team_tag": "UR",
+      "decimal_odds": 2.84,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.35211267605633806,
+      "implied_prob_fair": 0.32541567695962,
+      "source": "match:797688"
+    },
+    {
+      "match_id": 797688,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53558",
+      "stage": "pre-match",
+      "team": "Any Questions Gaming",
+      "team_tag": "AQ",
+      "decimal_odds": 1.37,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6761229314420805,
+      "source": "match:797688"
+    },
+    {
+      "match_id": 797688,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53558",
+      "stage": "pre-match",
+      "team": "Unsettled Resentment",
+      "team_tag": "UR",
+      "decimal_odds": 2.86,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3496503496503497,
+      "implied_prob_fair": 0.3238770685579197,
+      "source": "match:797688"
+    }
+  ]
+}
