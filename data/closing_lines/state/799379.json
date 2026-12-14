@@ -7,7 +7,7 @@
   "team2": "G2 Esports",
   "event_name": "Red Bull Home Ground 2026",
   "series": "Main Event\u2013Grand Final",
-  "captured_at": "2026-12-14T02:58:56.247988+00:00",
+  "captured_at": "2026-12-14T03:18:07.691349+00:00",
   "lines": [
     {
       "match_id": 799379,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.09,
+      "decimal_odds": 1.15,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9174311926605504,
-      "implied_prob_fair": 0.8563899868247694,
+      "implied_prob_raw": 0.8695652173913044,
+      "implied_prob_fair": 0.8130081300813009,
       "source": "match:799379"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "G2 Esports",
       "team_tag": "G2",
-      "decimal_odds": 6.5,
+      "decimal_odds": 5.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.15384615384615385,
-      "implied_prob_fair": 0.1436100131752306,
+      "implied_prob_raw": 0.2,
+      "implied_prob_fair": 0.18699186991869918,
       "source": "match:799379"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "FNATIC",
       "team_tag": "FNC",
-      "decimal_odds": 1.09,
+      "decimal_odds": 1.15,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9174311926605504,
-      "implied_prob_fair": 0.8563899868247694,
+      "implied_prob_raw": 0.8695652173913044,
+      "implied_prob_fair": 0.8130081300813009,
       "source": "match:799379"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "G2 Esports",
       "team_tag": "G2",
-      "decimal_odds": 6.5,
+      "decimal_odds": 5.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.15384615384615385,
-      "implied_prob_fair": 0.1436100131752306,
+      "implied_prob_raw": 0.2,
+      "implied_prob_fair": 0.18699186991869918,
       "source": "match:799379"
     },
     {
