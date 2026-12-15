@@ -7,7 +7,7 @@
   "team2": "PEAKY",
   "event_name": "TESFED Turkish Cup 2026",
   "series": "Main Event\u2013Opening (B)",
-  "captured_at": "2026-12-15T15:39:32.190084+00:00",
+  "captured_at": "2026-12-15T15:56:07.184331+00:00",
   "lines": [
     {
       "match_id": 802295,
@@ -20,7 +20,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.9900990099009901,
-      "implied_prob_fair": 0.9348807221147647,
+      "implied_prob_fair": 0.9369144284821986,
       "source": "match:802295"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "PEAKY",
       "team_tag": "PEAK",
-      "decimal_odds": 14.5,
+      "decimal_odds": 15.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.06896551724137931,
-      "implied_prob_fair": 0.06511927788523533,
+      "implied_prob_raw": 0.06666666666666667,
+      "implied_prob_fair": 0.06308557151780138,
       "source": "match:802295"
     },
     {
@@ -48,7 +48,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.9900990099009901,
-      "implied_prob_fair": 0.9348807221147647,
+      "implied_prob_fair": 0.9369144284821986,
       "source": "match:802295"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "PEAKY",
       "team_tag": "PEAK",
-      "decimal_odds": 14.5,
+      "decimal_odds": 15.0,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.06896551724137931,
-      "implied_prob_fair": 0.06511927788523533,
+      "implied_prob_raw": 0.06666666666666667,
+      "implied_prob_fair": 0.06308557151780138,
       "source": "match:802295"
     }
   ]
