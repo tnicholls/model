@@ -7,7 +7,7 @@
   "team2": "ELEVATE",
   "event_name": "VCT 2027: America Kickoff - Last Chance Qualifier",
   "series": "Main Event\u2013Round Robin",
-  "captured_at": "2026-12-15T20:20:56.738339+00:00",
+  "captured_at": "2026-12-15T23:10:00.330673+00:00",
   "lines": [
     {
       "match_id": 799041,
@@ -35,34 +35,6 @@
       "payout": null,
       "implied_prob_raw": 0.29411764705882354,
       "implied_prob_fair": 0.2703862660944206,
-      "source": "match:799041"
-    },
-    {
-      "match_id": 799041,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53709",
-      "stage": "pre-match",
-      "team": "YFP",
-      "team_tag": "YFP",
-      "decimal_odds": 1.21,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7525562372188139,
-      "source": "match:799041"
-    },
-    {
-      "match_id": 799041,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53709",
-      "stage": "pre-match",
-      "team": "ELEVATE",
-      "team_tag": "ELV",
-      "decimal_odds": 3.68,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.2717391304347826,
-      "implied_prob_fair": 0.24744376278118607,
       "source": "match:799041"
     }
   ]
