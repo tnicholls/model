@@ -7,7 +7,7 @@
   "team2": "Rex Regum Qeon",
   "event_name": "Gwangju Esports Series Asia 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-15T00:02:23.675057+00:00",
+  "captured_at": "2026-12-15T05:40:07.465628+00:00",
   "lines": [
     {
       "match_id": 799229,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Nongshim RedForce",
       "team_tag": "NS",
-      "decimal_odds": 1.7,
+      "decimal_odds": 1.74,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5882352941176471,
-      "implied_prob_fair": 0.5466666666666666,
+      "implied_prob_raw": 0.5747126436781609,
+      "implied_prob_fair": 0.5335120643431636,
       "source": "match:799229"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Rex Regum Qeon",
       "team_tag": "RRQ",
-      "decimal_odds": 2.05,
+      "decimal_odds": 1.99,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.48780487804878053,
-      "implied_prob_fair": 0.4533333333333333,
+      "implied_prob_raw": 0.5025125628140703,
+      "implied_prob_fair": 0.46648793565683644,
       "source": "match:799229"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Nongshim RedForce",
       "team_tag": "NS",
-      "decimal_odds": 1.66,
+      "decimal_odds": 1.73,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6024096385542169,
-      "implied_prob_fair": 0.5573333333333332,
+      "implied_prob_raw": 0.5780346820809249,
+      "implied_prob_fair": 0.5349462365591399,
       "source": "match:799229"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Rex Regum Qeon",
       "team_tag": "RRQ",
-      "decimal_odds": 2.09,
+      "decimal_odds": 1.99,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.47846889952153115,
-      "implied_prob_fair": 0.44266666666666665,
+      "implied_prob_raw": 0.5025125628140703,
+      "implied_prob_fair": 0.46505376344086025,
       "source": "match:799229"
     },
     {
