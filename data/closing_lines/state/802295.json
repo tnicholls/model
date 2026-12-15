@@ -7,7 +7,7 @@
   "team2": "PEAKY",
   "event_name": "TESFED Turkish Cup 2026",
   "series": "Main Event\u2013Opening (B)",
-  "captured_at": "2026-12-15T15:22:58.256506+00:00",
+  "captured_at": "2026-12-15T15:39:32.190084+00:00",
   "lines": [
     {
       "match_id": 802295,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "BBL Esports",
       "team_tag": "BBL",
-      "decimal_odds": 1.06,
+      "decimal_odds": 1.01,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9433962264150942,
-      "implied_prob_fair": 0.8700980392156863,
+      "implied_prob_raw": 0.9900990099009901,
+      "implied_prob_fair": 0.9348807221147647,
       "source": "match:802295"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "PEAKY",
       "team_tag": "PEAK",
-      "decimal_odds": 7.1,
+      "decimal_odds": 14.5,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.14084507042253522,
-      "implied_prob_fair": 0.12990196078431376,
+      "implied_prob_raw": 0.06896551724137931,
+      "implied_prob_fair": 0.06511927788523533,
       "source": "match:802295"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "BBL Esports",
       "team_tag": "BBL",
-      "decimal_odds": 1.06,
+      "decimal_odds": 1.01,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9433962264150942,
-      "implied_prob_fair": 0.8700980392156863,
+      "implied_prob_raw": 0.9900990099009901,
+      "implied_prob_fair": 0.9348807221147647,
       "source": "match:802295"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "PEAKY",
       "team_tag": "PEAK",
-      "decimal_odds": 7.1,
+      "decimal_odds": 14.5,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.14084507042253522,
-      "implied_prob_fair": 0.12990196078431376,
+      "implied_prob_raw": 0.06896551724137931,
+      "implied_prob_fair": 0.06511927788523533,
       "source": "match:802295"
     }
   ]
