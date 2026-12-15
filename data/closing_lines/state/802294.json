@@ -7,7 +7,7 @@
   "team2": "Fire Flux Esports",
   "event_name": "TESFED Turkish Cup 2026",
   "series": "Main Event\u2013Decider (A)",
-  "captured_at": "2026-12-15T10:50:16.790295+00:00",
+  "captured_at": "2026-12-15T13:35:16.559322+00:00",
   "lines": [
     {
       "match_id": 802294,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 1.67,
+      "decimal_odds": 1.66,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5988023952095809,
-      "implied_prob_fair": 0.5474254742547425,
+      "implied_prob_raw": 0.6024096385542169,
+      "implied_prob_fair": 0.5525606469002695,
       "source": "match:802294"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Fire Flux Esports",
       "team_tag": "FF",
-      "decimal_odds": 2.02,
+      "decimal_odds": 2.05,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.49504950495049505,
-      "implied_prob_fair": 0.4525745257452574,
+      "implied_prob_raw": 0.48780487804878053,
+      "implied_prob_fair": 0.44743935309973043,
       "source": "match:802294"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 1.68,
+      "decimal_odds": 1.67,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5952380952380952,
-      "implied_prob_fair": 0.5483870967741936,
+      "implied_prob_raw": 0.5988023952095809,
+      "implied_prob_fair": 0.5522788203753352,
       "source": "match:802294"
     },
     {
@@ -58,11 +58,39 @@
       "stage": "pre-match",
       "team": "Fire Flux Esports",
       "team_tag": "FF",
-      "decimal_odds": 2.04,
+      "decimal_odds": 2.06,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.49019607843137253,
-      "implied_prob_fair": 0.45161290322580644,
+      "implied_prob_raw": 0.4854368932038835,
+      "implied_prob_fair": 0.44772117962466484,
+      "source": "match:802294"
+    },
+    {
+      "match_id": 802294,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53856",
+      "stage": "pre-match",
+      "team": "PCIFIC Esports",
+      "team_tag": "PCF",
+      "decimal_odds": 1.57,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6369426751592356,
+      "implied_prob_fair": 0.5857519788918206,
+      "source": "match:802294"
+    },
+    {
+      "match_id": 802294,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53856",
+      "stage": "pre-match",
+      "team": "Fire Flux Esports",
+      "team_tag": "FF",
+      "decimal_odds": 2.22,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4504504504504504,
+      "implied_prob_fair": 0.41424802110817943,
       "source": "match:802294"
     }
   ]
