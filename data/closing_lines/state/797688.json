@@ -7,7 +7,7 @@
   "team2": "Unsettled Resentment",
   "event_name": "China National Tournament Season 7: Finals",
   "series": "Playoffs\u2013Semifinals",
-  "captured_at": "2026-12-15T05:56:35.837897+00:00",
+  "captured_at": "2026-12-15T10:50:44.006205+00:00",
   "lines": [
     {
       "match_id": 797688,
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "Any Questions Gaming",
       "team_tag": "AQ",
-      "decimal_odds": 1.39,
+      "decimal_odds": 1.38,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7194244604316548,
-      "implied_prob_fair": 0.6713947990543735,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.676056338028169,
       "source": "match:797688"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "Unsettled Resentment",
       "team_tag": "UR",
-      "decimal_odds": 2.84,
+      "decimal_odds": 2.88,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.35211267605633806,
-      "implied_prob_fair": 0.32860520094562645,
+      "implied_prob_raw": 0.3472222222222222,
+      "implied_prob_fair": 0.3239436619718309,
       "source": "match:797688"
     }
   ]

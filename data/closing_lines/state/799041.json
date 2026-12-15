@@ -1,0 +1,69 @@
+{
+  "match_id": 799041,
+  "match_url": "/799041/yfp-vs-elevate-vct-2027-america-kickoff-last-chance-qualifier-rr",
+  "date_display": "Thu, December 17, 2026",
+  "time_display": "8:00 PM",
+  "team1": "YFP",
+  "team2": "ELEVATE",
+  "event_name": "VCT 2027: America Kickoff - Last Chance Qualifier",
+  "series": "Main Event\u2013Round Robin",
+  "captured_at": "2026-12-15T10:50:27.761759+00:00",
+  "lines": [
+    {
+      "match_id": 799041,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53703",
+      "stage": "pre-match",
+      "team": "YFP",
+      "team_tag": "YFP",
+      "decimal_odds": 1.26,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7936507936507936,
+      "implied_prob_fair": 0.7296137339055794,
+      "source": "match:799041"
+    },
+    {
+      "match_id": 799041,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53703",
+      "stage": "pre-match",
+      "team": "ELEVATE",
+      "team_tag": "ELV",
+      "decimal_odds": 3.4,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.29411764705882354,
+      "implied_prob_fair": 0.2703862660944206,
+      "source": "match:799041"
+    },
+    {
+      "match_id": 799041,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53709",
+      "stage": "pre-match",
+      "team": "YFP",
+      "team_tag": "YFP",
+      "decimal_odds": 1.21,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8264462809917356,
+      "implied_prob_fair": 0.7525562372188139,
+      "source": "match:799041"
+    },
+    {
+      "match_id": 799041,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53709",
+      "stage": "pre-match",
+      "team": "ELEVATE",
+      "team_tag": "ELV",
+      "decimal_odds": 3.68,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2717391304347826,
+      "implied_prob_fair": 0.24744376278118607,
+      "source": "match:799041"
+    }
+  ]
+}
