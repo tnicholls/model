@@ -7,7 +7,7 @@
   "team2": "Boston Nine",
   "event_name": "TESFED Turkish Cup 2026",
   "series": "Main Event\u2013Opening (B)",
-  "captured_at": "2026-12-15T14:28:29.458355+00:00",
+  "captured_at": "2026-12-15T14:45:06.782107+00:00",
   "lines": [
     {
       "match_id": 802296,
@@ -20,7 +20,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.8130081300813008,
-      "implied_prob_fair": 0.7588235294117648,
+      "implied_prob_fair": 0.7611650485436894,
       "source": "match:802296"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Boston Nine",
       "team_tag": "BOST",
-      "decimal_odds": 3.87,
+      "decimal_odds": 3.92,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.25839793281653745,
-      "implied_prob_fair": 0.2411764705882353,
+      "implied_prob_raw": 0.25510204081632654,
+      "implied_prob_fair": 0.2388349514563107,
       "source": "match:802296"
     },
     {
@@ -48,7 +48,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.8403361344537815,
-      "implied_prob_fair": 0.7754716981132075,
+      "implied_prob_fair": 0.7779850746268657,
       "source": "match:802296"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Boston Nine",
       "team_tag": "BOST",
-      "decimal_odds": 4.11,
+      "decimal_odds": 4.17,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.24330900243309,
-      "implied_prob_fair": 0.22452830188679243,
+      "implied_prob_raw": 0.23980815347721823,
+      "implied_prob_fair": 0.22201492537313433,
       "source": "match:802296"
     }
   ]
