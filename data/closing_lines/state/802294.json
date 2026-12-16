@@ -7,7 +7,7 @@
   "team2": "Fire Flux Esports",
   "event_name": "TESFED Turkish Cup 2026",
   "series": "Main Event\u2013Decider (A)",
-  "captured_at": "2026-12-16T13:38:48.480396+00:00",
+  "captured_at": "2026-12-16T14:14:23.308028+00:00",
   "lines": [
     {
       "match_id": 802294,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 1.53,
+      "decimal_odds": 1.49,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6535947712418301,
-      "implied_prob_fair": 0.6015625000000001,
+      "implied_prob_raw": 0.6711409395973155,
+      "implied_prob_fair": 0.617948717948718,
       "source": "match:802294"
     },
     {
@@ -30,39 +30,11 @@
       "stage": "pre-match",
       "team": "Fire Flux Esports",
       "team_tag": "FF",
-      "decimal_odds": 2.31,
+      "decimal_odds": 2.41,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4329004329004329,
-      "implied_prob_fair": 0.39843750000000006,
-      "source": "match:802294"
-    },
-    {
-      "match_id": 802294,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53853",
-      "stage": "pre-match",
-      "team": "PCIFIC Esports",
-      "team_tag": "PCF",
-      "decimal_odds": 1.49,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.6711409395973155,
-      "implied_prob_fair": 0.6198979591836735,
-      "source": "match:802294"
-    },
-    {
-      "match_id": 802294,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53853",
-      "stage": "pre-match",
-      "team": "Fire Flux Esports",
-      "team_tag": "FF",
-      "decimal_odds": 2.43,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.4115226337448559,
-      "implied_prob_fair": 0.3801020408163265,
+      "implied_prob_raw": 0.41493775933609955,
+      "implied_prob_fair": 0.382051282051282,
       "source": "match:802294"
     },
     {
