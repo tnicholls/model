@@ -7,7 +7,7 @@
   "team2": "Fire Flux Esports",
   "event_name": "TESFED Turkish Cup 2026",
   "series": "Main Event\u2013Decider (A)",
-  "captured_at": "2026-12-16T16:26:58.595004+00:00",
+  "captured_at": "2026-12-16T17:06:42.538557+00:00",
   "lines": [
     {
       "match_id": 802294,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 1.23,
+      "decimal_odds": 1.17,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8130081300813008,
-      "implied_prob_fair": 0.7515151515151515,
+      "implied_prob_raw": 0.8547008547008548,
+      "implied_prob_fair": 0.7925531914893617,
       "source": "match:802294"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Fire Flux Esports",
       "team_tag": "FF",
-      "decimal_odds": 3.72,
+      "decimal_odds": 4.47,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.26881720430107525,
-      "implied_prob_fair": 0.24848484848484848,
+      "implied_prob_raw": 0.2237136465324385,
+      "implied_prob_fair": 0.2074468085106383,
       "source": "match:802294"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 1.25,
+      "decimal_odds": 1.12,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8,
-      "implied_prob_fair": 0.7401247401247402,
+      "implied_prob_raw": 0.8928571428571428,
+      "implied_prob_fair": 0.8282208588957055,
       "source": "match:802294"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Fire Flux Esports",
       "team_tag": "FF",
-      "decimal_odds": 3.56,
+      "decimal_odds": 5.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2808988764044944,
-      "implied_prob_fair": 0.2598752598752599,
+      "implied_prob_raw": 0.18518518518518517,
+      "implied_prob_fair": 0.17177914110429449,
       "source": "match:802294"
     },
     {
