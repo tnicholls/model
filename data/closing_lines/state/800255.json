@@ -7,7 +7,7 @@
   "team2": "Aurora Gaming",
   "event_name": "Project Blender 2026",
   "series": "Phase 3\u2013Quarterfinals",
-  "captured_at": "2026-12-16T07:17:28.211438+00:00",
+  "captured_at": "2026-12-16T07:34:02.924733+00:00",
   "lines": [
     {
       "match_id": 800255,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.29673590504451036,
       "implied_prob_fair": 0.276824034334764,
+      "source": "match:800255"
+    },
+    {
+      "match_id": 800255,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53814",
+      "stage": "pre-match",
+      "team": "FUT Esports",
+      "team_tag": "FUT",
+      "decimal_odds": 1.29,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7751937984496123,
+      "implied_prob_fair": 0.7237687366167023,
+      "source": "match:800255"
+    },
+    {
+      "match_id": 800255,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53814",
+      "stage": "pre-match",
+      "team": "Aurora Gaming",
+      "team_tag": "AURA",
+      "decimal_odds": 3.38,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2958579881656805,
+      "implied_prob_fair": 0.2762312633832977,
       "source": "match:800255"
     }
   ]
