@@ -7,7 +7,7 @@
   "team2": "Boston Nine",
   "event_name": "TESFED Turkish Cup 2026",
   "series": "Main Event\u2013Decider (B)",
-  "captured_at": "2026-12-16T14:14:24.955595+00:00",
+  "captured_at": "2026-12-16T14:30:59.008816+00:00",
   "lines": [
     {
       "match_id": 802299,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 1.21,
+      "decimal_odds": 1.22,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8264462809917356,
-      "implied_prob_fair": 0.7673076923076922,
+      "implied_prob_raw": 0.819672131147541,
+      "implied_prob_fair": 0.7603143418467585,
       "source": "match:802299"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Boston Nine",
       "team_tag": "BOST",
-      "decimal_odds": 3.99,
+      "decimal_odds": 3.87,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2506265664160401,
-      "implied_prob_fair": 0.23269230769230764,
+      "implied_prob_raw": 0.25839793281653745,
+      "implied_prob_fair": 0.23968565815324167,
       "source": "match:802299"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 1.19,
+      "decimal_odds": 1.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8403361344537815,
-      "implied_prob_fair": 0.777570093457944,
+      "implied_prob_raw": 0.8333333333333334,
+      "implied_prob_fair": 0.7709923664122138,
       "source": "match:802299"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Boston Nine",
       "team_tag": "BOST",
-      "decimal_odds": 4.16,
+      "decimal_odds": 4.04,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.24038461538461536,
-      "implied_prob_fair": 0.22242990654205608,
+      "implied_prob_raw": 0.24752475247524752,
+      "implied_prob_fair": 0.22900763358778628,
       "source": "match:802299"
     }
   ]
