@@ -7,7 +7,7 @@
   "team2": "Rex Regum Qeon",
   "event_name": "Gwangju Esports Series Asia 2026",
   "series": "Main Event\u2013Day 1",
-  "captured_at": "2026-12-16T16:10:53.648805+00:00",
+  "captured_at": "2026-12-16T16:27:28.121518+00:00",
   "lines": [
     {
       "match_id": 799229,
@@ -35,34 +35,6 @@
       "payout": null,
       "implied_prob_raw": 0.5,
       "implied_prob_fair": 0.46524064171123,
-      "source": "match:799229"
-    },
-    {
-      "match_id": 799229,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53823",
-      "stage": "pre-match",
-      "team": "Nongshim RedForce",
-      "team_tag": "NS",
-      "decimal_odds": 1.76,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5681818181818182,
-      "implied_prob_fair": 0.5281501340482575,
-      "source": "match:799229"
-    },
-    {
-      "match_id": 799229,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53823",
-      "stage": "pre-match",
-      "team": "Rex Regum Qeon",
-      "team_tag": "RRQ",
-      "decimal_odds": 1.97,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.5076142131979695,
-      "implied_prob_fair": 0.47184986595174266,
       "source": "match:799229"
     },
     {

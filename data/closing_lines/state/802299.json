@@ -7,7 +7,7 @@
   "team2": "Boston Nine",
   "event_name": "TESFED Turkish Cup 2026",
   "series": "Main Event\u2013Decider (B)",
-  "captured_at": "2026-12-16T16:10:25.647009+00:00",
+  "captured_at": "2026-12-16T16:27:00.241176+00:00",
   "lines": [
     {
       "match_id": 802299,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 1.05,
+      "decimal_odds": 1.03,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9523809523809523,
-      "implied_prob_fair": 0.8813559322033898,
+      "implied_prob_raw": 0.970873786407767,
+      "implied_prob_fair": 0.902184235517569,
       "source": "match:802299"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Boston Nine",
       "team_tag": "BOST",
-      "decimal_odds": 7.8,
+      "decimal_odds": 9.5,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.12820512820512822,
-      "implied_prob_fair": 0.11864406779661019,
+      "implied_prob_raw": 0.10526315789473684,
+      "implied_prob_fair": 0.09781576448243115,
       "source": "match:802299"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 1.08,
+      "decimal_odds": 1.03,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9259259259259258,
-      "implied_prob_fair": 0.8593749999999999,
+      "implied_prob_raw": 0.970873786407767,
+      "implied_prob_fair": 0.902184235517569,
       "source": "match:802299"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Boston Nine",
       "team_tag": "BOST",
-      "decimal_odds": 6.6,
+      "decimal_odds": 9.5,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.15151515151515152,
-      "implied_prob_fair": 0.140625,
+      "implied_prob_raw": 0.10526315789473684,
+      "implied_prob_fair": 0.09781576448243115,
       "source": "match:802299"
     }
   ]
