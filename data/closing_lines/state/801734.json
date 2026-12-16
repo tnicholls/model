@@ -1,0 +1,41 @@
+{
+  "match_id": 801734,
+  "match_url": "/801734/kryon-esports-vs-meatzn-vct-2027-pacific-kickoff-last-chance-ubsf",
+  "date_display": "Thu, December 17, 2026",
+  "time_display": "12:00 PM",
+  "team1": "Kryon Esports",
+  "team2": "MeatZn",
+  "event_name": "VCT 2027: Pacific Kickoff - Last Chance",
+  "series": "Main Event\u2013Upper Semifinals",
+  "captured_at": "2026-12-16T06:44:19.741885+00:00",
+  "lines": [
+    {
+      "match_id": 801734,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53863",
+      "stage": "pre-match",
+      "team": "Kryon Esports",
+      "team_tag": "KRN",
+      "decimal_odds": null,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": null,
+      "implied_prob_fair": null,
+      "source": "match:801734"
+    },
+    {
+      "match_id": 801734,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53863",
+      "stage": "pre-match",
+      "team": "MeatZn",
+      "team_tag": "MZN",
+      "decimal_odds": null,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": null,
+      "implied_prob_fair": null,
+      "source": "match:801734"
+    }
+  ]
+}
