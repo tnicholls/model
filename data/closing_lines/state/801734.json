@@ -7,7 +7,7 @@
   "team2": "MeatZn",
   "event_name": "VCT 2027: Pacific Kickoff - Last Chance",
   "series": "Main Event\u2013Upper Semifinals",
-  "captured_at": "2026-12-16T11:25:52.070988+00:00",
+  "captured_at": "2026-12-16T11:42:26.411537+00:00",
   "lines": [
     {
       "match_id": 801734,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.5780346820809249,
       "implied_prob_fair": 0.5286103542234333,
+      "source": "match:801734"
+    },
+    {
+      "match_id": 801734,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53864",
+      "stage": "pre-match",
+      "team": "Kryon Esports",
+      "team_tag": "KRN",
+      "decimal_odds": 1.95,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5128205128205129,
+      "implied_prob_fair": 0.4715447154471546,
+      "source": "match:801734"
+    },
+    {
+      "match_id": 801734,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53864",
+      "stage": "pre-match",
+      "team": "MeatZn",
+      "team_tag": "MZN",
+      "decimal_odds": 1.74,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5747126436781609,
+      "implied_prob_fair": 0.5284552845528455,
       "source": "match:801734"
     }
   ]
