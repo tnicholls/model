@@ -7,7 +7,7 @@
   "team2": "Boston Nine",
   "event_name": "TESFED Turkish Cup 2026",
   "series": "Main Event\u2013Decider (B)",
-  "captured_at": "2026-12-16T08:23:29.638441+00:00",
+  "captured_at": "2026-12-16T08:40:03.932061+00:00",
   "lines": [
     {
       "match_id": 802299,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 1.12,
+      "decimal_odds": 1.2,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8928571428571428,
-      "implied_prob_fair": 0.8227848101265823,
+      "implied_prob_raw": 0.8333333333333334,
+      "implied_prob_fair": 0.7718631178707224,
       "source": "match:802299"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Boston Nine",
       "team_tag": "BOST",
-      "decimal_odds": 5.2,
+      "decimal_odds": 4.06,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.1923076923076923,
-      "implied_prob_fair": 0.17721518987341772,
+      "implied_prob_raw": 0.24630541871921185,
+      "implied_prob_fair": 0.22813688212927757,
       "source": "match:802299"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 1.1,
+      "decimal_odds": 1.18,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.9090909090909091,
-      "implied_prob_fair": 0.8307692307692307,
+      "implied_prob_raw": 0.8474576271186441,
+      "implied_prob_fair": 0.7818853974121996,
       "source": "match:802299"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Boston Nine",
       "team_tag": "BOST",
-      "decimal_odds": 5.4,
+      "decimal_odds": 4.23,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.18518518518518517,
-      "implied_prob_fair": 0.1692307692307692,
+      "implied_prob_raw": 0.23640661938534277,
+      "implied_prob_fair": 0.21811460258780033,
       "source": "match:802299"
     }
   ]
