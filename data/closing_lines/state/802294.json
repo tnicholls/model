@@ -7,7 +7,7 @@
   "team2": "Fire Flux Esports",
   "event_name": "TESFED Turkish Cup 2026",
   "series": "Main Event\u2013Decider (A)",
-  "captured_at": "2026-12-16T15:20:40.470153+00:00",
+  "captured_at": "2026-12-16T15:37:14.502417+00:00",
   "lines": [
     {
       "match_id": 802294,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 1.71,
+      "decimal_odds": 1.32,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5847953216374269,
-      "implied_prob_fair": 0.5415549597855228,
+      "implied_prob_raw": 0.7575757575757576,
+      "implied_prob_fair": 0.7013574660633485,
       "source": "match:802294"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "Fire Flux Esports",
       "team_tag": "FF",
-      "decimal_odds": 2.02,
+      "decimal_odds": 3.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.49504950495049505,
-      "implied_prob_fair": 0.45844504021447724,
+      "implied_prob_raw": 0.3225806451612903,
+      "implied_prob_fair": 0.2986425339366516,
       "source": "match:802294"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 1.71,
+      "decimal_odds": 1.36,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5847953216374269,
-      "implied_prob_fair": 0.5415549597855228,
+      "implied_prob_raw": 0.7352941176470588,
+      "implied_prob_fair": 0.6814988290398126,
       "source": "match:802294"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Fire Flux Esports",
       "team_tag": "FF",
-      "decimal_odds": 2.02,
+      "decimal_odds": 2.91,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.49504950495049505,
-      "implied_prob_fair": 0.45844504021447724,
+      "implied_prob_raw": 0.3436426116838488,
+      "implied_prob_fair": 0.3185011709601874,
       "source": "match:802294"
     },
     {
