@@ -7,7 +7,7 @@
   "team2": "ELEVATE",
   "event_name": "VCT 2027: America Kickoff - Last Chance Qualifier",
   "series": "Main Event\u2013Round Robin",
-  "captured_at": "2026-12-16T05:19:43.592734+00:00",
+  "captured_at": "2026-12-16T05:39:26.008656+00:00",
   "lines": [
     {
       "match_id": 799041,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.31,
+      "decimal_odds": 1.45,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7633587786259541,
-      "implied_prob_fair": 0.7029478458049887,
+      "implied_prob_raw": 0.6896551724137931,
+      "implied_prob_fair": 0.6347607052896727,
       "source": "match:799041"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 3.1,
+      "decimal_odds": 2.52,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3225806451612903,
-      "implied_prob_fair": 0.29705215419501135,
+      "implied_prob_raw": 0.3968253968253968,
+      "implied_prob_fair": 0.36523929471032746,
       "source": "match:799041"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.27,
+      "decimal_odds": 1.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7874015748031495,
-      "implied_prob_fair": 0.7221006564551422,
+      "implied_prob_raw": 0.7142857142857143,
+      "implied_prob_fair": 0.6568627450980392,
       "source": "match:799041"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 3.3,
+      "decimal_odds": 2.68,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.30303030303030304,
-      "implied_prob_fair": 0.2778993435448578,
+      "implied_prob_raw": 0.3731343283582089,
+      "implied_prob_fair": 0.34313725490196073,
       "source": "match:799041"
     }
   ]
