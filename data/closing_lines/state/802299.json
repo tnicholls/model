@@ -7,34 +7,34 @@
   "team2": "Boston Nine",
   "event_name": "TESFED Turkish Cup 2026",
   "series": "Main Event\u2013Decider (B)",
-  "captured_at": "2026-12-16T15:04:07.490420+00:00",
+  "captured_at": "2026-12-16T15:20:42.117221+00:00",
   "lines": [
     {
       "match_id": 802299,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53860",
-      "stage": "pre-match",
+      "stage": "live",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 1.25,
+      "decimal_odds": 1.08,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8,
-      "implied_prob_fair": 0.7422680412371133,
+      "implied_prob_raw": 0.9259259259259258,
+      "implied_prob_fair": 0.8556149732620321,
       "source": "match:802299"
     },
     {
       "match_id": 802299,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53860",
-      "stage": "pre-match",
+      "stage": "live",
       "team": "Boston Nine",
       "team_tag": "BOST",
-      "decimal_odds": 3.6,
+      "decimal_odds": 6.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.2777777777777778,
-      "implied_prob_fair": 0.25773195876288657,
+      "implied_prob_raw": 0.15625,
+      "implied_prob_fair": 0.14438502673796794,
       "source": "match:802299"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 1.23,
+      "decimal_odds": 1.08,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8130081300813008,
-      "implied_prob_fair": 0.7535070140280561,
+      "implied_prob_raw": 0.9259259259259258,
+      "implied_prob_fair": 0.8556149732620321,
       "source": "match:802299"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "Boston Nine",
       "team_tag": "BOST",
-      "decimal_odds": 3.76,
+      "decimal_odds": 6.4,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.26595744680851063,
-      "implied_prob_fair": 0.24649298597194388,
+      "implied_prob_raw": 0.15625,
+      "implied_prob_fair": 0.14438502673796794,
       "source": "match:802299"
     }
   ]
