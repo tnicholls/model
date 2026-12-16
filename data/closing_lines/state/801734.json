@@ -7,7 +7,7 @@
   "team2": "MeatZn",
   "event_name": "VCT 2027: Pacific Kickoff - Last Chance",
   "series": "Main Event\u2013Upper Semifinals",
-  "captured_at": "2026-12-16T11:42:26.411537+00:00",
+  "captured_at": "2026-12-16T11:59:00.842928+00:00",
   "lines": [
     {
       "match_id": 801734,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "Kryon Esports",
       "team_tag": "KRN",
-      "decimal_odds": 1.94,
+      "decimal_odds": 2.19,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5154639175257733,
-      "implied_prob_fair": 0.4713896457765668,
+      "implied_prob_raw": 0.4566210045662101,
+      "implied_prob_fair": 0.4175531914893617,
       "source": "match:801734"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "MeatZn",
       "team_tag": "MZN",
-      "decimal_odds": 1.73,
+      "decimal_odds": 1.57,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5780346820809249,
-      "implied_prob_fair": 0.5286103542234333,
+      "implied_prob_raw": 0.6369426751592356,
+      "implied_prob_fair": 0.5824468085106382,
       "source": "match:801734"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "Kryon Esports",
       "team_tag": "KRN",
-      "decimal_odds": 1.95,
+      "decimal_odds": 2.14,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5128205128205129,
-      "implied_prob_fair": 0.4715447154471546,
+      "implied_prob_raw": 0.4672897196261682,
+      "implied_prob_fair": 0.4293333333333334,
       "source": "match:801734"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "MeatZn",
       "team_tag": "MZN",
-      "decimal_odds": 1.74,
+      "decimal_odds": 1.61,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5747126436781609,
-      "implied_prob_fair": 0.5284552845528455,
+      "implied_prob_raw": 0.6211180124223602,
+      "implied_prob_fair": 0.5706666666666667,
       "source": "match:801734"
     }
   ]
