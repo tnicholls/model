@@ -7,7 +7,7 @@
   "team2": "QT DIG\u221e",
   "event_name": "Gwangju Esports Series Asia 2026",
   "series": "Main Event\u2013Day 2",
-  "captured_at": "2026-12-17T23:17:03.682449+00:00",
+  "captured_at": "2026-12-17T23:33:36.360882+00:00",
   "lines": [
     {
       "match_id": 799232,
@@ -27,34 +27,6 @@
       "match_id": 799232,
       "bookmaker": "ggbet",
       "bet_url": "/rr/bet/53822",
-      "stage": "pre-match",
-      "team": "QT DIG\u221e",
-      "team_tag": "QTD",
-      "decimal_odds": 3.79,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.2638522427440633,
-      "implied_prob_fair": 0.2450199203187251,
-      "source": "match:799232"
-    },
-    {
-      "match_id": 799232,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53825",
-      "stage": "pre-match",
-      "team": "Nongshim RedForce",
-      "team_tag": "NS",
-      "decimal_odds": 1.23,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.8130081300813008,
-      "implied_prob_fair": 0.7549800796812749,
-      "source": "match:799232"
-    },
-    {
-      "match_id": 799232,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53825",
       "stage": "pre-match",
       "team": "QT DIG\u221e",
       "team_tag": "QTD",

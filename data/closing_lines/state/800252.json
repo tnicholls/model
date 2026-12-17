@@ -7,7 +7,7 @@
   "team2": "Team Liquid",
   "event_name": "Project Blender 2026",
   "series": "Phase 3\u2013Quarterfinals",
-  "captured_at": "2026-12-17T23:16:44.843465+00:00",
+  "captured_at": "2026-12-17T23:33:16.637470+00:00",
   "lines": [
     {
       "match_id": 800252,
@@ -63,6 +63,34 @@
       "payout": null,
       "implied_prob_raw": 0.7299270072992701,
       "implied_prob_fair": 0.6813953488372093,
+      "source": "match:800252"
+    },
+    {
+      "match_id": 800252,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53902",
+      "stage": "pre-match",
+      "team": "CGN Esports",
+      "team_tag": "CGN",
+      "decimal_odds": 3.05,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3278688524590164,
+      "implied_prob_fair": 0.3036529680365297,
+      "source": "match:800252"
+    },
+    {
+      "match_id": 800252,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53902",
+      "stage": "pre-match",
+      "team": "Team Liquid",
+      "team_tag": "TL",
+      "decimal_odds": 1.33,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7518796992481203,
+      "implied_prob_fair": 0.6963470319634703,
       "source": "match:800252"
     }
   ]

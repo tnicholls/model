@@ -7,7 +7,7 @@
   "team2": "Gentle Mates",
   "event_name": "Project Blender 2026",
   "series": "Phase 3\u2013Quarterfinals",
-  "captured_at": "2026-12-17T23:16:48.029338+00:00",
+  "captured_at": "2026-12-17T23:33:19.942176+00:00",
   "lines": [
     {
       "match_id": 800253,
@@ -35,6 +35,62 @@
       "payout": null,
       "implied_prob_raw": 0.4854368932038835,
       "implied_prob_fair": 0.4535809018567639,
+      "source": "match:800253"
+    },
+    {
+      "match_id": 800253,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53726",
+      "stage": "pre-match",
+      "team": "BBL Esports",
+      "team_tag": "BBL",
+      "decimal_odds": 1.71,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5847953216374269,
+      "implied_prob_fair": 0.5464190981432361,
+      "source": "match:800253"
+    },
+    {
+      "match_id": 800253,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53726",
+      "stage": "pre-match",
+      "team": "Gentle Mates",
+      "team_tag": "M8",
+      "decimal_odds": 2.06,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4854368932038835,
+      "implied_prob_fair": 0.4535809018567639,
+      "source": "match:800253"
+    },
+    {
+      "match_id": 800253,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53904",
+      "stage": "pre-match",
+      "team": "BBL Esports",
+      "team_tag": "BBL",
+      "decimal_odds": 1.7,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.5882352941176471,
+      "implied_prob_fair": 0.547872340425532,
+      "source": "match:800253"
+    },
+    {
+      "match_id": 800253,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53904",
+      "stage": "pre-match",
+      "team": "Gentle Mates",
+      "team_tag": "M8",
+      "decimal_odds": 2.06,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.4854368932038835,
+      "implied_prob_fair": 0.4521276595744681,
       "source": "match:800253"
     }
   ]
