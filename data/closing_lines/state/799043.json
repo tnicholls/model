@@ -7,7 +7,7 @@
   "team2": "ELEVATE",
   "event_name": "VCT 2027: America Kickoff - Last Chance Qualifier",
   "series": "Main Event\u2013Round Robin",
-  "captured_at": "2026-12-17T20:48:20.281695+00:00",
+  "captured_at": "2026-12-17T22:14:54.521062+00:00",
   "lines": [
     {
       "match_id": 799043,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "LEONES",
       "team_tag": "LEON",
-      "decimal_odds": 2.52,
+      "decimal_odds": 2.55,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3968253968253968,
-      "implied_prob_fair": 0.36523929471032746,
+      "implied_prob_raw": 0.3921568627450981,
+      "implied_prob_fair": 0.3609022556390977,
       "source": "match:799043"
     },
     {
@@ -30,11 +30,39 @@
       "stage": "pre-match",
       "team": "ELEVATE",
       "team_tag": "ELV",
+      "decimal_odds": 1.44,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.6944444444444444,
+      "implied_prob_fair": 0.6390977443609022,
+      "source": "match:799043"
+    },
+    {
+      "match_id": 799043,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53888",
+      "stage": "pre-match",
+      "team": "LEONES",
+      "team_tag": "LEON",
+      "decimal_odds": 2.55,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3921568627450981,
+      "implied_prob_fair": 0.36250000000000004,
+      "source": "match:799043"
+    },
+    {
+      "match_id": 799043,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53888",
+      "stage": "pre-match",
+      "team": "ELEVATE",
+      "team_tag": "ELV",
       "decimal_odds": 1.45,
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.6896551724137931,
-      "implied_prob_fair": 0.6347607052896727,
+      "implied_prob_fair": 0.6375000000000001,
       "source": "match:799043"
     },
     {
@@ -44,11 +72,11 @@
       "stage": "pre-match",
       "team": "LEONES",
       "team_tag": "LEON",
-      "decimal_odds": 2.66,
+      "decimal_odds": 2.64,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.37593984962406013,
-      "implied_prob_fair": 0.351219512195122,
+      "implied_prob_raw": 0.3787878787878788,
+      "implied_prob_fair": 0.35452322738386305,
       "source": "match:799043"
     },
     {
@@ -58,11 +86,11 @@
       "stage": "pre-match",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 1.44,
+      "decimal_odds": 1.45,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6944444444444444,
-      "implied_prob_fair": 0.6487804878048781,
+      "implied_prob_raw": 0.6896551724137931,
+      "implied_prob_fair": 0.6454767726161369,
       "source": "match:799043"
     }
   ]
