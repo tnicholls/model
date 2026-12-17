@@ -1,0 +1,69 @@
+{
+  "match_id": 799042,
+  "match_url": "/799042/leones-vs-yfp-vct-2027-america-kickoff-last-chance-qualifier-rr",
+  "date_display": "Thu, December 17, 2026",
+  "time_display": "11:00 PM",
+  "team1": "LEONES",
+  "team2": "YFP",
+  "event_name": "VCT 2027: America Kickoff - Last Chance Qualifier",
+  "series": "Main Event\u2013Round Robin",
+  "captured_at": "2026-12-17T14:59:38.014770+00:00",
+  "lines": [
+    {
+      "match_id": 799042,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53883",
+      "stage": "pre-match",
+      "team": "LEONES",
+      "team_tag": "LEON",
+      "decimal_odds": 3.05,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3278688524590164,
+      "implied_prob_fair": 0.30045871559633036,
+      "source": "match:799042"
+    },
+    {
+      "match_id": 799042,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53883",
+      "stage": "pre-match",
+      "team": "YFP",
+      "team_tag": "YFP",
+      "decimal_odds": 1.31,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7633587786259541,
+      "implied_prob_fair": 0.6995412844036698,
+      "source": "match:799042"
+    },
+    {
+      "match_id": 799042,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53886",
+      "stage": "pre-match",
+      "team": "LEONES",
+      "team_tag": "LEON",
+      "decimal_odds": 3.3,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.30303030303030304,
+      "implied_prob_fair": 0.28416485900216926,
+      "source": "match:799042"
+    },
+    {
+      "match_id": 799042,
+      "bookmaker": "rainbet",
+      "bet_url": "/rr/bet/53886",
+      "stage": "pre-match",
+      "team": "YFP",
+      "team_tag": "YFP",
+      "decimal_odds": 1.31,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7633587786259541,
+      "implied_prob_fair": 0.7158351409978309,
+      "source": "match:799042"
+    }
+  ]
+}

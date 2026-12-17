@@ -7,7 +7,7 @@
   "team2": "PCIFIC Esports",
   "event_name": "TESFED Turkish Cup 2026",
   "series": "Main Event\u2013Upper Semifinals",
-  "captured_at": "2026-12-17T08:56:21.535645+00:00",
+  "captured_at": "2026-12-17T14:59:34.681682+00:00",
   "lines": [
     {
       "match_id": 802308,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "BBL Esports",
       "team_tag": "BBL",
-      "decimal_odds": 1.13,
+      "decimal_odds": 1.12,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8849557522123894,
-      "implied_prob_fair": 0.8084745762711864,
+      "implied_prob_raw": 0.8928571428571428,
+      "implied_prob_fair": 0.819935691318328,
       "source": "match:802308"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 4.77,
+      "decimal_odds": 5.1,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.20964360587002098,
-      "implied_prob_fair": 0.19152542372881354,
+      "implied_prob_raw": 0.19607843137254904,
+      "implied_prob_fair": 0.18006430868167206,
       "source": "match:802308"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "BBL Esports",
       "team_tag": "BBL",
-      "decimal_odds": 1.13,
+      "decimal_odds": 1.11,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.8849557522123894,
-      "implied_prob_fair": 0.8129139072847683,
+      "implied_prob_raw": 0.9009009009009008,
+      "implied_prob_fair": 0.826833073322933,
       "source": "match:802308"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "PCIFIC Esports",
       "team_tag": "PCF",
-      "decimal_odds": 4.91,
+      "decimal_odds": 5.3,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.20366598778004072,
-      "implied_prob_fair": 0.18708609271523177,
+      "implied_prob_raw": 0.18867924528301888,
+      "implied_prob_fair": 0.17316692667706712,
       "source": "match:802308"
     },
     {

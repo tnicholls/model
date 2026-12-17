@@ -7,7 +7,7 @@
   "team2": "ELEVATE",
   "event_name": "VCT 2027: America Kickoff - Last Chance Qualifier",
   "series": "Main Event\u2013Round Robin",
-  "captured_at": "2026-12-17T08:56:23.003462+00:00",
+  "captured_at": "2026-12-17T14:59:36.384677+00:00",
   "lines": [
     {
       "match_id": 799041,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.37,
+      "decimal_odds": 1.49,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7299270072992701,
-      "implied_prob_fair": 0.6722488038277512,
+      "implied_prob_raw": 0.6711409395973155,
+      "implied_prob_fair": 0.618925831202046,
       "source": "match:799041"
     },
     {
@@ -30,39 +30,11 @@
       "stage": "pre-match",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 2.81,
+      "decimal_odds": 2.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.35587188612099646,
-      "implied_prob_fair": 0.32775119617224885,
-      "source": "match:799041"
-    },
-    {
-      "match_id": 799041,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53709",
-      "stage": "pre-match",
-      "team": "YFP",
-      "team_tag": "YFP",
-      "decimal_odds": 1.38,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.7246376811594204,
-      "implied_prob_fair": 0.672209026128266,
-      "source": "match:799041"
-    },
-    {
-      "match_id": 799041,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53709",
-      "stage": "pre-match",
-      "team": "ELEVATE",
-      "team_tag": "ELV",
-      "decimal_odds": 2.83,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.35335689045936397,
-      "implied_prob_fair": 0.32779097387173395,
+      "implied_prob_raw": 0.4132231404958678,
+      "implied_prob_fair": 0.3810741687979539,
       "source": "match:799041"
     },
     {
@@ -72,11 +44,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.42,
+      "decimal_odds": 1.46,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7042253521126761,
-      "implied_prob_fair": 0.6586538461538461,
+      "implied_prob_raw": 0.684931506849315,
+      "implied_prob_fair": 0.6403940886699507,
       "source": "match:799041"
     },
     {
@@ -86,11 +58,11 @@
       "stage": "pre-match",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 2.74,
+      "decimal_odds": 2.6,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.36496350364963503,
-      "implied_prob_fair": 0.3413461538461538,
+      "implied_prob_raw": 0.3846153846153846,
+      "implied_prob_fair": 0.3596059113300492,
       "source": "match:799041"
     }
   ]
