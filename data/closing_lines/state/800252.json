@@ -7,7 +7,7 @@
   "team2": "Team Liquid",
   "event_name": "Project Blender 2026",
   "series": "Phase 3\u2013Quarterfinals",
-  "captured_at": "2026-12-17T22:15:02.593032+00:00",
+  "captured_at": "2026-12-17T22:40:30.853403+00:00",
   "lines": [
     {
       "match_id": 800252,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 2.96,
+      "decimal_odds": 2.9,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.33783783783783783,
-      "implied_prob_fair": 0.31639722863741343,
+      "implied_prob_raw": 0.3448275862068966,
+      "implied_prob_fair": 0.32242990654205606,
       "source": "match:800252"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Team Liquid",
       "team_tag": "TL",
-      "decimal_odds": 1.37,
+      "decimal_odds": 1.38,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7299270072992701,
-      "implied_prob_fair": 0.6836027713625867,
+      "implied_prob_raw": 0.7246376811594204,
+      "implied_prob_fair": 0.677570093457944,
       "source": "match:800252"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 2.96,
+      "decimal_odds": 2.93,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.33783783783783783,
-      "implied_prob_fair": 0.3148148148148148,
+      "implied_prob_raw": 0.341296928327645,
+      "implied_prob_fair": 0.3186046511627907,
       "source": "match:800252"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Team Liquid",
       "team_tag": "TL",
-      "decimal_odds": 1.36,
+      "decimal_odds": 1.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7352941176470588,
-      "implied_prob_fair": 0.6851851851851851,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6813953488372093,
       "source": "match:800252"
     }
   ]

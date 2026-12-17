@@ -7,7 +7,7 @@
   "team2": "YFP",
   "event_name": "VCT 2027: America Kickoff - Last Chance Qualifier",
   "series": "Main Event\u2013Round Robin",
-  "captured_at": "2026-12-17T22:14:52.881942+00:00",
+  "captured_at": "2026-12-17T22:40:20.720377+00:00",
   "lines": [
     {
       "match_id": 799042,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "LEONES",
       "team_tag": "LEON",
-      "decimal_odds": 1.77,
+      "decimal_odds": 2.65,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5649717514124294,
-      "implied_prob_fair": 0.5254691689008043,
+      "implied_prob_raw": 0.37735849056603776,
+      "implied_prob_fair": 0.35049019607843135,
       "source": "match:799042"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.96,
+      "decimal_odds": 1.43,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5102040816326531,
-      "implied_prob_fair": 0.4745308310991957,
+      "implied_prob_raw": 0.6993006993006994,
+      "implied_prob_fair": 0.6495098039215685,
       "source": "match:799042"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "LEONES",
       "team_tag": "LEON",
-      "decimal_odds": 1.6,
+      "decimal_odds": 2.8,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.625,
-      "implied_prob_fair": 0.5800524934383202,
+      "implied_prob_raw": 0.35714285714285715,
+      "implied_prob_fair": 0.3317422434367542,
       "source": "match:799042"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 2.21,
+      "decimal_odds": 1.39,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.45248868778280543,
-      "implied_prob_fair": 0.41994750656167984,
+      "implied_prob_raw": 0.7194244604316548,
+      "implied_prob_fair": 0.6682577565632459,
       "source": "match:799042"
     },
     {
