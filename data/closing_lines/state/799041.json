@@ -7,7 +7,7 @@
   "team2": "ELEVATE",
   "event_name": "VCT 2027: America Kickoff - Last Chance Qualifier",
   "series": "Main Event\u2013Round Robin",
-  "captured_at": "2026-12-16T20:16:05.098541+00:00",
+  "captured_at": "2026-12-17T02:30:15.980647+00:00",
   "lines": [
     {
       "match_id": 799041,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "YFP",
       "team_tag": "YFP",
-      "decimal_odds": 1.45,
+      "decimal_odds": 1.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6896551724137931,
-      "implied_prob_fair": 0.6347607052896727,
+      "implied_prob_raw": 0.7042253521126761,
+      "implied_prob_fair": 0.6476426799007444,
       "source": "match:799041"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 2.52,
+      "decimal_odds": 2.61,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3968253968253968,
-      "implied_prob_fair": 0.36523929471032746,
+      "implied_prob_raw": 0.3831417624521073,
+      "implied_prob_fair": 0.3523573200992556,
       "source": "match:799041"
     },
     {
@@ -48,7 +48,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.7142857142857143,
-      "implied_prob_fair": 0.6551724137931034,
+      "implied_prob_fair": 0.6577017114914425,
       "source": "match:799041"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 2.66,
+      "decimal_odds": 2.69,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.37593984962406013,
-      "implied_prob_fair": 0.3448275862068965,
+      "implied_prob_raw": 0.3717472118959108,
+      "implied_prob_fair": 0.3422982885085575,
       "source": "match:799041"
     }
   ]
