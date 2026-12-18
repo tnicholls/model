@@ -7,7 +7,7 @@
   "team2": "ELEVATE",
   "event_name": "VCT 2027: America Kickoff - Last Chance Qualifier",
   "series": "Main Event\u2013Round Robin",
-  "captured_at": "2026-12-18T00:35:20.314510+00:00",
+  "captured_at": "2026-12-18T00:52:10.287163+00:00",
   "lines": [
     {
       "match_id": 799043,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "LEONES",
       "team_tag": "LEON",
-      "decimal_odds": 2.59,
+      "decimal_odds": 2.56,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3861003861003861,
-      "implied_prob_fair": 0.35732009925558317,
+      "implied_prob_raw": 0.390625,
+      "implied_prob_fair": 0.36318407960199,
       "source": "match:799043"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 1.44,
+      "decimal_odds": 1.46,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6944444444444444,
-      "implied_prob_fair": 0.6426799007444169,
+      "implied_prob_raw": 0.684931506849315,
+      "implied_prob_fair": 0.6368159203980098,
       "source": "match:799043"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "LEONES",
       "team_tag": "LEON",
-      "decimal_odds": 2.86,
+      "decimal_odds": 2.76,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3496503496503497,
-      "implied_prob_fair": 0.3238770685579197,
+      "implied_prob_raw": 0.3623188405797102,
+      "implied_prob_fair": 0.33493975903614454,
       "source": "match:799043"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 1.37,
+      "decimal_odds": 1.39,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7299270072992701,
-      "implied_prob_fair": 0.6761229314420805,
+      "implied_prob_raw": 0.7194244604316548,
+      "implied_prob_fair": 0.6650602409638553,
       "source": "match:799043"
     },
     {
