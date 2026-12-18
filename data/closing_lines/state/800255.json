@@ -7,7 +7,7 @@
   "team2": "Aurora Gaming",
   "event_name": "Project Blender 2026",
   "series": "Phase 3\u2013Quarterfinals",
-  "captured_at": "2026-12-17T23:33:11.710684+00:00",
+  "captured_at": "2026-12-18T00:02:21.903908+00:00",
   "lines": [
     {
       "match_id": 800255,
@@ -39,44 +39,16 @@
     },
     {
       "match_id": 800255,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53814",
-      "stage": "pre-match",
-      "team": "FUT Esports",
-      "team_tag": "FUT",
-      "decimal_odds": 1.48,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.6756756756756757,
-      "implied_prob_fair": 0.6336633663366337,
-      "source": "match:800255"
-    },
-    {
-      "match_id": 800255,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53814",
-      "stage": "pre-match",
-      "team": "Aurora Gaming",
-      "team_tag": "AURA",
-      "decimal_odds": 2.56,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.390625,
-      "implied_prob_fair": 0.36633663366336633,
-      "source": "match:800255"
-    },
-    {
-      "match_id": 800255,
       "bookmaker": "rainbet",
       "bet_url": "/rr/bet/53903",
       "stage": "pre-match",
       "team": "FUT Esports",
       "team_tag": "FUT",
-      "decimal_odds": 1.36,
+      "decimal_odds": 1.42,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.7352941176470588,
-      "implied_prob_fair": 0.6822429906542057,
+      "implied_prob_raw": 0.7042253521126761,
+      "implied_prob_fair": 0.653658536585366,
       "source": "match:800255"
     },
     {
@@ -86,11 +58,11 @@
       "stage": "pre-match",
       "team": "Aurora Gaming",
       "team_tag": "AURA",
-      "decimal_odds": 2.92,
+      "decimal_odds": 2.68,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3424657534246575,
-      "implied_prob_fair": 0.31775700934579443,
+      "implied_prob_raw": 0.3731343283582089,
+      "implied_prob_fair": 0.3463414634146341,
       "source": "match:800255"
     }
   ]

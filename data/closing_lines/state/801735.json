@@ -7,7 +7,7 @@
   "team2": "MeatZn",
   "event_name": "VCT 2027: Pacific Kickoff - Last Chance",
   "series": "Main Event\u2013Upper Final",
-  "captured_at": "2026-12-17T23:33:10.008532+00:00",
+  "captured_at": "2026-12-18T00:02:20.401455+00:00",
   "lines": [
     {
       "match_id": 801735,
@@ -35,6 +35,34 @@
       "payout": null,
       "implied_prob_raw": 0.2178649237472767,
       "implied_prob_fair": 0.20034843205574912,
+      "source": "match:801735"
+    },
+    {
+      "match_id": 801735,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53892",
+      "stage": "pre-match",
+      "team": "Sharper Esports",
+      "team_tag": "SP",
+      "decimal_odds": 1.16,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.8620689655172414,
+      "implied_prob_fair": 0.8003442340791739,
+      "source": "match:801735"
+    },
+    {
+      "match_id": 801735,
+      "bookmaker": "thunderpick",
+      "bet_url": "/rr/bet/53892",
+      "stage": "pre-match",
+      "team": "MeatZn",
+      "team_tag": "MZN",
+      "decimal_odds": 4.65,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.2150537634408602,
+      "implied_prob_fair": 0.19965576592082615,
       "source": "match:801735"
     }
   ]
