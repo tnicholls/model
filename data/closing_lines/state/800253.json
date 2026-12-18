@@ -7,7 +7,7 @@
   "team2": "Gentle Mates",
   "event_name": "Project Blender 2026",
   "series": "Phase 3\u2013Quarterfinals",
-  "captured_at": "2026-12-18T01:44:22.457971+00:00",
+  "captured_at": "2026-12-18T04:27:26.859765+00:00",
   "lines": [
     {
       "match_id": 800253,
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "BBL Esports",
       "team_tag": "BBL",
-      "decimal_odds": 1.69,
+      "decimal_odds": 1.76,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.591715976331361,
-      "implied_prob_fair": 0.554089709762533,
+      "implied_prob_raw": 0.5681818181818182,
+      "implied_prob_fair": 0.5306666666666666,
       "source": "match:800253"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "Gentle Mates",
       "team_tag": "M8",
-      "decimal_odds": 2.1,
+      "decimal_odds": 1.99,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.47619047619047616,
-      "implied_prob_fair": 0.445910290237467,
+      "implied_prob_raw": 0.5025125628140703,
+      "implied_prob_fair": 0.4693333333333332,
       "source": "match:800253"
     }
   ]
