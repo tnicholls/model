@@ -7,7 +7,7 @@
   "team2": "Team Liquid",
   "event_name": "Project Blender 2026",
   "series": "Phase 3\u2013Quarterfinals",
-  "captured_at": "2026-12-18T00:02:26.625388+00:00",
+  "captured_at": "2026-12-18T00:18:57.030005+00:00",
   "lines": [
     {
       "match_id": 800252,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "CGN Esports",
       "team_tag": "CGN",
-      "decimal_odds": 2.9,
+      "decimal_odds": 2.92,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.3448275862068966,
-      "implied_prob_fair": 0.32242990654205606,
+      "implied_prob_raw": 0.3424657534246575,
+      "implied_prob_fair": 0.32093023255813946,
       "source": "match:800252"
     },
     {
@@ -34,35 +34,7 @@
       "stake": null,
       "payout": null,
       "implied_prob_raw": 0.7246376811594204,
-      "implied_prob_fair": 0.677570093457944,
-      "source": "match:800252"
-    },
-    {
-      "match_id": 800252,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53880",
-      "stage": "pre-match",
-      "team": "CGN Esports",
-      "team_tag": "CGN",
-      "decimal_odds": 2.93,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.341296928327645,
-      "implied_prob_fair": 0.3186046511627907,
-      "source": "match:800252"
-    },
-    {
-      "match_id": 800252,
-      "bookmaker": "thunderpick",
-      "bet_url": "/rr/bet/53880",
-      "stage": "pre-match",
-      "team": "Team Liquid",
-      "team_tag": "TL",
-      "decimal_odds": 1.37,
-      "stake": null,
-      "payout": null,
-      "implied_prob_raw": 0.7299270072992701,
-      "implied_prob_fair": 0.6813953488372093,
+      "implied_prob_fair": 0.6790697674418604,
       "source": "match:800252"
     },
     {
