@@ -7,7 +7,7 @@
   "team2": "ELEVATE",
   "event_name": "VCT 2027: America Kickoff - Last Chance Qualifier",
   "series": "Main Event\u2013Round Robin",
-  "captured_at": "2026-12-18T01:11:23.342152+00:00",
+  "captured_at": "2026-12-18T01:44:11.030196+00:00",
   "lines": [
     {
       "match_id": 799043,
@@ -16,11 +16,11 @@
       "stage": "live",
       "team": "LEONES",
       "team_tag": "LEON",
-      "decimal_odds": 1.53,
+      "decimal_odds": 1.35,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6535947712418301,
-      "implied_prob_fair": 0.6056701030927835,
+      "implied_prob_raw": 0.7407407407407407,
+      "implied_prob_fair": 0.6853146853146853,
       "source": "match:799043"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "live",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 2.35,
+      "decimal_odds": 2.94,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.425531914893617,
-      "implied_prob_fair": 0.3943298969072165,
+      "implied_prob_raw": 0.3401360544217687,
+      "implied_prob_fair": 0.3146853146853147,
       "source": "match:799043"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "live",
       "team": "LEONES",
       "team_tag": "LEON",
-      "decimal_odds": 1.52,
+      "decimal_odds": 1.37,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6578947368421053,
-      "implied_prob_fair": 0.6102564102564102,
+      "implied_prob_raw": 0.7299270072992701,
+      "implied_prob_fair": 0.6784037558685446,
       "source": "match:799043"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "live",
       "team": "ELEVATE",
       "team_tag": "ELV",
-      "decimal_odds": 2.38,
+      "decimal_odds": 2.89,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.42016806722689076,
-      "implied_prob_fair": 0.3897435897435897,
+      "implied_prob_raw": 0.3460207612456747,
+      "implied_prob_fair": 0.3215962441314554,
       "source": "match:799043"
     },
     {
