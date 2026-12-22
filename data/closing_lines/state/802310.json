@@ -1,0 +1,41 @@
+{
+  "match_id": 802310,
+  "match_url": "/802310/fut-esports-vs-eternal-fire-tesfed-turkish-cup-2026-main-event-gf",
+  "date_display": "Sun, December 27, 2026",
+  "time_display": "6:00 PM",
+  "team1": "FUT Esports",
+  "team2": "Eternal Fire",
+  "event_name": "TESFED Turkish Cup 2026",
+  "series": "Main Event\u2013Grand Final",
+  "captured_at": "2026-12-22T20:27:16.142995+00:00",
+  "lines": [
+    {
+      "match_id": 802310,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53995",
+      "stage": "pre-match",
+      "team": "FUT Esports",
+      "team_tag": "FUT",
+      "decimal_odds": 1.33,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.7518796992481203,
+      "implied_prob_fair": 0.6997742663656885,
+      "source": "match:802310"
+    },
+    {
+      "match_id": 802310,
+      "bookmaker": "ggbet",
+      "bet_url": "/rr/bet/53995",
+      "stage": "pre-match",
+      "team": "Eternal Fire",
+      "team_tag": "EF",
+      "decimal_odds": 3.1,
+      "stake": null,
+      "payout": null,
+      "implied_prob_raw": 0.3225806451612903,
+      "implied_prob_fair": 0.30022573363431154,
+      "source": "match:802310"
+    }
+  ]
+}
