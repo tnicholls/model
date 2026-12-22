@@ -7,7 +7,7 @@
   "team2": "Eternal Fire",
   "event_name": "TESFED Turkish Cup 2026",
   "series": "Main Event\u2013Lower Final",
-  "captured_at": "2026-12-22T08:58:56.820789+00:00",
+  "captured_at": "2026-12-22T14:47:51.570989+00:00",
   "lines": [
     {
       "match_id": 802312,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "BBL Esports",
       "team_tag": "BBL",
-      "decimal_odds": 1.7,
+      "decimal_odds": 1.57,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5882352941176471,
-      "implied_prob_fair": 0.547872340425532,
+      "implied_prob_raw": 0.6369426751592356,
+      "implied_prob_fair": 0.5900783289817232,
       "source": "match:802312"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 2.06,
+      "decimal_odds": 2.26,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4854368932038835,
-      "implied_prob_fair": 0.4521276595744681,
+      "implied_prob_raw": 0.4424778761061947,
+      "implied_prob_fair": 0.40992167101827676,
       "source": "match:802312"
     },
     {
@@ -44,11 +44,11 @@
       "stage": "pre-match",
       "team": "BBL Esports",
       "team_tag": "BBL",
-      "decimal_odds": 1.71,
+      "decimal_odds": 1.64,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.5847953216374269,
-      "implied_prob_fair": 0.5439999999999999,
+      "implied_prob_raw": 0.6097560975609756,
+      "implied_prob_fair": 0.5672823218997362,
       "source": "match:802312"
     },
     {
@@ -58,11 +58,11 @@
       "stage": "pre-match",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 2.04,
+      "decimal_odds": 2.15,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.49019607843137253,
-      "implied_prob_fair": 0.45599999999999996,
+      "implied_prob_raw": 0.46511627906976744,
+      "implied_prob_fair": 0.43271767810026385,
       "source": "match:802312"
     },
     {
@@ -72,11 +72,11 @@
       "stage": "pre-match",
       "team": "BBL Esports",
       "team_tag": "BBL",
-      "decimal_odds": 1.63,
+      "decimal_odds": 1.57,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6134969325153374,
-      "implied_prob_fair": 0.5653333333333334,
+      "implied_prob_raw": 0.6369426751592356,
+      "implied_prob_fair": 0.5879265091863517,
       "source": "match:802312"
     },
     {
@@ -86,11 +86,11 @@
       "stage": "pre-match",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 2.12,
+      "decimal_odds": 2.24,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.4716981132075471,
-      "implied_prob_fair": 0.43466666666666665,
+      "implied_prob_raw": 0.4464285714285714,
+      "implied_prob_fair": 0.41207349081364825,
       "source": "match:802312"
     }
   ]
