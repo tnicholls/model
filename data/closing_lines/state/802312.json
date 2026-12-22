@@ -7,7 +7,7 @@
   "team2": "Eternal Fire",
   "event_name": "TESFED Turkish Cup 2026",
   "series": "Main Event\u2013Lower Final",
-  "captured_at": "2026-12-21T21:51:16.596038+00:00",
+  "captured_at": "2026-12-21T23:53:24.177192+00:00",
   "lines": [
     {
       "match_id": 802312,
@@ -16,11 +16,11 @@
       "stage": "pre-match",
       "team": "BBL Esports",
       "team_tag": "BBL",
-      "decimal_odds": 1.43,
+      "decimal_odds": 1.44,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.6993006993006994,
-      "implied_prob_fair": 0.6503667481662593,
+      "implied_prob_raw": 0.6944444444444444,
+      "implied_prob_fair": 0.645320197044335,
       "source": "match:802312"
     },
     {
@@ -30,11 +30,11 @@
       "stage": "pre-match",
       "team": "Eternal Fire",
       "team_tag": "EF",
-      "decimal_odds": 2.66,
+      "decimal_odds": 2.62,
       "stake": null,
       "payout": null,
-      "implied_prob_raw": 0.37593984962406013,
-      "implied_prob_fair": 0.34963325183374083,
+      "implied_prob_raw": 0.38167938931297707,
+      "implied_prob_fair": 0.35467980295566504,
       "source": "match:802312"
     }
   ]
